@@ -1,5 +1,5 @@
 
-![](https://github.com/FixedData/Mr_Ant_Tennas_FEACHER_Presentation/blob/main/tenna_promo.png)
+![](https://github.com/FixedData/Mr_Ant_Tennas_FEACHER_Presentation-public/blob/main/tenna_promo.png)
 
 # Mr "Ant" Tenna's FEACHER Presentation!
 
