@@ -7,7 +7,7 @@ Welcome to the backstage of our MARVELOUS show!\
 Everything you see here was FLIMED INFRONT OF A LIVE AUDIENCE!\
 You can see our mysterious marvelous mamazing BEHIND THE SCENES!
 
-## Coded by...
+## Brought to you by
 - data5
 - infry
 - Vladosikos17
