@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://lvcebhd5t38r"]
+
+[ext_resource type="Texture2D" uid="uid://c6tbd05jjax07" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/balloonforberdly.png" id="1_b7tr0"]
+[ext_resource type="Script" uid="uid://kc8qt026tabn" path="res://deltamod/deltamod/assets/scenes/start/balloon.gd" id="2_dyv4w"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="2_meava"]
+
+[sub_resource type="Animation" id="Animation_dyv4w"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ld7tb"]
+resource_name = "new_animation"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -5)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"try_flipping"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3kea0"]
+_data = {
+&"RESET": SubResource("Animation_dyv4w"),
+&"new_animation": SubResource("Animation_ld7tb")
+}
+
+[node name="Sprite2D2" type="Sprite2D" unique_id=1901376363]
+texture = ExtResource("1_b7tr0")
+script = ExtResource("2_dyv4w")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=473911344]
+libraries/ = SubResource("AnimationLibrary_3kea0")
+autoplay = &"new_animation"
+script = ExtResource("2_meava")
+framerate = 15

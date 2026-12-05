@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://22vw0ahy44jf"]
+
+[ext_resource type="SpriteFrames" uid="uid://cvt1dpg4anj7w" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/street.res" id="1_mfgx5"]
+
+[node name="Node2D" type="Node2D" unique_id=1130269831]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=407094022]
+position = Vector2(-3, 0)
+sprite_frames = ExtResource("1_mfgx5")
+animation = &"street"
+autoplay = "street"
+frame_progress = 0.74108005

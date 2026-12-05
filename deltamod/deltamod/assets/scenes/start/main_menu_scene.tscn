@@ -1,0 +1,3505 @@
+[gd_scene format=3 uid="uid://pm31xpawmtmb"]
+
+[ext_resource type="Script" uid="uid://duo8eyififa0f" path="res://deltamod/deltamod/assets/scenes/start/main_menu_scene.gd" id="1_3fnt8"]
+[ext_resource type="FontFile" uid="uid://0yxonlx6x4bs" path="res://deltamod/deltamod/assets/fonts/pixeloppsc-bold_bmp.fnt" id="1_61xku"]
+[ext_resource type="Texture2D" uid="uid://cfvxuam2q1qpm" path="res://deltamod/deltamod/assets/scenes/start/resources/ui/arrow.png" id="2_0vo82"]
+[ext_resource type="Script" uid="uid://b3mrhdy2slwnb" path="res://deltamod/deltamod/assets/scenes/start/scroll_container.gd" id="2_6arxk"]
+[ext_resource type="Script" uid="uid://bi8rc53fj8yx0" path="res://deltamod/deltamod/assets/scenes/start/tenna_canvas.gd" id="3_3tlyl"]
+[ext_resource type="Texture2D" uid="uid://be650sypxjn1x" path="res://deltamod/deltamod/assets/scenes/start/resources/ui/blank.png" id="4_0vo82"]
+[ext_resource type="Texture2D" uid="uid://br37xsxw3ai5d" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/knight.png" id="5_ansi0"]
+[ext_resource type="Texture2D" uid="uid://727uqa7dshvp" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/stage.png" id="5_r5o52"]
+[ext_resource type="Texture2D" uid="uid://02e7cmyfs6al" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/kristenna.png" id="6_3tlyl"]
+[ext_resource type="Texture2D" uid="uid://biqi7tyb5cklm" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/tenna_cheer.png" id="6_5q2sj"]
+[ext_resource type="Texture2D" uid="uid://bencdfboljkbj" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/tvsnowfortennabg.png" id="6_06q5d"]
+[ext_resource type="Script" uid="uid://byyer2nmfmqlc" path="res://deltamod/modules/parallax_2d_custom_fps.gd" id="6_7w8pu"]
+[ext_resource type="Shader" uid="uid://ds6htc4q7uoau" path="res://deltamod/deltamod/assets/scenes/start/resources/shaders/invert_cat.gdshader" id="6_gjsmt"]
+[ext_resource type="Script" uid="uid://bs1amojmqx2sc" path="res://deltamod/modules/afterimage.gd" id="6_mprrp"]
+[ext_resource type="Texture2D" uid="uid://tbv31s64rdxk" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/tennabg.png" id="7_7w8pu"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="7_61mqk"]
+[ext_resource type="Texture2D" uid="uid://ce7smdl4kvwqv" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla1.png" id="7_fq0ti"]
+[ext_resource type="Texture2D" uid="uid://er0reblyq5g2" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla2.png" id="8_hpi4w"]
+[ext_resource type="AudioStream" uid="uid://ckuqj50j8xpcs" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/snd_its_tv_time.wav" id="8_qsikn"]
+[ext_resource type="Texture2D" uid="uid://dk00d8hdhtadb" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/tenna_cheer1.png" id="8_qwlgq"]
+[ext_resource type="Texture2D" uid="uid://dfj45uqoq1pug" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla3.png" id="9_0c38n"]
+[ext_resource type="Texture2D" uid="uid://c8m6ndxhxhcsi" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/weirdly (1).png" id="9_bwe0b"]
+[ext_resource type="Texture2D" uid="uid://bkvwuxwy0eu01" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/cat0.png" id="9_ipm7x"]
+[ext_resource type="PackedScene" uid="uid://lvcebhd5t38r" path="res://deltamod/deltamod/assets/scenes/start/balloon.tscn" id="9_p4gfu"]
+[ext_resource type="Texture2D" uid="uid://bc3pfqmchn2s5" path="res://deltamod/deltamod/assets/game/tenna/stars.png" id="9_tla3h"]
+[ext_resource type="Texture2D" uid="uid://bljxq18hk7lb3" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla4.png" id="10_1payk"]
+[ext_resource type="Texture2D" uid="uid://dr8r5tnkawfoo" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/cat1.png" id="10_gjsmt"]
+[ext_resource type="Texture2D" uid="uid://b638wrwxdall4" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/weirdly (2).png" id="10_uwun0"]
+[ext_resource type="Texture2D" uid="uid://1u504e085r3" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral1.png" id="11_1l7fp"]
+[ext_resource type="Script" uid="uid://c3h6on2km3aun" path="res://deltamod/deltamod/assets/scenes/start/knight_canvas.gd" id="11_3lvyy"]
+[ext_resource type="Texture2D" uid="uid://b8ii0nyxng2mx" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/weirdly (3).png" id="11_adtkm"]
+[ext_resource type="Texture2D" uid="uid://crvk42nhyjfqy" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/weirdly (4).png" id="12_ipm7x"]
+[ext_resource type="Texture2D" uid="uid://87ukxv2mgtag" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral2.png" id="12_yh3t7"]
+[ext_resource type="Texture2D" uid="uid://cfl3j0n5buegx" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral3.png" id="13_ne7lu"]
+[ext_resource type="Texture2D" uid="uid://cp7ikxbt0ydp0" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightlook1.png" id="14_1c5s2"]
+[ext_resource type="Texture2D" uid="uid://506u0j7d88j" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla6.png" id="14_1o1fd"]
+[ext_resource type="Texture2D" uid="uid://cjeo34odcvgxb" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/slashwarningsmall.png" id="14_66x5i"]
+[ext_resource type="Texture2D" uid="uid://quvxicv5yen6" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral4.png" id="14_fjrpa"]
+[ext_resource type="Script" uid="uid://tqd60pbdur8l" path="res://deltamod/modules/animated_noise_texture.gd" id="14_xk3yb"]
+[ext_resource type="Texture2D" uid="uid://bk2wolr2gk2qr" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightlook2.png" id="15_3lvyy"]
+[ext_resource type="Texture2D" uid="uid://cmrg340f448xd" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla7.png" id="15_50n36"]
+[ext_resource type="Texture2D" uid="uid://2c752ypxb5na" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral5.png" id="15_vjb3w"]
+[ext_resource type="Texture2D" uid="uid://h7rsd34y2n7j" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/berdly.png" id="16_7gyn1"]
+[ext_resource type="Texture2D" uid="uid://5ue4t8o1x5n" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightlook3.png" id="16_66x5i"]
+[ext_resource type="Texture2D" uid="uid://boup4evgj74gl" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/names.png" id="16_hm2fh"]
+[ext_resource type="Texture2D" uid="uid://cm4vjge2s720f" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla8.png" id="16_pm7jq"]
+[ext_resource type="Texture2D" uid="uid://c0hw3urpjtvj1" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightlook4.png" id="17_53gry"]
+[ext_resource type="Texture2D" uid="uid://d1gwx7oetilwb" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/snow2.png" id="17_vjrym"]
+[ext_resource type="Texture2D" uid="uid://bbru0sawsnyvj" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/feather.png" id="18_mg5pw"]
+[ext_resource type="Texture2D" uid="uid://dp6ju8ymdgv33" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightslash1.png" id="18_xk3yb"]
+[ext_resource type="Texture2D" uid="uid://dy5e4v3d51f58" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightslash2.png" id="19_fth50"]
+[ext_resource type="Texture2D" uid="uid://cxepev7uv6urj" path="res://deltamod/BERDLY-SECRET/assets/images/credits/heart.png" id="19_uwun0"]
+[ext_resource type="Script" uid="uid://bghy0a0e2igd4" path="res://deltamod/modules/afterimage_0_velocity.gd" id="20_adtkm"]
+[ext_resource type="Texture2D" uid="uid://beet5od25vf6l" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightslash3.png" id="20_f2183"]
+[ext_resource type="Texture2D" uid="uid://dn48d3en47y5d" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tennas1.png" id="21_0c38n"]
+[ext_resource type="Texture2D" uid="uid://bd47pxbyn0ara" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightslash4.png" id="21_1p0nd"]
+[ext_resource type="Texture2D" uid="uid://cxvdguamrtpp3" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla5.png" id="21_8e481"]
+[ext_resource type="Texture2D" uid="uid://cpxsiw0rogmu7" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tennas3.png" id="21_v2p5m"]
+[ext_resource type="Texture2D" uid="uid://dr2d7eaf01mh1" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/knightslash5.png" id="22_0w6hp"]
+[ext_resource type="Texture2D" uid="uid://bd8y5mlnms45n" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tennas2.png" id="22_1payk"]
+[ext_resource type="PackedScene" uid="uid://dy8ciihrltyac" path="res://deltamod/deltamod/assets/game/tenna/events/crowd.tscn" id="23_p45yy"]
+[ext_resource type="Texture2D" uid="uid://cj4bn6u6fuqjk" path="res://deltamod/deltamod/assets/game/tenna/events/cheerpenis1.png" id="24_vkb2g"]
+[ext_resource type="Texture2D" uid="uid://be7b3gq0q6flb" path="res://deltamod/modules/resources/delta_static.tres" id="25_1payk"]
+[ext_resource type="Texture2D" uid="uid://c1jy15ng3hj6u" path="res://deltamod/deltamod/assets/game/tenna/events/cheerpenis2.png" id="25_v2p5m"]
+[ext_resource type="Texture2D" uid="uid://t7n53mv7k4qi" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral6.png" id="26_j3fq4"]
+[ext_resource type="Texture2D" uid="uid://dywwsnti6xmru" path="res://deltamod/deltamod/assets/game/tenna/events/cheerpenis3.png" id="26_n46e7"]
+[ext_resource type="Script" uid="uid://ceoqbeh7kd6p6" path="res://deltamod/deltamod/assets/scenes/start/berdly_canvas.gd" id="27_cqjg0"]
+[ext_resource type="Texture2D" uid="uid://d0w6h4nc1o1ku" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival1.png" id="27_hf85n"]
+[ext_resource type="Texture2D" uid="uid://cbru4bj7n5euh" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral7.png" id="27_n8xmw"]
+[ext_resource type="Texture2D" uid="uid://bagiucjjlo1ev" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival2.png" id="28_6147j"]
+[ext_resource type="Texture2D" uid="uid://cemyaov5dxtmn" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral8.png" id="28_e7lh4"]
+[ext_resource type="Texture2D" uid="uid://dnqbcresj7klc" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival3.png" id="29_p0af0"]
+[ext_resource type="Texture2D" uid="uid://btkic026vsh3w" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral9.png" id="29_uopjc"]
+[ext_resource type="Texture2D" uid="uid://dvqg266uea146" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/cottoncandy.png" id="30_1p0nd"]
+[ext_resource type="Texture2D" uid="uid://bv17fnknh3fb6" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival4.png" id="30_6arxk"]
+[ext_resource type="Texture2D" uid="uid://c4y8foj7oj0bb" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral10.png" id="30_gm0im"]
+[ext_resource type="Texture2D" uid="uid://cewbyjctti2ha" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral11.png" id="31_vg6pu"]
+[ext_resource type="Texture2D" uid="uid://khjsx6seuf78" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival5.png" id="31_xitfn"]
+[ext_resource type="Texture2D" uid="uid://b3rqa2b45bq8h" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/krisside.png" id="32_1p0nd"]
+[ext_resource type="Texture2D" uid="uid://bchi28qyay8ie" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral12.png" id="32_c1bl7"]
+[ext_resource type="Texture2D" uid="uid://bdpxorl52hl1o" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys3.png" id="32_glxpr"]
+[ext_resource type="Texture2D" uid="uid://ct6o3k57idrew" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival6.png" id="32_v4xa8"]
+[ext_resource type="Texture2D" uid="uid://cgelv0cn400lu" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys1.png" id="33_0w6hp"]
+[ext_resource type="Texture2D" uid="uid://cgj7dwjewlp0x" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival7.png" id="33_3842b"]
+[ext_resource type="Texture2D" uid="uid://cvf7kwt2r56ev" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys4.png" id="33_cqjg0"]
+[ext_resource type="Texture2D" uid="uid://br05sg51n0wdl" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral13.png" id="33_jg62i"]
+[ext_resource type="Texture2D" uid="uid://blh502sfeg22x" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival8.png" id="34_3sbbt"]
+[ext_resource type="Texture2D" uid="uid://dlxlonbdgnuuq" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral14.png" id="34_nkt0r"]
+[ext_resource type="Texture2D" uid="uid://dmvhtx0qdd55x" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys2.png" id="34_piwgv"]
+[ext_resource type="Texture2D" uid="uid://7n488pnysgdi" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys9.png" id="34_rdyk6"]
+[ext_resource type="Texture2D" uid="uid://bcahmn3xcwk80" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/headtilt.png" id="35_0w6hp"]
+[ext_resource type="Texture2D" uid="uid://tcgsjw8qsxqs" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival9.png" id="35_3ygpg"]
+[ext_resource type="Texture2D" uid="uid://cxns60exxm6j4" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral15.png" id="35_qsikn"]
+[ext_resource type="Texture2D" uid="uid://pdjh55mjqgba" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival10.png" id="36_b2yy8"]
+[ext_resource type="Texture2D" uid="uid://dgqqnooav0tew" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral16.png" id="36_mf2hj"]
+[ext_resource type="Texture2D" uid="uid://cxphmtmcyghkd" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival11.png" id="37_eqqa4"]
+[ext_resource type="Texture2D" uid="uid://dxe12fpoqoy8i" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys5.png" id="37_sw71x"]
+[ext_resource type="Texture2D" uid="uid://cfl41h7gcijb5" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival12.png" id="38_1c5s2"]
+[ext_resource type="Texture2D" uid="uid://dxoxbaoq8pqos" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys7.png" id="38_g40rb"]
+[ext_resource type="Texture2D" uid="uid://p7bncamecnjv" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival13.png" id="39_3lvyy"]
+[ext_resource type="Texture2D" uid="uid://cxgr7clldufq8" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys8.png" id="39_rcqmm"]
+[ext_resource type="AudioStream" uid="uid://dgk8u2ct6tka7" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/knighttraansition.ogg" id="40_3e5ps"]
+[ext_resource type="Texture2D" uid="uid://bako11nafs4gl" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival14.png" id="40_66x5i"]
+[ext_resource type="Texture2D" uid="uid://ug7wn3em4mgy" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys10.png" id="40_kgsdr"]
+[ext_resource type="Texture2D" uid="uid://cku7yji3gkul7" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys11.png" id="41_0ioac"]
+[ext_resource type="Texture2D" uid="uid://cdp436q6q1g0m" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival15.png" id="41_53gry"]
+[ext_resource type="Texture2D" uid="uid://bc0w4mojq6h36" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys12.png" id="42_1m08l"]
+[ext_resource type="Texture2D" uid="uid://bipnvtgtdlxfv" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/festival16.png" id="42_xk3yb"]
+[ext_resource type="Texture2D" uid="uid://4u4t32h3vdnt" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/wink.png" id="43_6147j"]
+[ext_resource type="Texture2D" uid="uid://rn0ck04qv4t3" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox1.png" id="43_ecuvv"]
+[ext_resource type="Texture2D" uid="uid://denbej372qlrg" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/susie1.png" id="43_fth50"]
+[ext_resource type="Texture2D" uid="uid://4b3m0bn5wu02" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlys6.png" id="43_g5adb"]
+[ext_resource type="Texture2D" uid="uid://bmifiumqnpt0q" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/susie2.png" id="44_f2183"]
+[ext_resource type="Texture2D" uid="uid://brc7pnwe4clvv" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox2.png" id="44_q77fe"]
+[ext_resource type="Texture2D" uid="uid://bcmapc08ed4mh" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/noellenoticeberdlymad (2).png" id="44_xip04"]
+[ext_resource type="Texture2D" uid="uid://blvknxcqlkx4w" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/susie3.png" id="45_1p0nd"]
+[ext_resource type="Texture2D" uid="uid://co55ahnufoa4g" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox3.png" id="45_5s4nx"]
+[ext_resource type="Texture2D" uid="uid://fvdy364v7or" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/noellenoticeberdlymad.png" id="45_r5o52"]
+[ext_resource type="Script" uid="uid://7c8h5g4qfrr6" path="res://deltamod/deltamod/assets/scenes/start/susie.gd" id="46_0w6hp"]
+[ext_resource type="Texture2D" uid="uid://bwes5evxyswxq" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox4.png" id="46_axrvs"]
+[ext_resource type="Texture2D" uid="uid://g1jjmv4yvgvn" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/noellelaugh.png" id="47_3tlyl"]
+[ext_resource type="Texture2D" uid="uid://c6dg3ny6ihpxc" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox5.png" id="47_oer4h"]
+[ext_resource type="Texture2D" uid="uid://l0t4gmth8c58" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/noellelaugh (2).png" id="48_fq0ti"]
+[ext_resource type="Texture2D" uid="uid://d088yfve7pdja" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt3.png" id="49_mf2hj"]
+[ext_resource type="Texture2D" uid="uid://4dhj0541rm3v" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/scaredelle.png" id="49_rdyk6"]
+[ext_resource type="Texture2D" uid="uid://bp55ak7irgqvh" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt5.png" id="50_ecuvv"]
+[ext_resource type="Texture2D" uid="uid://1fmjsdk4n3il" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/berdlystatue.png" id="50_hpi4w"]
+[ext_resource type="Texture2D" uid="uid://fct00bdkrv1i" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt7.png" id="51_q77fe"]
+[ext_resource type="Texture2D" uid="uid://bcr7lpmr5qbyn" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt1.png" id="52_5s4nx"]
+[ext_resource type="Texture2D" uid="uid://bp5nky58yrs3g" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!3.png" id="53_axrvs"]
+[ext_resource type="Texture2D" uid="uid://bcgp8dx20n1lt" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!4.png" id="54_oer4h"]
+[ext_resource type="Texture2D" uid="uid://dcyp8i0g3irgc" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!5.png" id="55_i1jml"]
+[ext_resource type="Texture2D" uid="uid://cdb36iwu2ggix" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!6.png" id="56_yutnb"]
+[ext_resource type="Texture2D" uid="uid://c2fkbd70tavo7" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!7.png" id="57_xucpq"]
+[ext_resource type="Texture2D" uid="uid://bdmn2oej2cg7h" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!8.png" id="58_0uw7c"]
+[ext_resource type="Texture2D" uid="uid://cnsgj6cxa4uoj" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!1.png" id="59_tq362"]
+[ext_resource type="Texture2D" uid="uid://cw4bab1fw5wwb" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!2.png" id="60_e5d2h"]
+[ext_resource type="AudioStream" uid="uid://bcg5xhnj66bb3" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/intro.ogg" id="67_0jtmm"]
+[ext_resource type="Texture2D" uid="uid://b1587nafgtowt" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/SnowFlake.png" id="72_0c38n"]
+[ext_resource type="AudioStream" uid="uid://8fi10tapegcb" path="res://deltamod/deltamod/assets/scenes/start/resources/weirdly/snd_snowgrave.ogg" id="76_p45yy"]
+[ext_resource type="Texture2D" uid="uid://ckkuf1jtkb67a" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/rose1.png" id="95_di1vv"]
+[ext_resource type="Texture2D" uid="uid://dgaa1m7a7okqg" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/rose2.png" id="96_knyxj"]
+[ext_resource type="Texture2D" uid="uid://l4wfrgad2gkj" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/rose3.png" id="97_mbucy"]
+[ext_resource type="Texture2D" uid="uid://cl2x60hggshf0" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/rose4.png" id="98_kqspg"]
+[ext_resource type="AudioStream" uid="uid://uji176bbtrh5" path="res://deltamod/deltamod/assets/scenes/start/resources/lake/htorn.ogg" id="102_3e5ps"]
+[ext_resource type="Texture2D" uid="uid://c881uv6k65oc0" path="res://deltamod/deltamod/assets/scenes/start/resources/ui/star.png" id="106_0jtmm"]
+[ext_resource type="AudioStream" uid="uid://clrd7cfvvecjv" path="res://deltamod/deltamod/assets/music/berdly_main.ogg" id="108_3e5ps"]
+[ext_resource type="AudioStream" uid="uid://b8qcpacwkxe5j" path="res://deltamod/deltamod/assets/music/tenna_main.ogg" id="109_0jtmm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6ufy6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_vkb2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_v2p5m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_n46e7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_fq0ti"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("clip_left:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("clip_right:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(320, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("tenna_spr:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("tenna_spr:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("tenna_anim:active")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("tenna_spr:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("tenna_spr:skew")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-3.7979012000000003e-16]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("tenna_spr:position:x")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [509.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("tenna_spr:position:y")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [350.0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Crowd:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(232, 362)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("ralsei:animation")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"intro"]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("susie:animation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"battle intro"]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("susie:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(235, 247)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("ralsei:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(295, 259)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("kris:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(119, 267)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("momy im jefy/tvtimetxt:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(54.000015, -5)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("momy im jefy/tvtimetxt:scale")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.85, 0.85)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("momy im jefy/tvtimetxt:visible")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("momy im jefy/tvtimebg:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("momy im jefy/tvtimebg:animation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"4"]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("momy im jefy/tvtimetxt:animation")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("momy im jefy:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_3tlyl"]
+resource_name = "transition"
+length = 4.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("clip_left:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(2.8, 3.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-320, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("clip_right:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(2.8, 3.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 0), Vector2(640, 0)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(2.8),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"was_cut"
+}]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("tenna_spr:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.033333335, 0.6333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"jump", &"point"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("tenna_spr:frame")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.6333333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("tenna_anim:active")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("tenna_spr:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.033333335, 0.62333333, 0.6333333, 0.69, 0.7, 0.8, 0.96666664, 1.1, 1.2333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 0.5547846, 0.46651652, 0.49999997, 0.5358867, 1),
+"update": 0,
+"values": [Vector2(2, 2), Vector2(2.8128047, 2.812805), Vector2(2.0853653, 3.429197), Vector2(2.0853653, 3.429197), Vector2(3.487805, 2.6946325), Vector2(2.329268, 3.1157184), Vector2(2.9390247, 2.9372797), Vector2(2.7682927, 3.029074), Vector2(2.813, 3)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("tenna_spr:skew")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("tenna_spr:position:x")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.033333335, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [509.0, 334.99997]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("tenna_spr:position:y")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.033333335, 0.33333334, 0.7),
+"transitions": PackedFloat32Array(0.34151018, 2.297397, 1),
+"update": 0,
+"values": [350.0, 255.00003, 429.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Crowd:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.23333333, 0.46666667, 0.7),
+"transitions": PackedFloat32Array(0.49999982, 1.6245052, 1),
+"update": 0,
+"values": [Vector2(232, 362), Vector2(232, 340), Vector2(232, 500)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("susie:animation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"shock"]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("susie:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.033333335, 0.36666667),
+"transitions": PackedFloat32Array(0.5358867, 1),
+"update": 0,
+"values": [Vector2(235, 247), Vector2(219, 247)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("ralsei:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.033333335, 0.36666667),
+"transitions": PackedFloat32Array(0.5358867, 1),
+"update": 0,
+"values": [Vector2(295, 259), Vector2(279, 259)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("ralsei:animation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"slip"]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("kris:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0.033333335, 0.13333334, 0.36666667),
+"transitions": PackedFloat32Array(1, 0.59460354, 1),
+"update": 0,
+"values": [Vector2(119, 267), Vector2(119, 267), Vector2(111, 267)]
+}
+tracks/16/type = "audio"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("SndItsTvTime")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("8_qsikn")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/16/use_blend = true
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("momy im jefy:visible")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("momy im jefy/tvtimetxt:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 1.2333333, 1.3666667, 2.0666668, 2.2000003, 2.8000002, 2.9333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true, false, true, false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("momy im jefy/tvtimetxt:animation")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0, 1.2333333, 2.0666668, 2.8000002),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"default", &"2", &"3", &"4"]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("momy im jefy/tvtimebg:visible")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0, 0.13333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("momy im jefy/tvtimebg:animation")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0, 1.3666667, 2.2000003, 2.9333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"default", &"2", &"3", &"4"]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("momy im jefy/tvtimetxt:position")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 1.2333333, 1.3666667, 2.0666668, 2.2000003, 2.8000002, 2.9333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(78.000015, 2), Vector2(1.5258789e-05, -1), Vector2(30.00002, 2.0000014), Vector2(1.5258789e-05, -1), Vector2(10.500019, -0.49999714), Vector2(1.5258789e-05, -1), Vector2(-50.499977, -0.74999857), Vector2(1.5258789e-05, -1)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("momy im jefy/tvtimetxt:scale")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0, 0.13333328, 1.2333333, 1.3666667, 2.0666668, 2.2000003, 2.8000002, 2.9333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.5, 0.5), Vector2(1, 1), Vector2(0.5, 0.5), Vector2(1, 1), Vector2(0.5, 0.5), Vector2(1, 1), Vector2(0.5, 0.5)]
+}
+tracks/24/type = "method"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("momy im jefy/tvtimebg")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0.13333334, 1.3666668, 2.2, 2.9333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/25/type = "method"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("../../..")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(2.8, 4.7),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"adjust_scene_for_tenna"
+}, {
+"args": [],
+"method": &"tenna_finished"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fq0ti"]
+_data = {
+&"RESET": SubResource("Animation_fq0ti"),
+&"transition": SubResource("Animation_3tlyl")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khdc0"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(0, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omg2h"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(82, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lje3"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(164, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s1wvi"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(246, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1vst"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(328, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3vju"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(410, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8855"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(492, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8udo4"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(574, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_somyo"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(656, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyk4k"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(738, 0, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2d47h"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(0, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a14kc"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(82, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jincl"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(164, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_esemy"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(246, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_drcxr"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(328, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5jji"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(410, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4pt64"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(492, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_26s4e"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(574, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5usf"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(656, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsfcq"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(738, 82, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuuky"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(0, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxvih"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(82, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wj8p5"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(164, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hy7mc"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(246, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0ilu"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(328, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xoal7"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(410, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ku8ax"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(492, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3u7jj"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(574, 164, 82, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k5nqo"]
+atlas = ExtResource("9_tla3h")
+region = Rect2(656, 164, 82, 82)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aku6d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khdc0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_omg2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7lje3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s1wvi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1vst")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3vju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8855")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8udo4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_somyo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vyk4k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2d47h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a14kc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jincl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_esemy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_drcxr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5jji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4pt64")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_26s4e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5usf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bsfcq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuuky")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxvih")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wj8p5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hy7mc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0ilu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xoal7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ku8ax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3u7jj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k5nqo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 24.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_trq7g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_1o1fd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_50n36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_pm7jq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_pm7jq")
+}],
+"loop": 2,
+"name": &"battle intro",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_fq0ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hpi4w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0c38n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1payk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_8e481")
+}],
+"loop": 1,
+"name": &"shock",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_icuaa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_1l7fp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yh3t7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ne7lu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_fjrpa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_j3fq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_n8xmw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_e7lh4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_uopjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gm0im")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_vg6pu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_c1bl7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_jg62i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_nkt0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_qsikn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_mf2hj")
+}],
+"loop": 1,
+"name": &"intro",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_vjb3w")
+}],
+"loop": 1,
+"name": &"slip",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oq472"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_qwlgq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5q2sj")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_v2p5m")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_0c38n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_1payk")
+}],
+"loop": 1,
+"name": &"point",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_ecuvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_q77fe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_5s4nx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_axrvs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_oer4h")
+}],
+"loop": 2,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_57qmd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("49_mf2hj")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_ecuvv")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("51_q77fe")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("52_5s4nx")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("53_axrvs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_oer4h")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("55_i1jml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_yutnb")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("57_xucpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_0uw7c")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("59_tq362")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_e5d2h")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_5q2sj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("tenna_spr:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("tenna_spr:scale:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(2, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("tenna_spr:scale:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(2, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("tenna_spr:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("tenna_spr:skew")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-3.7979012000000003e-16]
+}
+
+[sub_resource type="Animation" id="Animation_1gwac"]
+resource_name = "new_animation"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("tenna_spr:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [1, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("tenna_spr:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.5, 0.6333333, 1),
+"transitions": PackedFloat32Array(0.43527523, 4.4382772, 2, 3.4822006, 0.5),
+"update": 0,
+"values": [Vector2(2.2, 1.88), Vector2(1.985, 2), Vector2(2.1, 2.305), Vector2(2.149914, 2.234865), Vector2(2.27, 1.935)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("tenna_spr:skew")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.5, 0.6333333, 0.8333333, 1),
+"transitions": PackedFloat32Array(0.7845848, 1, 0.5176327, 1.0352654, 3.3635871, 2.4622886),
+"update": 0,
+"values": [0.0, -0.03557389, -0.06457718232379024, 0.0122173047639601, 0.02268928027592623, -0.04363323129985824]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tla3h"]
+_data = {
+&"RESET": SubResource("Animation_5q2sj"),
+&"new_animation": SubResource("Animation_1gwac")
+}
+
+[sub_resource type="Animation" id="Animation_66x5i"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("transition_assets/slash_graphic:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-28, -21)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("transition_assets/slash_graphic:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("transition_assets/slash_graphic:scale:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("transition_assets/slash_graphic:scale:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("transition_assets/slash_left:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("transition_assets/slash_right:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("knight:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(360, 255)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("knight:animation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("knight:flip_h")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("afterimage_generator:active")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("knight:frame")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("knight:position:x")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [384.93533]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("transition_assets/slash_flash:color")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.3372549, 0.3372549, 1)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("transition_assets/slash_flash:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("transition_assets/slash_flash:scale")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("transition_assets/slash_flash:polygon")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75)]
+}
+
+[sub_resource type="Animation" id="Animation_piwgv"]
+resource_name = "transition"
+length = 2.800003479364887
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("transition_assets/slash_graphic:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.1333333, 1.4333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-28, -21), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("transition_assets/slash_graphic:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.1333333, 1.4333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 0, 0, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("transition_assets/slash_graphic:scale:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.1333333, 1.4333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [4.0, 2.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("transition_assets/slash_graphic:scale:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.1333333, 1.2666665),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 24.73]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("transition_assets/slash_left:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(1.3666667, 1.6, 1.8, 2.5666666),
+"transitions": PackedFloat32Array(0.5, 2, 2.5491211, 2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-60, 0), Vector2(-60, 0), Vector2(-640, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("transition_assets/slash_right:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.3666667, 1.6, 1.8, 2.5666666),
+"transitions": PackedFloat32Array(0.5, 2, 2.5491211, 2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(60, 0), Vector2(60, 0), Vector2(640, 0)]
+}
+tracks/6/type = "method"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(1.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"was_cut"
+}]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("knight:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(1.0666667, 1.3999, 1.4000001, 1.7666667, 2.6),
+"transitions": PackedFloat32Array(0.5, 0.45062527, 0.6155722, 2.0705302, 1),
+"update": 0,
+"values": [Vector2(165.535, 255), Vector2(384.93533, 255), Vector2(384.93533, 222), Vector2(384.935, 268), Vector2(384.93533, -116)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("knight:animation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 1.0666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"look", &"slash"]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("knight:flip_h")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 1.0666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("afterimage_generator:active")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 1.0666667, 2.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("knight:frame")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 1.0666667, 1.1666666, 1.4, 1.5, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 3, 0, 1, 2, 3, 4]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("knight:position:x")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 1.0666, 1.0666667, 1.4, 2.6),
+"transitions": PackedFloat32Array(3.249009, 0.46651652, 0.93303317, 0.75785893, 1),
+"update": 0,
+"values": [360.0, 800.0, 0.0, 384.93533, 600.0]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("transition_assets/slash_flash:color")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 1.4, 1.6333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 0.3372549, 0.3372549, 1), Color(1, 0.3372549, 0.3372549, 1), Color(1, 1, 1, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("transition_assets/slash_flash:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 1.4000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("transition_assets/slash_flash:scale")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("transition_assets/slash_flash:polygon")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 1.4000001, 1.5666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75), PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75), PackedVector2Array(-97, -68, 620, 480, 641, 480, -98, -72)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_iptph"]
+_data = {
+&"RESET": SubResource("Animation_66x5i"),
+&"transition": SubResource("Animation_piwgv")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qbw4b"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ansi0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_3lvyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1c5s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_66x5i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_53gry")
+}],
+"loop": 0,
+"name": &"look",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_xk3yb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_fth50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_0w6hp")
+}],
+"loop": 0,
+"name": &"slash",
+"speed": 8.0
+}]
+
+[sub_resource type="Animation" id="Animation_mprrp"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("canvas/scroll/knight/knight:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4j77l"]
+resource_name = "new_animation"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("canvas/scroll/knight/knight:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ev6af"]
+_data = {
+&"RESET": SubResource("Animation_mprrp"),
+&"new_animation": SubResource("Animation_4j77l")
+}
+
+[sub_resource type="Animation" id="Animation_rdyk6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("berdly:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("berdly:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Berdlystatue:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(312, -138)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("noelle:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("noelle:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("kris:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(188, 331)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("noelle:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(371, 313)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:offset_transform_position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("berdly:position:x")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [270.0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("berdly:position:y")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [329.0]
+}
+
+[sub_resource type="Animation" id="Animation_0c38n"]
+resource_name = "transition"
+length = 2.8333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("berdly:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.3333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"button", &"fall"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("berdly:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.53333336, 1.3333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 1, 0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Berdlystatue:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.9, 1.3333334, 1.8333334, 2.8),
+"transitions": PackedFloat32Array(1, 0.59460366, 2.928171, 1),
+"update": 0,
+"values": [Vector2(312, -138), Vector2(312, 245), Vector2(312, 210), Vector2(312, 597)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("noelle:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.3333334, 1.3666668),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("noelle:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1.3333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"default", &"fall"]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.3333334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"hide_bg"
+}]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("kris:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(1.3333334, 1.7666667, 2.3333333),
+"transitions": PackedFloat32Array(0.5, 2, 1),
+"update": 0,
+"values": [Vector2(188, 331), Vector2(188, 309.45), Vector2(188, 522.295)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("noelle:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(1.3333335, 1.8, 2.3333333),
+"transitions": PackedFloat32Array(0.5, 2, 1),
+"update": 0,
+"values": [Vector2(371, 313), Vector2(371, 285.3), Vector2(371, 529.91)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath(".:offset_transform_position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(1.3000001, 1.3333335, 1.4000001, 1.4666667, 1.5333333),
+"transitions": PackedFloat32Array(0, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(0, 0), Vector2(20, 20), Vector2(-20, -20), Vector2(10, 10), Vector2(0, 0)]
+}
+tracks/9/type = "method"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("berdly")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"stop"
+}]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("berdly:position:x")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666666, 0.10000001, 0.13333334, 0.56666666, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [272.0, 268.0, 271.0, 269.0, 270.0, 271.0, 270.0]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("berdly:position:y")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(1.3333334, 1.8, 2.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [329.0, 240.0, 530.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1payk"]
+_data = {
+&"RESET": SubResource("Animation_rdyk6"),
+&"transition": SubResource("Animation_0c38n")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8qav3"]
+shader = ExtResource("6_gjsmt")
+shader_parameter/col_1 = Color(0.85882354, 0.3529412, 1, 1)
+shader_parameter/col_2 = Color(0.99607843, 1, 0, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_smlio"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_ipm7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gjsmt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8qav3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_1p0nd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_apgl1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_1p0nd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iorip"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_glxpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_cqjg0")
+}],
+"loop": 0,
+"name": &"button",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_rdyk6")
+}],
+"loop": 1,
+"name": &"cross arms",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_0w6hp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_piwgv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_sw71x")
+}],
+"loop": 1,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_g40rb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_rcqmm")
+}],
+"loop": 1,
+"name": &"laugh",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_kgsdr")
+}],
+"loop": 1,
+"name": &"look away",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_0ioac")
+}],
+"loop": 1,
+"name": &"mad",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_1m08l")
+}],
+"loop": 1,
+"name": &"shock",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_g5adb")
+}],
+"loop": 1,
+"name": &"smug",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5aana"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_xip04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_r5o52")
+}],
+"loop": 1,
+"name": &"berdlymad",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_0w6hp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("49_rdyk6")
+}],
+"loop": 1,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("47_3tlyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_fq0ti")
+}],
+"loop": 1,
+"name": &"laugh",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_yh3t7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("crazy snow:emitting")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("modulate:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("crazy snow:amount_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+
+[sub_resource type="Animation" id="Animation_hpi4w"]
+resource_name = "transition"
+length = 4.9666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("crazy snow:emitting")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("modulate:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.13333333, 1.9666667),
+"transitions": PackedFloat32Array(-2, 4.891793),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(3.2666664, 4.866667),
+"transitions": PackedFloat32Array(3.732131, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("crazy snow:amount_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.13333334, 3.2666667),
+"transitions": PackedFloat32Array(3.0314324, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0c38n"]
+_data = {
+&"RESET": SubResource("Animation_yh3t7"),
+&"transition": SubResource("Animation_hpi4w")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wlakc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_bwe0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uwun0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_adtkm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ipm7x")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mg5pw"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(360.225, 1.325, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0.2, 1, 0)
+spread = 11.041
+initial_velocity_min = 87.85
+initial_velocity_max = 87.85
+gravity = Vector3(0, 0, 0)
+scale_min = 0.29999998
+scale_max = 0.65
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ansi0"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(263.2, 1.325, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0.5, 1, 0)
+spread = 11.041
+initial_velocity_min = 87.85
+initial_velocity_max = 87.85
+gravity = Vector3(0, 85, 50)
+scale_min = 2.0
+scale_max = 2.0
+turbulence_enabled = true
+turbulence_noise_speed_random = 2.33
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0c38n"]
+particle_flag_disable_z = true
+emission_shape_scale = Vector3(369.225, 1, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0, -1, 0)
+spread = 7.298
+initial_velocity_min = 434.8
+initial_velocity_max = 656.39
+gravity = Vector3(0, 0, 0)
+scale_min = 2.0
+scale_max = 2.0
+
+[sub_resource type="Gradient" id="Gradient_hpi4w"]
+colors = PackedColorArray(1, 1, 1, 0.8, 0.043137256, 0.03529412, 0.48235294, 0.7921569)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_8qav3"]
+gradient = SubResource("Gradient_hpi4w")
+
+[sub_resource type="Animation" id="Animation_1payk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../../MenuTheme:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_1l7fp"]
+resource_name = "transition"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../../MenuTheme:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect/AnimatedSprite2D")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yh3t7"]
+_data = {
+&"RESET": SubResource("Animation_1payk"),
+&"transition": SubResource("Animation_1l7fp")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qvvyj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_hf85n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_6147j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_p0af0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6arxk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_xitfn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_v4xa8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_3842b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_3sbbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_3ygpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_b2yy8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_eqqa4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_1c5s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_3lvyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_66x5i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_53gry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_xk3yb")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hjack"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_fth50")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_f2183")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1p0nd")
+}],
+"loop": 0,
+"name": &"laugh",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5my6a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("95_di1vv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_knyxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_mbucy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_kqspg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_adtkm"]
+font = ExtResource("1_61xku")
+font_size = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_8qav3"]
+font = ExtResource("1_61xku")
+font_size = 32
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7o1ua"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_uwun0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_3pmpl"]
+playback_mode = 1
+streams_count = 2
+stream_0/stream = ExtResource("108_3e5ps")
+stream_1/stream = ExtResource("109_0jtmm")
+
+[sub_resource type="Animation" id="Animation_p0af0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_6arxk"]
+resource_name = "new_animation"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xitfn"]
+_data = {
+&"RESET": SubResource("Animation_p0af0"),
+&"new_animation": SubResource("Animation_6arxk")
+}
+
+[node name="MainMenuScene" type="CanvasLayer" unique_id=1172816378]
+layer = 10
+script = ExtResource("1_3fnt8")
+
+[node name="canvas" type="Node2D" parent="." unique_id=868844502]
+texture_filter = 1
+
+[node name="scroll" type="HBoxContainer" parent="canvas" unique_id=1192598214]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 0
+script = ExtResource("2_6arxk")
+
+[node name="tenna" type="Control" parent="canvas/scroll" unique_id=1568576829 node_paths=PackedStringArray("cut_left", "cut_right", "bg")]
+custom_minimum_size = Vector2(640, 480)
+clip_contents = true
+layout_mode = 2
+script = ExtResource("3_3tlyl")
+cut_left = NodePath("clip_left")
+cut_right = NodePath("clip_right")
+bg = NodePath("bg")
+
+[node name="Crowd" parent="canvas/scroll/tenna" unique_id=1538587837 instance=ExtResource("23_p45yy")]
+z_index = 3
+position = Vector2(232, 362)
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_6ufy6")
+
+[node name="transition" type="AnimationPlayer" parent="canvas/scroll/tenna" unique_id=8950232]
+libraries/ = SubResource("AnimationLibrary_fq0ti")
+script = ExtResource("7_61mqk")
+
+[node name="bg" type="Node2D" parent="canvas/scroll/tenna" unique_id=394967267]
+
+[node name="Parallax2D" type="Parallax2D" parent="canvas/scroll/tenna/bg" unique_id=2010890236]
+scroll_offset = Vector2(20, -21)
+repeat_size = Vector2(159, 159)
+autoscroll = Vector2(40, 20)
+repeat_times = 6
+script = ExtResource("6_7w8pu")
+framerate = 30
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="canvas/scroll/tenna/bg/Parallax2D" unique_id=1609997567]
+position = Vector2(483, 240)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_aku6d")
+autoplay = "default"
+frame = 27
+frame_progress = 0.6576806
+
+[node name="Stage" type="Sprite2D" parent="canvas/scroll/tenna/bg" unique_id=2127555115]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+texture = ExtResource("5_r5o52")
+
+[node name="Names" type="Sprite2D" parent="canvas/scroll/tenna/bg" unique_id=2009387274]
+z_index = 1
+position = Vector2(198, 304)
+scale = Vector2(2, 2)
+texture = ExtResource("16_hm2fh")
+
+[node name="clip_left" type="Control" parent="canvas/scroll/tenna" unique_id=435112963]
+clip_contents = true
+anchors_preset = 0
+offset_right = 320.0
+offset_bottom = 480.0
+metadata/_edit_lock_ = true
+
+[node name="clip_right" type="Control" parent="canvas/scroll/tenna" unique_id=1712398130]
+clip_contents = true
+anchors_preset = 0
+offset_left = 320.0
+offset_right = 639.98486
+offset_bottom = 480.0
+
+[node name="kris_afterimage" type="Node2D" parent="canvas/scroll/tenna" unique_id=598850942 node_paths=PackedStringArray("target")]
+visible = false
+script = ExtResource("6_mprrp")
+target = NodePath("../kris")
+lifetime = 0.4
+update_framerate = 30
+metadata/_custom_type_script = "uid://bs1amojmqx2sc"
+
+[node name="susie_afterimage" type="Node2D" parent="canvas/scroll/tenna" unique_id=758397365 node_paths=PackedStringArray("target")]
+visible = false
+script = ExtResource("6_mprrp")
+target = NodePath("../susie")
+lifetime = 0.4
+update_framerate = 30
+metadata/_custom_type_script = "uid://bs1amojmqx2sc"
+
+[node name="ralsei_afterimage" type="Node2D" parent="canvas/scroll/tenna" unique_id=1054375373 node_paths=PackedStringArray("target")]
+visible = false
+script = ExtResource("6_mprrp")
+target = NodePath("../ralsei")
+lifetime = 0.4
+update_framerate = 30
+metadata/_custom_type_script = "uid://bs1amojmqx2sc"
+
+[node name="kris" type="Sprite2D" parent="canvas/scroll/tenna" unique_id=345991165]
+position = Vector2(119, 267)
+scale = Vector2(2, 2)
+texture = ExtResource("6_3tlyl")
+
+[node name="susie" type="AnimatedSprite2D" parent="canvas/scroll/tenna" unique_id=287430675]
+position = Vector2(235, 247)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_trq7g")
+animation = &"battle intro"
+autoplay = "default"
+
+[node name="ralsei" type="AnimatedSprite2D" parent="canvas/scroll/tenna" unique_id=578475386]
+position = Vector2(295, 259)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_icuaa")
+animation = &"intro"
+autoplay = "default"
+
+[node name="tenna_spr" type="AnimatedSprite2D" parent="canvas/scroll/tenna" unique_id=1888988184]
+z_index = 2
+position = Vector2(509, 350)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_oq472")
+offset = Vector2(-6.825, -52.51)
+
+[node name="momy im jefy" type="AnimatedSprite2D" parent="canvas/scroll/tenna" unique_id=857400260]
+visible = false
+z_index = 4
+position = Vector2(326.99997, 395)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+frame_progress = 0.74616814
+
+[node name="tvtimetxt" type="AnimatedSprite2D" parent="canvas/scroll/tenna/momy im jefy" unique_id=1467406291]
+visible = false
+z_index = 2
+position = Vector2(54.000015, -5)
+scale = Vector2(0.85, 0.85)
+sprite_frames = SubResource("SpriteFrames_57qmd")
+
+[node name="tvtimebg" type="AnimatedSprite2D" parent="canvas/scroll/tenna/momy im jefy" unique_id=1500410585]
+visible = false
+show_behind_parent = true
+z_index = 2
+position = Vector2(1.5258789e-05, -1)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"4"
+
+[node name="tenna_anim" type="AnimationPlayer" parent="canvas/scroll/tenna" unique_id=1943305718]
+libraries/ = SubResource("AnimationLibrary_tla3h")
+autoplay = &"new_animation"
+speed_scale = 0.832
+script = ExtResource("7_61mqk")
+
+[node name="SndItsTvTime" type="AudioStreamPlayer" parent="canvas/scroll/tenna" unique_id=1181400676]
+
+[node name="knight" type="Control" parent="canvas/scroll" unique_id=363254160 node_paths=PackedStringArray("slash_left", "slash_right", "cut_graphic", "bg")]
+custom_minimum_size = Vector2(640, 480)
+clip_contents = true
+layout_mode = 2
+script = ExtResource("11_3lvyy")
+slash_left = NodePath("transition_assets/slash_left")
+slash_right = NodePath("transition_assets/slash_right")
+cut_graphic = NodePath("transition_assets/slash_graphic")
+bg = NodePath("bg")
+
+[node name="transition" type="AnimationPlayer" parent="canvas/scroll/knight" unique_id=1191524637]
+libraries/ = SubResource("AnimationLibrary_iptph")
+script = ExtResource("7_61mqk")
+
+[node name="bg" type="Node2D" parent="canvas/scroll/knight" unique_id=1262993100]
+
+[node name="ColorRect" type="ColorRect" parent="canvas/scroll/knight/bg" unique_id=1155318502]
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(0, 0, 0, 1)
+
+[node name="Parallax2D" type="Parallax2D" parent="canvas/scroll/knight/bg" unique_id=2010386854]
+scroll_offset = Vector2(444, 357)
+repeat_size = Vector2(64, 64)
+autoscroll = Vector2(20, 10)
+repeat_times = 12
+script = ExtResource("6_7w8pu")
+
+[node name="Tvsnowfortennabg" type="Sprite2D" parent="canvas/scroll/knight/bg/Parallax2D" unique_id=943142946]
+modulate = Color(1, 1, 1, 0.19215687)
+position = Vector2(320, 240)
+texture = ExtResource("6_06q5d")
+centered = false
+
+[node name="Parallax2D2" type="Parallax2D" parent="canvas/scroll/knight/bg" unique_id=1711220318]
+scroll_offset = Vector2(444, 357)
+repeat_size = Vector2(64, 64)
+autoscroll = Vector2(20, 10)
+repeat_times = 12
+script = ExtResource("6_7w8pu")
+
+[node name="Tvsnowfortennabg" type="Sprite2D" parent="canvas/scroll/knight/bg/Parallax2D2" unique_id=1719239468]
+modulate = Color(1, 1, 1, 0.19215687)
+position = Vector2(317, 240)
+texture = ExtResource("6_06q5d")
+centered = false
+
+[node name="Parallax2D3" type="Parallax2D" parent="canvas/scroll/knight/bg" unique_id=418927116]
+scroll_offset = Vector2(444, 357)
+repeat_size = Vector2(64, 64)
+autoscroll = Vector2(-20, 5)
+repeat_times = 12
+script = ExtResource("6_7w8pu")
+
+[node name="Tvsnowfortennabg" type="Sprite2D" parent="canvas/scroll/knight/bg/Parallax2D3" unique_id=1078223921]
+modulate = Color(1, 1, 1, 0.19215687)
+position = Vector2(325, 245)
+texture = ExtResource("6_06q5d")
+centered = false
+
+[node name="noise" type="Sprite2D" parent="canvas/scroll/knight/bg" unique_id=307861323 groups=["noise"]]
+visible = false
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+texture = ExtResource("25_1payk")
+script = ExtResource("14_xk3yb")
+fps = 12
+
+[node name="Tennabg" type="Sprite2D" parent="canvas/scroll/knight/bg" unique_id=1077418768]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+texture = ExtResource("7_7w8pu")
+
+[node name="transition_assets" type="Node2D" parent="canvas/scroll/knight" unique_id=1477461115]
+
+[node name="slash_left" type="Polygon2D" parent="canvas/scroll/knight/transition_assets" unique_id=1326781968]
+clip_children = 1
+polygon = PackedVector2Array(0, 0, 640, 480, 0, 480)
+uv = PackedVector2Array(-123.33368, -247.33298, -150.66699, -89.99965, 63.999695, -57.999634)
+
+[node name="slash_right" type="Polygon2D" parent="canvas/scroll/knight/transition_assets" unique_id=528108439]
+clip_children = 1
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 480)
+uv = PackedVector2Array(-123.33368, -247.33298, -150.66699, -89.99965, 63.999695, -57.999634)
+
+[node name="slash_graphic" type="Sprite2D" parent="canvas/scroll/knight/transition_assets" unique_id=1467725812]
+position = Vector2(-28, -21)
+rotation = -0.92676985
+scale = Vector2(4, 1)
+texture = ExtResource("14_66x5i")
+
+[node name="slash_flash" type="Polygon2D" parent="canvas/scroll/knight/transition_assets" unique_id=1412667670]
+visible = false
+color = Color(1, 0.3372549, 0.3372549, 1)
+polygon = PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75)
+
+[node name="afterimage_generator" type="Node2D" parent="canvas/scroll/knight" unique_id=2139695699 node_paths=PackedStringArray("target")]
+modulate = Color(1, 1, 1, 0.5882353)
+script = ExtResource("6_mprrp")
+target = NodePath("../knight")
+velocity = Vector2(20, 0)
+spawn_rate = 0.175
+lifetime = 1.5
+update_framerate = 30
+shift_distance = 11.602
+
+[node name="knight" type="AnimatedSprite2D" parent="canvas/scroll/knight" unique_id=608682292]
+position = Vector2(360, 255)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_qbw4b")
+flip_h = true
+
+[node name="knight_float" type="AnimationPlayer" parent="canvas/scroll/knight" unique_id=374569559]
+root_node = NodePath("../../../..")
+libraries/ = SubResource("AnimationLibrary_ev6af")
+autoplay = &"new_animation"
+script = ExtResource("7_61mqk")
+
+[node name="Intro" type="AudioStreamPlayer" parent="canvas/scroll/knight" unique_id=736326202]
+stream = ExtResource("40_3e5ps")
+
+[node name="berdly" type="Control" parent="canvas/scroll" unique_id=1853253415]
+custom_minimum_size = Vector2(640, 480)
+clip_contents = true
+layout_mode = 2
+offset_transform_enabled = true
+script = ExtResource("27_cqjg0")
+
+[node name="transition" type="AnimationPlayer" parent="canvas/scroll/berdly" unique_id=131763915]
+libraries/ = SubResource("AnimationLibrary_1payk")
+script = ExtResource("7_61mqk")
+
+[node name="black" type="ColorRect" parent="canvas/scroll/berdly" unique_id=503978335]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="canvas/scroll/berdly" unique_id=549466578 groups=["bg"]]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 102.0
+offset_right = 140.0
+offset_bottom = 168.0
+color = Color(0.85882354, 0.3529412, 1, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="canvas/scroll/berdly" unique_id=2033906577 groups=["bg"]]
+layout_mode = 0
+offset_left = 394.0
+offset_top = 104.0
+offset_right = 460.0
+offset_bottom = 170.0
+color = Color(0.99607843, 1, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="canvas/scroll/berdly" unique_id=1231161145 groups=["bg"]]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 160.0
+offset_right = 198.0
+offset_bottom = 226.0
+color = Color(0.99607843, 1, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="canvas/scroll/berdly" unique_id=959169606 groups=["bg"]]
+layout_mode = 0
+offset_left = 452.0
+offset_top = 162.0
+offset_right = 518.0
+offset_bottom = 228.0
+color = Color(0.85882354, 0.3529412, 1, 1)
+
+[node name="Parallax2D" type="Parallax2D" parent="canvas/scroll/berdly" unique_id=884922428 groups=["bg"]]
+scroll_offset = Vector2(152, 206)
+repeat_size = Vector2(80, 80)
+autoscroll = Vector2(20, 20)
+repeat_times = 6
+script = ExtResource("6_7w8pu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="canvas/scroll/berdly/Parallax2D" unique_id=902204434]
+material = SubResource("ShaderMaterial_8qav3")
+position = Vector2(346, 137)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_smlio")
+autoplay = "default"
+frame_progress = 0.60809654
+
+[node name="Parallax2D2" type="Parallax2D" parent="canvas/scroll/berdly" unique_id=329758427 groups=["bg"]]
+repeat_size = Vector2(120, 120)
+autoscroll = Vector2(10, 10)
+repeat_times = 6
+script = ExtResource("6_7w8pu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="canvas/scroll/berdly/Parallax2D2" unique_id=1999343049]
+modulate = Color(1, 1, 1, 0.46666667)
+material = SubResource("ShaderMaterial_8qav3")
+position = Vector2(299, 210)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_smlio")
+autoplay = "default"
+frame_progress = 0.30780417
+
+[node name="bg" type="AnimatedSprite2D" parent="canvas/scroll/berdly" unique_id=705078325 groups=["bg"]]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_8qav3")
+autoplay = "default"
+frame_progress = 0.60892
+
+[node name="Berdlystatue" type="Sprite2D" parent="canvas/scroll/berdly" unique_id=1579183372]
+position = Vector2(312, -138)
+scale = Vector2(2, 2)
+texture = ExtResource("50_hpi4w")
+
+[node name="kris" type="AnimatedSprite2D" parent="canvas/scroll/berdly" unique_id=1887776848]
+position = Vector2(188, 331)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_apgl1")
+
+[node name="berdly" type="AnimatedSprite2D" parent="canvas/scroll/berdly" unique_id=1938813054]
+position = Vector2(270, 329)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_iorip")
+autoplay = "default"
+
+[node name="noelle" type="AnimatedSprite2D" parent="canvas/scroll/berdly" unique_id=1401909447]
+position = Vector2(371, 313)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_5aana")
+
+[node name="balloon" parent="canvas/scroll/berdly" unique_id=1901376363 groups=["bg"] instance=ExtResource("9_p4gfu")]
+position = Vector2(498, 271)
+scale = Vector2(2, 2)
+
+[node name="balloon2" parent="canvas/scroll/berdly" unique_id=237518924 groups=["bg"] instance=ExtResource("9_p4gfu")]
+position = Vector2(591, 319)
+scale = Vector2(2, 2)
+
+[node name="balloon3" parent="canvas/scroll/berdly" unique_id=1770232496 groups=["bg"] instance=ExtResource("9_p4gfu")]
+position = Vector2(108, 300)
+scale = Vector2(2, 2)
+
+[node name="balloon4" parent="canvas/scroll/berdly" unique_id=791361908 groups=["bg"] instance=ExtResource("9_p4gfu")]
+position = Vector2(410, 320)
+scale = Vector2(2, 2)
+
+[node name="Intro" type="AudioStreamPlayer" parent="canvas/scroll/berdly" unique_id=1233346779]
+stream = ExtResource("67_0jtmm")
+
+[node name="weirdly" type="Control" parent="canvas/scroll" unique_id=84340029]
+custom_minimum_size = Vector2(640, 480)
+clip_contents = true
+layout_mode = 2
+
+[node name="transition" type="AnimationPlayer" parent="canvas/scroll/weirdly" unique_id=2075989543]
+libraries/ = SubResource("AnimationLibrary_0c38n")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="canvas/scroll/weirdly" unique_id=1563590679]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_wlakc")
+autoplay = "default"
+frame_progress = 0.26352695
+
+[node name="Berdly" type="Sprite2D" parent="canvas/scroll/weirdly" unique_id=240772418]
+position = Vector2(516, 230)
+scale = Vector2(2, 2)
+texture = ExtResource("16_7gyn1")
+
+[node name="GPUParticles2D5" type="GPUParticles2D" parent="canvas/scroll/weirdly" unique_id=1219689136]
+position = Vector2(306, 39)
+amount = 53
+texture = ExtResource("17_vjrym")
+lifetime = 15.0
+preprocess = 2.0
+interpolate = false
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_mg5pw")
+
+[node name="GPUParticles2D6" type="GPUParticles2D" parent="canvas/scroll/weirdly" unique_id=1935038141]
+position = Vector2(305, 39)
+amount = 3
+texture = ExtResource("18_mg5pw")
+lifetime = 20.770000000000003
+preprocess = 2.0
+interpolate = false
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_ansi0")
+
+[node name="crazy snow" type="GPUParticles2D" parent="canvas/scroll/weirdly" unique_id=1540083105]
+position = Vector2(320, 480)
+emitting = false
+amount = 300
+texture = ExtResource("72_0c38n")
+lifetime = 1.11
+interpolate = false
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_0c38n")
+
+[node name="modulate" type="Control" parent="canvas/scroll/weirdly" unique_id=1170279097]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 0
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 360.0
+offset_bottom = 520.0
+
+[node name="Parallax2D2" type="Parallax2D" parent="canvas/scroll/weirdly/modulate" unique_id=2100431774]
+rotation = 1.5707964
+repeat_size = Vector2(128, 128)
+autoscroll = Vector2(-1200, 1200)
+repeat_times = 14
+script = ExtResource("6_7w8pu")
+framerate = 30
+
+[node name="Sprite2D2" type="Sprite2D" parent="canvas/scroll/weirdly/modulate/Parallax2D2" unique_id=200481924]
+modulate = Color(1, 1, 1, 0.48235294)
+position = Vector2(185, -189)
+rotation = -1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("6_06q5d")
+
+[node name="Parallax2D" type="Parallax2D" parent="canvas/scroll/weirdly/modulate" unique_id=818852353]
+repeat_size = Vector2(128, 128)
+autoscroll = Vector2(-1000, 1000)
+repeat_times = 14
+script = ExtResource("6_7w8pu")
+framerate = 30
+
+[node name="Sprite2D" type="Sprite2D" parent="canvas/scroll/weirdly/modulate/Parallax2D" unique_id=824221615]
+position = Vector2(186, 183)
+scale = Vector2(2, 2)
+texture = ExtResource("6_06q5d")
+
+[node name="TextureRect" type="TextureRect" parent="canvas/scroll/weirdly/modulate" unique_id=1985981357]
+layout_mode = 0
+offset_left = 320.0
+offset_top = -480.0
+offset_right = 800.0
+offset_bottom = 160.0
+rotation = 1.5707964
+texture = SubResource("GradientTexture1D_8qav3")
+
+[node name="ColorRect" type="ColorRect" parent="canvas/scroll/weirdly" unique_id=1501312181]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(1, 1, 1, 0)
+
+[node name="Intro" type="AudioStreamPlayer" parent="canvas/scroll/weirdly" unique_id=415988061]
+stream = ExtResource("76_p45yy")
+
+[node name="lake" type="Control" parent="canvas/scroll" unique_id=1537106313]
+custom_minimum_size = Vector2(640, 480)
+clip_contents = true
+layout_mode = 2
+metadata/skip_sfx = true
+
+[node name="transition" type="AnimationPlayer" parent="canvas/scroll/lake" unique_id=1766194852]
+libraries/ = SubResource("AnimationLibrary_yh3t7")
+
+[node name="bg" type="AnimatedSprite2D" parent="canvas/scroll/lake" unique_id=1711392109]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_qvvyj")
+autoplay = "default"
+frame_progress = 0.58447534
+
+[node name="Wink" type="Sprite2D" parent="canvas/scroll/lake" unique_id=1391043404]
+visible = false
+position = Vector2(421, 194)
+scale = Vector2(2, 2)
+texture = ExtResource("43_6147j")
+
+[node name="susie" type="AnimatedSprite2D" parent="canvas/scroll/lake" unique_id=1501538981]
+position = Vector2(369, 242)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_hjack")
+autoplay = "default"
+script = ExtResource("46_0w6hp")
+
+[node name="ColorRect" type="ColorRect" parent="canvas/scroll/lake" unique_id=1048392730]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="canvas/scroll/lake/ColorRect" unique_id=2129737051]
+position = Vector2(377, 245)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_5my6a")
+frame = 3
+frame_progress = 1.0
+
+[node name="ColorRect2" type="ColorRect" parent="canvas/scroll/lake/ColorRect" unique_id=46486877]
+visible = false
+layout_mode = 0
+offset_left = 88.0
+offset_top = 251.0
+offset_right = 90.0
+offset_bottom = 253.0
+color = Color(1, 0, 0, 1)
+
+[node name="Intro" type="AudioStreamPlayer" parent="canvas/scroll/lake" unique_id=1277375520]
+stream = ExtResource("102_3e5ps")
+
+[node name="top" type="ColorRect" parent="." unique_id=2075822013]
+z_index = 3
+texture_filter = 1
+offset_right = 640.0
+offset_bottom = 58.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="top" unique_id=1145658837]
+layout_mode = 0
+offset_top = 58.0
+offset_right = 640.0
+offset_bottom = 60.0
+color = Color(0.16862746, 0.16862746, 0.16862746, 1)
+
+[node name="modulate" type="Control" parent="top" unique_id=769315426]
+anchors_preset = 0
+offset_top = 58.0
+offset_right = 40.0
+offset_bottom = 98.0
+
+[node name="arrowL" type="TextureRect" parent="top/modulate" unique_id=4391221]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -38.0
+offset_right = 18.0
+offset_bottom = -27.0
+scale = Vector2(2, 2)
+texture = ExtResource("2_0vo82")
+stretch_mode = 2
+flip_h = true
+
+[node name="arrowR" type="TextureRect" parent="top/modulate" unique_id=154731401]
+layout_mode = 0
+offset_left = 608.0
+offset_top = -38.0
+offset_right = 620.0
+offset_bottom = -27.0
+scale = Vector2(2, 2)
+texture = ExtResource("2_0vo82")
+stretch_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="top/modulate" unique_id=1462637526]
+layout_mode = 0
+offset_left = 30.0
+offset_top = -58.0
+offset_right = 319.0
+offset_bottom = -28.0
+scale = Vector2(2, 2)
+theme_override_constants/separation = 21
+alignment = 1
+
+[node name="chapter" type="TextureRect" parent="top/modulate/HBoxContainer2" unique_id=996087027]
+layout_mode = 2
+size_flags_vertical = 4
+offset_transform_scale = Vector2(2, 2)
+texture = ExtResource("4_0vo82")
+stretch_mode = 2
+
+[node name="song_name" type="Label" parent="top/modulate/HBoxContainer2" unique_id=247404606]
+custom_minimum_size = Vector2(156, 0)
+layout_mode = 2
+text = "BERDLY'S SERENADE SPECTACULAR"
+label_settings = SubResource("LabelSettings_adtkm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="top/modulate/HBoxContainer2" unique_id=668417025]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="star" type="TextureRect" parent="top/modulate/HBoxContainer2/HBoxContainer" unique_id=1448163052]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("106_0jtmm")
+stretch_mode = 2
+
+[node name="rank" type="Label" parent="top/modulate/HBoxContainer2/HBoxContainer" unique_id=2021239229]
+layout_mode = 2
+text = "RANK: A"
+label_settings = SubResource("LabelSettings_adtkm")
+vertical_alignment = 1
+
+[node name="bottom" type="ColorRect" parent="." unique_id=255883700]
+z_index = 3
+texture_filter = 1
+offset_top = 422.0
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="bottom" unique_id=536853146]
+layout_mode = 0
+offset_top = -2.0
+offset_right = 640.0
+color = Color(0.16862746, 0.16862746, 0.16862746, 1)
+
+[node name="options" type="HBoxContainer" parent="bottom" unique_id=947513132]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 58.0
+theme_override_constants/separation = 140
+alignment = 1
+
+[node name="peers" type="Label" parent="bottom/options" unique_id=783062533]
+layout_mode = 2
+text = "CREDITS"
+label_settings = SubResource("LabelSettings_8qav3")
+
+[node name="Label" type="Label" parent="bottom/options" unique_id=1190426596]
+layout_mode = 2
+text = "PLAY"
+label_settings = SubResource("LabelSettings_8qav3")
+
+[node name="Label2" type="Label" parent="bottom/options" unique_id=1003691578]
+layout_mode = 2
+text = "CONFIG"
+label_settings = SubResource("LabelSettings_8qav3")
+
+[node name="tenna_selection" type="HBoxContainer" parent="bottom" unique_id=463578518]
+visible = false
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 58.0
+theme_override_constants/separation = 140
+alignment = 1
+
+[node name="story" type="Label" parent="bottom/tenna_selection" unique_id=1798658390]
+layout_mode = 2
+text = "FEACHER + GASH"
+label_settings = SubResource("LabelSettings_8qav3")
+
+[node name="freeplay" type="Label" parent="bottom/tenna_selection" unique_id=490223492]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+text = "FEACHER"
+label_settings = SubResource("LabelSettings_8qav3")
+
+[node name="soul" type="AnimatedSprite2D" parent="." unique_id=1229857525]
+unique_name_in_owner = true
+z_index = 3
+texture_filter = 1
+position = Vector2(135, 36)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_7o1ua")
+
+[node name="soul_trail" type="Node2D" parent="." unique_id=562319077 node_paths=PackedStringArray("target")]
+z_index = 3
+texture_filter = 1
+script = ExtResource("20_adtkm")
+target = NodePath("../soul")
+spawn_rate = 0.05
+lifetime = 0.1
+
+[node name="MenuTheme" type="AudioStreamPlayer" parent="." unique_id=743898260]
+stream = SubResource("AudioStreamRandomizer_3pmpl")
+bus = &"Music"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2147120335]
+visible = false
+texture_filter = 1
+offset_left = -61.0
+offset_top = -60.0
+offset_right = 724.0
+offset_bottom = 556.0
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ColorRect" unique_id=1056892909]
+libraries/ = SubResource("AnimationLibrary_xitfn")
+autoplay = &"new_animation"
+
+[node name="Timer" type="Timer" parent="." unique_id=1017975650]
+
+[connection signal="animation_changed" from="canvas/scroll/lake/susie" to="canvas/scroll/lake/susie" method="_on_animation_changed"]
+[connection signal="animation_finished" from="canvas/scroll/lake/susie" to="canvas/scroll/lake/susie" method="_on_animation_finished"]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://beax5vbxwfxxf"]
+
+[ext_resource type="Script" uid="uid://bj7tgh8jkngdx" path="res://noah/game/character.gd" id="1_3fpog"]
+[ext_resource type="SpriteFrames" uid="uid://b2nhmqs3865uq" path="res://deltamod/deltamod/assets/characters/lake-song/kris/krisB.res" id="2_qbg6b"]
+
+[node name="Kris" type="Node2D" unique_id=913851684 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_3fpog")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"down",
+&"idle": &"idle",
+&"left": &"left",
+&"right": &"right",
+&"up": &"up"
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=13685289]
+texture_filter = 1
+sprite_frames = ExtResource("2_qbg6b")
+animation = &"idle"
+offset = Vector2(-1.49, -1.01)

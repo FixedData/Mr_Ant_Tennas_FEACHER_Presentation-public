@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://bgxmx58ifh0jv"]
+
+[ext_resource type="Script" uid="uid://dagsfs12ony0j" path="res://deltamod/deltamod/assets/scenes/pause/pause_scene.gd" id="1_vn2du"]
+[ext_resource type="FontFile" uid="uid://0yxonlx6x4bs" path="res://deltamod/deltamod/assets/fonts/pixeloppsc-bold_bmp.fnt" id="3_tp233"]
+[ext_resource type="Texture2D" uid="uid://bdacn0a1pytnq" path="res://deltamod/deltamod/assets/scenes/pause/resources/minisoul.png" id="4_gbe72"]
+[ext_resource type="Script" uid="uid://bghy0a0e2igd4" path="res://deltamod/modules/afterimage_0_velocity.gd" id="4_x2oao"]
+[ext_resource type="Texture2D" uid="uid://dmr8pral6nlf" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttonnames1.png" id="6_gbe72"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="7_tp233"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wlakc"]
+font = ExtResource("3_tp233")
+
+[sub_resource type="LabelSettings" id="LabelSettings_8qav3"]
+font = ExtResource("3_tp233")
+font_size = 12
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8qav3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_gbe72")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_g88kh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("y offset:offset_transform_position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -40)]
+}
+
+[sub_resource type="Animation" id="Animation_ul2yg"]
+resource_name = "appear"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("y offset:offset_transform_position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(0.5, 0.5),
+"update": 0,
+"values": [Vector2(0, -40), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_0chj6"]
+resource_name = "hide"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("y offset:offset_transform_position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(2, 2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -40)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fen76"]
+_data = {
+&"RESET": SubResource("Animation_g88kh"),
+&"appear": SubResource("Animation_ul2yg"),
+&"hide": SubResource("Animation_0chj6")
+}
+
+[node name="Control" type="CanvasLayer" unique_id=792836525]
+process_mode = 2
+scale = Vector2(2, 2)
+transform = Transform2D(2, 0, 0, 2, 0, 0)
+script = ExtResource("1_vn2du")
+
+[node name="y offset" type="Control" parent="." unique_id=527880698]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -40)
+
+[node name="ColorRect" type="ColorRect" parent="y offset" unique_id=2135467300]
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="options" type="HBoxContainer" parent="y offset" unique_id=1934607779]
+texture_filter = 1
+layout_mode = 0
+offset_left = 59.0
+offset_top = 10.0
+offset_right = 129.0
+offset_bottom = 62.0
+theme_override_constants/separation = 17
+
+[node name="text rect" type="TextureRect" parent="y offset" unique_id=634847879]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 12.0
+offset_right = 44.0
+offset_bottom = 30.0
+texture = ExtResource("6_gbe72")
+stretch_mode = 2
+
+[node name="time box" type="VBoxContainer" parent="y offset" unique_id=310583723]
+layout_mode = 0
+offset_top = 40.0
+offset_right = 40.0
+offset_bottom = 68.0
+theme_override_constants/separation = -4
+
+[node name="Time" type="Label" parent="y offset/time box" unique_id=2046479063]
+layout_mode = 2
+text = "TIME"
+label_settings = SubResource("LabelSettings_wlakc")
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="y offset/time box" unique_id=1933978345]
+texture_filter = 1
+layout_mode = 2
+text = "00:00"
+label_settings = SubResource("LabelSettings_8qav3")
+horizontal_alignment = 1
+
+[node name="soul" type="AnimatedSprite2D" parent="." unique_id=567010025]
+unique_name_in_owner = true
+texture_filter = 1
+position = Vector2(52.5, 19.5)
+sprite_frames = SubResource("SpriteFrames_8qav3")
+
+[node name="afterimage" type="Node2D" parent="." unique_id=1388862937 node_paths=PackedStringArray("target")]
+texture_filter = 1
+script = ExtResource("4_x2oao")
+apply_offset = true
+target = NodePath("../soul")
+spawn_rate = 0.05
+lifetime = 0.285
+update_framerate = 30
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1026701016]
+libraries/ = SubResource("AnimationLibrary_fen76")
+script = ExtResource("7_tp233")

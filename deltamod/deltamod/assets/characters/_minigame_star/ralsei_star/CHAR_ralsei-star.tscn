@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d2lgagdsqd4fm"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_7dj1x"]
+[ext_resource type="SpriteFrames" uid="uid://dhtby3cmlbfed" path="res://deltamod/deltamod/assets/characters/_minigame_star/ralsei_star/ralsei.res" id="2_suqwn"]
+
+[node name="CharRalseiStar" type="Node2D" unique_id=2062059192 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_7dj1x")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"sing",
+&"left": &"sing",
+&"right": &"sing",
+&"up": &"sing"
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1120862068]
+sprite_frames = ExtResource("2_suqwn")
+animation = &"sing"

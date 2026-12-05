@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cdhvaf2nxeh47"]
+
+[ext_resource type="Texture2D" uid="uid://q067nnhqo8nh" path="res://deltamod/deltamod/assets/images/attack_decals/berdlyslash1.png" id="1_6t8mc"]
+[ext_resource type="Texture2D" uid="uid://k12wrfsocng0" path="res://deltamod/deltamod/assets/images/attack_decals/berdlyslash2.png" id="2_aqo8h"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6t8mc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_aqo8h")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]

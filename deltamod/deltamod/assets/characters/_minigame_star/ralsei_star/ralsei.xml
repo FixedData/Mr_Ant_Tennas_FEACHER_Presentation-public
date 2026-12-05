@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="homoralsei.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="175" y="0" width="26" height="50" frameX="-7" frameY="2" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="idle0001" x="148" y="0" width="27" height="50" frameX="-4" frameY="2" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="idle0002" x="148" y="50" width="27" height="50" frameX="-4" frameY="2" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="idlesing0000" x="115" y="0" width="33" height="49" frameX="-3" frameY="1" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="idlesing0001" x="0" y="45" width="34" height="49" frameX="-3" frameY="1" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="sing0000" x="82" y="0" width="33" height="49" frameX="-3" frameY="1" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="sing0001" x="34" y="45" width="34" height="49" frameX="-3" frameY="1" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="OOYAH0000" x="0" y="0" width="41" height="45" frameX="2" frameY="-3" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="OOYAH0001" x="41" y="0" width="41" height="44" frameX="2" frameY="-4" frameWidth="37" frameHeight="46"/>
+	<SubTexture name="surprise0000" x="0" y="94" width="29" height="49" frameX="-4" frameY="1" frameWidth="37" frameHeight="46"/>
+</TextureAtlas>

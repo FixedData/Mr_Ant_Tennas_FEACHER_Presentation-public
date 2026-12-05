@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Chart" format=3 uid="uid://kugn3l7uig0o"]
+
+[ext_resource type="Script" uid="uid://bvrhk01mogilj" path="res://noah/resources/chart.gd" id="1_g0fph"]
+
+[resource]
+script = ExtResource("1_g0fph")
+chart_data = {
+"version": 2
+}
+metadata/_custom_type_script = "uid://bvrhk01mogilj"

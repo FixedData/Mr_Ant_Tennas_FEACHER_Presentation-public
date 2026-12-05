@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath=" noelleMAD.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="50" y="50" width="24" height="50" frameX="-7" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="idle0001" x="79" y="0" width="25" height="50" frameX="-6" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="idle0002" x="0" y="0" width="27" height="50" frameX="-3" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="idle0003" x="27" y="0" width="26" height="50" frameX="-4" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="idle0004" x="74" y="50" width="24" height="50" frameX="-6" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="u0000" x="128" y="0" width="23" height="51" frameX="-7" frameY="-3" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="u0001" x="0" y="100" width="23" height="49" frameX="-7" frameY="-5" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="d0000" x="104" y="50" width="24" height="47" frameX="-7" frameY="-7" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="d0001" x="128" y="51" width="23" height="49" frameX="-8" frameY="-5" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="l0000" x="53" y="0" width="26" height="50" frameX="-5" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="l0001" x="104" y="0" width="24" height="50" frameX="-6" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="r0000" x="0" y="50" width="25" height="50" frameX="-8" frameY="-4" frameWidth="37" frameHeight="52"/>
+	<SubTexture name="r0001" x="25" y="50" width="25" height="50" frameX="-8" frameY="-4" frameWidth="37" frameHeight="52"/>
+</TextureAtlas>

@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://ds7nu663u0oqk"]
+
+[ext_resource type="Texture2D" uid="uid://bmevn1eaortaa" path="res://deltamod/deltamod/assets/box_frame.png" id="1_gwpph"]
+[ext_resource type="Script" uid="uid://cjng7rd8d5s8b" path="res://deltamod/deltamod/assets/scenes/options/options_scene.gd" id="2_e83rn"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="3_kqko4"]
+[ext_resource type="Texture2D" uid="uid://cfvxuam2q1qpm" path="res://deltamod/deltamod/assets/scenes/start/resources/ui/arrow.png" id="4_6bpk3"]
+[ext_resource type="Texture2D" uid="uid://bahfvlowc3fek" path="res://deltamod/deltamod/assets/game/soul.png" id="4_i6jex"]
+[ext_resource type="Script" uid="uid://bs1amojmqx2sc" path="res://deltamod/modules/afterimage.gd" id="6_ijglv"]
+[ext_resource type="AudioStream" uid="uid://bas3p1rlp31mi" path="res://deltamod/deltamod/assets/sounds/snd_exitt.wav" id="7_qog8o"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e83rn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_i6jex")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="OptionsScene" type="NinePatchRect" unique_id=1012017968]
+texture_filter = 1
+offset_right = 480.0
+offset_bottom = 288.0
+texture = ExtResource("1_gwpph")
+region_rect = Rect2(0, 0, 75, 75)
+patch_margin_left = 26
+patch_margin_top = 26
+patch_margin_right = 26
+patch_margin_bottom = 26
+script = ExtResource("2_e83rn")
+
+[node name="config title" type="Label" parent="." unique_id=1973363608]
+layout_mode = 0
+offset_top = -7.0
+offset_right = 480.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0.84313726, 0.84313726, 0.84313726, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("3_kqko4")
+theme_override_font_sizes/font_size = 32
+text = "CONFIG"
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2109323179]
+clip_contents = true
+layout_mode = 0
+offset_left = 26.0
+offset_top = 28.0
+offset_right = 454.0
+offset_bottom = 264.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 24
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=159415119]
+layout_mode = 2
+mouse_filter = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer" unique_id=1448233171]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="arrowUp" type="TextureRect" parent="." unique_id=1403264543]
+layout_mode = 0
+offset_left = 443.0
+offset_top = 30.0
+offset_right = 455.0
+offset_bottom = 41.0
+rotation = -1.5707964
+scale = Vector2(2, 2)
+pivot_offset = Vector2(6, 5.5)
+texture = ExtResource("4_6bpk3")
+stretch_mode = 2
+
+[node name="arrowUp2" type="TextureRect" parent="." unique_id=917483114]
+layout_mode = 0
+offset_left = 443.0
+offset_top = 248.0
+offset_right = 455.0
+offset_bottom = 259.0
+rotation = 1.5707964
+scale = Vector2(2, 2)
+pivot_offset = Vector2(6, 5.5)
+texture = ExtResource("4_6bpk3")
+stretch_mode = 2
+
+[node name="soul" type="AnimatedSprite2D" parent="." unique_id=1414308109]
+sprite_frames = SubResource("SpriteFrames_e83rn")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=536167740]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Timer" type="Timer" parent="." unique_id=535373759]
+wait_time = 0.25
+
+[node name="soul_afterimage" type="Node2D" parent="." unique_id=1550761088 node_paths=PackedStringArray("target")]
+script = ExtResource("6_ijglv")
+target = NodePath("../soul")
+spawn_rate = 0.1
+lifetime = 0.285
+
+[node name="exit_snd" type="AudioStreamPlayer" parent="." unique_id=1986774514]
+stream = ExtResource("7_qog8o")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

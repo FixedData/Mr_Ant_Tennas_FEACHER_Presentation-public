@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dc8cig5nm15xj"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_gqqgm"]
+[ext_resource type="SpriteFrames" uid="uid://c2ynqs5ddydko" path="res://deltamod/deltamod/assets/characters/tenna/Tenna.res" id="2_gqqgm"]
+
+[node name="Tenna" type="Node2D" unique_id=1315187757 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_gqqgm")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"backshot": &"backshot",
+&"battle transition": &"battle transition",
+&"down": &"down",
+&"idle": &"idle",
+&"left": &"left",
+&"lovey": &"lovey",
+&"off_down": &"off down",
+&"off_normal": &"off normal",
+&"point": &"point",
+&"point_up": &"point up",
+&"right": &"right",
+&"tie": &"tie",
+&"tv_time": &"tv time",
+&"tvdown": &"tvdown",
+&"tvup": &"tvup",
+&"up": &"up"
+})
+offsets = Dictionary[StringName, Vector2]({
+&"backshot": Vector2(-2, -11),
+&"down": Vector2(2, -15),
+&"idle": Vector2(14, -1),
+&"left": Vector2(2, -13),
+&"off down": Vector2(-1, -15),
+&"off normal": Vector2(-1, -15),
+&"point up": Vector2(-5, -16),
+&"right": Vector2(1, -13),
+&"tv time": Vector2(-1, -15),
+&"up": Vector2(-6, -16)
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953720742]
+texture_filter = 1
+position = Vector2(14, -1)
+sprite_frames = ExtResource("2_gqqgm")
+animation = &"idle"
+frame_progress = 0.61998403

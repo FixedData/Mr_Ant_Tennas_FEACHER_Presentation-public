@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="tennalines.png" width="5493" height="84">
+	<SubTexture name="lines0000" x="0" y="0" width="301" height="82" frameX="-1" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0001" x="306" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0002" x="611" y="0" width="301" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0003" x="917" y="0" width="301" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0004" x="1223" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0005" x="1528" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0006" x="1833" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0007" x="2138" y="0" width="302" height="82" frameX="-0" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0008" x="2445" y="0" width="301" height="82" frameX="-1" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0009" x="2751" y="0" width="302" height="82" frameX="-0" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0010" x="4278" y="0" width="300" height="83" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0011" x="5193" y="0" width="300" height="84" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0012" x="3058" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0013" x="3363" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0014" x="3668" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0015" x="4583" y="0" width="300" height="83" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0016" x="4888" y="0" width="300" height="83" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+	<SubTexture name="lines0017" x="3973" y="0" width="300" height="82" frameX="-2" frameY="-0" frameWidth="303" frameHeight="84"/>
+</TextureAtlas>

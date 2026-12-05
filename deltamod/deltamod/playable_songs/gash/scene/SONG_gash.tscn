@@ -1,0 +1,1117 @@
+[gd_scene format=3 uid="uid://barvroacdjy8n"]
+
+[ext_resource type="Script" uid="uid://d0fiyomf3g4cj" path="res://deltamod/deltamod/playable_songs/gash/scene/SONG_gash.gd" id="1_qr607"]
+[ext_resource type="Script" uid="uid://dvq4aklt38frn" path="res://deltamod/_override/deltarune_playstate.gd" id="2_4xr5v"]
+[ext_resource type="Resource" uid="uid://kyk0hdw1f3hp" path="res://deltamod/deltamod/assets/resources/darkworld_ui_skin.tres" id="3_4xr5v"]
+[ext_resource type="Script" uid="uid://b4lmffueni5k" path="res://noah/game/camera_controller.gd" id="4_xkxjf"]
+[ext_resource type="Texture2D" uid="uid://csk5rvk1xy20t" path="res://deltamod/deltamod/assets/game/tenna/snow_bg.png" id="6_n80be"]
+[ext_resource type="PackedScene" uid="uid://clntlk8fge6ml" path="res://deltamod/deltamod/assets/game/knight/fountain.tscn" id="6_ybcr2"]
+[ext_resource type="Texture2D" uid="uid://dlyb44p0fh7ig" path="res://deltamod/deltamod/assets/game/knight/texture2.png" id="7_ov04d"]
+[ext_resource type="Texture2D" uid="uid://535362usdypw" path="res://deltamod/deltamod/assets/game/knight/texture1.png" id="8_3l3pu"]
+[ext_resource type="Shader" uid="uid://bqcsom844fr88" path="res://deltamod/deltamod/playable_songs/gash/scene/rimlight.gdshader" id="9_3voto"]
+[ext_resource type="Texture2D" uid="uid://bxydwr58advy4" path="res://deltamod/deltamod/assets/game/knight/knightbg2.png" id="9_w8g2p"]
+[ext_resource type="Texture2D" uid="uid://ca8l2sxnsu48a" path="res://deltamod/deltamod/assets/game/knight/knightbg2lines.png" id="10_rt34w"]
+[ext_resource type="PackedScene" uid="uid://hklx82q30f1a" path="res://deltamod/deltamod/assets/characters/kris/kris.tscn" id="10_v1svh"]
+[ext_resource type="Script" uid="uid://c50fci0fv3jxh" path="res://deltamod/deltamod/playable_songs/gash/scene/Gash Events.gd" id="10_x8p6k"]
+[ext_resource type="PackedScene" uid="uid://bo7hsbrfs6goj" path="res://deltamod/deltamod/assets/characters/susie/susie.tscn" id="11_jgojo"]
+[ext_resource type="PackedScene" uid="uid://c5frqmxge2yx3" path="res://deltamod/deltamod/playable_songs/gash/scene/gash_stage_3.tscn" id="11_rt34w"]
+[ext_resource type="PackedScene" uid="uid://bm0neclf8nsas" path="res://deltamod/deltamod/assets/characters/ralsei/ralsei.tscn" id="12_bia51"]
+[ext_resource type="PackedScene" uid="uid://bkb58sjsrsucl" path="res://deltamod/deltamod/assets/characters/knight/knight.tscn" id="14_pya7o"]
+[ext_resource type="PackedScene" uid="uid://cxxlhh5br7cvb" path="res://deltamod/deltamod/assets/game/ui/darkworld_ui.tscn" id="17_krpmy"]
+[ext_resource type="PackedScene" uid="uid://q5vot7lbksmr" path="res://deltamod/deltamod/assets/game/ui/battle_ui.tscn" id="18_gwk70"]
+[ext_resource type="Script" uid="uid://c210oeorgnaa" path="res://deltamod/deltamod/assets/images/UI/char_ui_struct.gd" id="19_0urkh"]
+[ext_resource type="Resource" uid="uid://c0kh13um5d4d2" path="res://deltamod/deltamod/assets/resources/kris_ui_data.tres" id="20_y1xr1"]
+[ext_resource type="Resource" uid="uid://ktp1jp76ndp2" path="res://deltamod/deltamod/assets/resources/susie_ui_data.tres" id="21_03tl5"]
+[ext_resource type="Texture2D" uid="uid://te22hwfky4ev" path="res://deltamod/deltamod/assets/game/ui/images/shards/ahmypenisitson_fireeee1.png" id="21_6jl6m"]
+[ext_resource type="Texture2D" uid="uid://bbkdf62kfv2d6" path="res://deltamod/deltamod/assets/game/ui/images/strum_frame-glass.png" id="21_g6bd8"]
+[ext_resource type="Script" uid="uid://bdak3s5861b02" path="res://deltamod/deltamod/assets/game/ui/darkworld_ui-glass.gd" id="21_ixu30"]
+[ext_resource type="Resource" uid="uid://dgt0hgeinf2or" path="res://deltamod/deltamod/assets/resources/ralsei_ui_data.tres" id="22_0ikh3"]
+[ext_resource type="Script" uid="uid://78aybqq0ham2" path="res://deltamod/deltamod/playable_songs/gash/scene/glass_handler.gd" id="22_avxae"]
+[ext_resource type="Texture2D" uid="uid://dce555m1vug5q" path="res://deltamod/deltamod/assets/game/ui/images/shards/ahmypenisitson_fireeee2.png" id="22_ixu30"]
+[ext_resource type="Texture2D" uid="uid://bgg0hmh58iwfw" path="res://deltamod/deltamod/assets/game/ui/images/shards/ahmypenisitson_fireeee3.png" id="23_4hshl"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="23_4xr5v"]
+[ext_resource type="PackedScene" uid="uid://ce3dgr61438sa" path="res://noah/templates/4key_strums_template.tscn" id="23_lq1f5"]
+[ext_resource type="Texture2D" uid="uid://6y5eg7bccqep" path="res://deltamod/deltamod/assets/game/ui/images/shards/ahmypenisitson_fireeee4.png" id="24_0w7s7"]
+[ext_resource type="AudioStream" uid="uid://k0q6skbufjg6" path="res://deltamod/deltamod/playable_songs/gash/audio/Gash_Inst_295bpm.ogg" id="24_6vdq5"]
+[ext_resource type="Texture2D" uid="uid://b3rqa2b45bq8h" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/krisside.png" id="24_pihki"]
+[ext_resource type="Texture2D" uid="uid://dobbdmrkhq1tr" path="res://deltamod/deltamod/assets/characters/susie/oushit.png" id="25_8pxwj"]
+[ext_resource type="Texture2D" uid="uid://bnfg3xs450of" path="res://deltamod/deltamod/assets/game/ui/images/shards/ahmypenisitson_fireeee5.png" id="25_u6y5f"]
+[ext_resource type="Texture2D" uid="uid://c7c26jtl8hvdu" path="res://deltamod/deltamod/assets/characters/susie/oushi2t.png" id="26_4xr5v"]
+[ext_resource type="Texture2D" uid="uid://dd3rr2i75ssec" path="res://deltamod/deltamod/assets/game/ui/images/shards/ahmypenisitson_fireeee6.png" id="26_8xnwn"]
+[ext_resource type="Texture2D" uid="uid://csd36duxgmx5x" path="res://deltamod/deltamod/assets/characters/ralsei/die1.png" id="26_yfs5o"]
+[ext_resource type="Texture2D" uid="uid://bw10pxrsnkhxc" path="res://deltamod/deltamod/assets/characters/ralsei/t.png" id="28_3voto"]
+[ext_resource type="PackedScene" uid="uid://bdke5m6y8pmqu" path="res://deltamod/deltamod/assets/characters/tenna/tennadefeat.tscn" id="28_yfs5o"]
+[ext_resource type="Script" uid="uid://bmwwitaf5pgwq" path="res://deltamod/deltamod/playable_songs/gash/scene/slash.gd" id="35_ahvyo"]
+[ext_resource type="Texture2D" uid="uid://u2gc6xha14nv" path="res://deltamod/deltamod/assets/game/tenna/slash.png" id="35_n80be"]
+
+[sub_resource type="Gradient" id="Gradient_sypd0"]
+offsets = PackedFloat32Array(0.1977612, 0.5895522)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_oy1xk"]
+gradient = SubResource("Gradient_sypd0")
+fill_from = Vector2(0.33618233, 0.03988604)
+fill_to = Vector2(0.954416, 0.33333334)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_sg0t8"]
+blend_mode = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8qav3"]
+shader = ExtResource("9_3voto")
+shader_parameter/modulate = Color(1, 1, 1, 1)
+shader_parameter/rim_color = Color(0.66999996, 0.70300007, 1, 1)
+shader_parameter/rim_strength = 1.0000000475
+shader_parameter/rim_width = 1
+shader_parameter/light_direction = Vector2(0.5, -0.5)
+shader_parameter/threshold = 0.0
+
+[sub_resource type="Animation" id="Animation_ahvyo"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Susie:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(175, 282.99)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Knight:position:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [469.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Knight:position:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [310.0]
+}
+
+[sub_resource type="Animation" id="Animation_avxae"]
+resource_name = "outro"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Knight:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.8),
+"transitions": PackedFloat32Array(0.5176324, 3.6050022, 1),
+"update": 0,
+"values": [469.0, 480.0, 284.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Knight:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.6333333, 0.8),
+"transitions": PackedFloat32Array(1, 2.4622886, 1),
+"update": 0,
+"values": [310.0, 318.035, 308.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Susie:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.13333334, 0.16666664, 0.2, 0.23333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(171, 282.99), Vector2(177, 282.99), Vector2(173, 282.99), Vector2(175, 282.99)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2bl01"]
+_data = {
+&"RESET": SubResource("Animation_ahvyo"),
+&"outro": SubResource("Animation_avxae")
+}
+
+[sub_resource type="Animation" id="Animation_6jl6m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shards/AhmypenisitsonFireeee1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(77, -180)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("shards/AhmypenisitsonFireeee2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-7, -170)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("shards/AhmypenisitsonFireeee3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-102, -221)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("shards/AhmypenisitsonFireeee4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-79, -175)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("shards/AhmypenisitsonFireeee5:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(100, -210)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("shards/AhmypenisitsonFireeee6:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(49, -234)]
+}
+
+[sub_resource type="Animation" id="Animation_ixu30"]
+resource_name = "float"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shards/AhmypenisitsonFireeee1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(77, -180), Vector2(80, -177), Vector2(77, -180)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("shards/AhmypenisitsonFireeee2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5000001, 2),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2),
+"update": 0,
+"values": [Vector2(-7, -170), Vector2(-7, -167), Vector2(-7, -170), Vector2(-7, -167), Vector2(-7, -170)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("shards/AhmypenisitsonFireeee3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(-102, -221), Vector2(-105, -224), Vector2(-102, -221)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("shards/AhmypenisitsonFireeee4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5000001, 2),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2),
+"update": 0,
+"values": [Vector2(-79, -175), Vector2(-82, -172), Vector2(-79, -175), Vector2(-82, -172), Vector2(-79, -175)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("shards/AhmypenisitsonFireeee5:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector2(100, -210), Vector2(103, -210), Vector2(100, -210)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("shards/AhmypenisitsonFireeee6:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5000001, 2),
+"transitions": PackedFloat32Array(-2, -2, -2, -2, -2),
+"update": 0,
+"values": [Vector2(49, -234), Vector2(49, -237), Vector2(49, -234), Vector2(49, -237), Vector2(49, -234)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4hshl"]
+_data = {
+&"RESET": SubResource("Animation_6jl6m"),
+&"float": SubResource("Animation_ixu30")
+}
+
+[sub_resource type="Animation" id="Animation_4xr5v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node/Camera:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-185, 250)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UI:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("introStuff/ColorRect:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Kris:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Susie:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Ralsei:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node/Camera:zoom")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.9, 0.9)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Knight Stage:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("introStuff/Die1:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("introStuff/T:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("introStuff/Oushi2t:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("introStuff/Oushit:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("introStuff/Oushit:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-327, 270)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("introStuff/Oushi2t:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-318, 272)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Knight:can_shift")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Snow Stage:modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_3voto"]
+resource_name = "intro"
+length = 39.733334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node/Camera:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.5, 1.6, 11.4),
+"transitions": PackedFloat32Array(1, -3.4822006, 1),
+"update": 0,
+"values": [Vector2(-185, 250), Vector2(-185, 250), Vector2(317, 240)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UI:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 13.008),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("introStuff/ColorRect:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 12.805, 12.807, 13.008),
+"transitions": PackedFloat32Array(1, 0, 0, 0),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Kris:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 12.833333, 12.866667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Susie:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 12.833333, 12.866667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Ralsei:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 12.833333, 12.866667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/6/type = "audio"
+tracks/6/imported = false
+tracks/6/enabled = false
+tracks/6/path = NodePath("introStuff/AudioStreamPlayer")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("24_6vdq5")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/6/use_blend = true
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Node/Camera:zoom")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1.5, 2.8666668, 12.233334),
+"transitions": PackedFloat32Array(0.13869628, 1, -1.6817927, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.9, 0.9), Vector2(0.9, 0.9), Vector2(1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Knight Stage:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 25.833334, 39.066666),
+"transitions": PackedFloat32Array(0, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.34901962), Color(1, 1, 1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("introStuff/Die1:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(3.2499683, 3.2666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("introStuff/T:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(3.2499683, 3.2666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("introStuff/Oushi2t:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(3.24986, 3.2666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("introStuff/Oushit:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(3.24986, 3.2666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("introStuff/Oushit:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 3.2333333, 3.2666667),
+"transitions": PackedFloat32Array(0, 0, 1),
+"update": 0,
+"values": [Vector2(-327, 270), Vector2(-328.875, 270), Vector2(-327, 270)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("introStuff/Oushi2t:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(3.2666667, 3.7666667),
+"transitions": PackedFloat32Array(0.2588165, 1),
+"update": 0,
+"values": [Vector2(-318, 272), Vector2(-301.99, 272)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Knight:can_shift")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 12.866668),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/16/type = "method"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("fountain")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(13.033334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"start_shifting"
+}]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Snow Stage:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 6.5333333, 11.633333, 13.033334, 25.833334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0.4862745), Color(1, 1, 1, 0.48627448), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_x8p6k"]
+_data = {
+&"RESET": SubResource("Animation_4xr5v"),
+&"intro": SubResource("Animation_3voto")
+}
+
+[node name="gash" type="Node2D" unique_id=138125275]
+texture_filter = 1
+script = ExtResource("1_qr607")
+enemy_attack_decal = 2
+
+[node name="PlayState" type="Node" parent="." unique_id=1105548611 groups=["playstate"]]
+process_mode = 1
+script = ExtResource("2_4xr5v")
+ui_skin = ExtResource("3_4xr5v")
+camera_bop_strength = Vector2(0, 0)
+ui_bop_strength = Vector2(0, 0)
+metadata/_custom_type_script = "uid://cmgmd88pfh7dd"
+
+[node name="Node" type="Node" parent="." unique_id=743945789]
+
+[node name="Camera" type="Camera2D" parent="Node" unique_id=1969881465]
+position = Vector2(-185, 250)
+zoom = Vector2(0.9, 0.9)
+position_smoothing_speed = 3.0
+
+[node name="CameraController" type="Node" parent="." unique_id=1309664363 node_paths=PackedStringArray("parent_2d") groups=["cameras"]]
+script = ExtResource("4_xkxjf")
+parent_2d = NodePath("../Node/Camera")
+zoom_smoothing = false
+shake_speed = 25.0
+metadata/_custom_type_script = "uid://b4lmffueni5k"
+
+[node name="Snow Stage" type="Sprite2D" parent="." unique_id=1248592674]
+position = Vector2(7, 68)
+scale = Vector2(2, 2)
+texture = ExtResource("6_n80be")
+
+[node name="ColorRect" type="ColorRect" parent="Snow Stage" unique_id=825843731]
+modulate = Color(1, 1, 1, 0)
+offset_left = -24.5
+offset_top = 28.5
+offset_right = 107.0
+offset_bottom = 218.5
+color = Color(0, 0, 0, 1)
+
+[node name="fountain" parent="." unique_id=864151984 instance=ExtResource("6_ybcr2")]
+position = Vector2(176, -83)
+scale = Vector2(2, 2)
+
+[node name="Knight Stage" type="Node2D" parent="." unique_id=1349254899]
+modulate = Color(1, 1, 1, 0)
+
+[node name="Node2D" type="Node2D" parent="Knight Stage" unique_id=959462867]
+modulate = Color(0.24932632, 4.176546e-05, 0.24932432, 1)
+position = Vector2(284, 55)
+
+[node name="Polygon2D" type="Polygon2D" parent="Knight Stage/Node2D" unique_id=1826235310]
+clip_children = 1
+texture = SubResource("GradientTexture2D_oy1xk")
+polygon = PackedVector2Array(70.99237, 36.559822, -76.666, 400, 350, 400, 524, 34)
+uv = PackedVector2Array(7.6583557, 0.13243103, 7.6583557, 65.1222, 63.84012, 62.16009, 64.09715, -1.8400841)
+
+[node name="down" type="Parallax2D" parent="Knight Stage/Node2D/Polygon2D" unique_id=511597548]
+repeat_size = Vector2(240, 240)
+autoscroll = Vector2(-25, 25)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Knight Stage/Node2D/Polygon2D/down" unique_id=1909326700]
+position = Vector2(117, 81)
+scale = Vector2(2, 2)
+texture = ExtResource("7_ov04d")
+centered = false
+
+[node name="up" type="Parallax2D" parent="Knight Stage/Node2D/Polygon2D" unique_id=291054101]
+repeat_size = Vector2(240, 240)
+autoscroll = Vector2(-10, -10)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Knight Stage/Node2D/Polygon2D/up" unique_id=1828477857]
+self_modulate = Color(1, 1, 1, 0.5176471)
+position = Vector2(103, 83)
+scale = Vector2(2, 2)
+texture = ExtResource("8_3l3pu")
+centered = false
+
+[node name="Knight Stage2" type="Node2D" parent="." unique_id=764435593]
+modulate = Color(1, 1, 1, 0)
+z_index = 1
+
+[node name="Parallax2D" type="Parallax2D" parent="Knight Stage2" unique_id=48479200]
+scroll_offset = Vector2(300, 239)
+repeat_size = Vector2(640, 480)
+autoscroll = Vector2(-800, 0)
+repeat_times = 2
+
+[node name="Knightbg2" type="Sprite2D" parent="Knight Stage2/Parallax2D" unique_id=1797958303]
+material = SubResource("CanvasItemMaterial_sg0t8")
+position = Vector2(342, 272)
+scale = Vector2(2, 2)
+texture = ExtResource("9_w8g2p")
+centered = false
+
+[node name="Parallax2D2" type="Parallax2D" parent="Knight Stage2" unique_id=1534216699]
+scroll_scale = Vector2(0, 0)
+repeat_size = Vector2(640, 480)
+autoscroll = Vector2(-2400, 0)
+repeat_times = 3
+
+[node name="Knightbg2Lines" type="Sprite2D" parent="Knight Stage2/Parallax2D2" unique_id=1475690401]
+position = Vector2(327, 266)
+scale = Vector2(2, 2)
+texture = ExtResource("10_rt34w")
+
+[node name="Knight Stage 3" parent="." unique_id=13911191 instance=ExtResource("11_rt34w")]
+visible = false
+offset_left = -19.0
+offset_top = -24.0
+offset_right = 716.8417
+offset_bottom = 525.0
+
+[node name="slash_flash" parent="Knight Stage 3" index="5" unique_id=1912094595]
+visible = false
+
+[node name="Rimlight Root" type="Node2D" parent="." unique_id=12247223]
+material = SubResource("ShaderMaterial_8qav3")
+
+[node name="Event Handler" type="Node" parent="." unique_id=1272921230 node_paths=PackedStringArray("rimlight_node", "knight_stage", "knight_stage2", "battle_ui", "phase3", "knight_final", "fountain", "knight", "slash_effect", "black_cover", "glass_handler", "note_frame")]
+script = ExtResource("10_x8p6k")
+rimlight_node = NodePath("../Rimlight Root")
+knight_stage = NodePath("../Knight Stage")
+knight_stage2 = NodePath("../Knight Stage2")
+battle_ui = NodePath("../UI/BattleUI")
+phase3 = NodePath("../Knight Stage 3")
+knight_final = NodePath("../Knight Stage 3/Knight Final")
+fountain = NodePath("../fountain")
+knight = NodePath("../Knight")
+slash_effect = NodePath("../UI/slash")
+black_cover = NodePath("../UI/black_cover")
+glass_handler = NodePath("../UI/glass_handler")
+note_frame = NodePath("../UI/note_frame")
+
+[node name="Kris" parent="." unique_id=1315187757 groups=["player"] instance=ExtResource("10_v1svh")]
+visible = false
+material = SubResource("ShaderMaterial_8qav3")
+position = Vector2(212, 220)
+scale = Vector2(2, 2)
+_is_player = true
+
+[node name="Susie" parent="." unique_id=666339381 groups=["susie"] instance=ExtResource("11_jgojo")]
+visible = false
+material = SubResource("ShaderMaterial_8qav3")
+position = Vector2(175, 282.99)
+scale = Vector2(2, 2)
+_is_player = true
+
+[node name="Ralsei" parent="." unique_id=1542460971 groups=["ralsei"] instance=ExtResource("12_bia51")]
+visible = false
+material = SubResource("ShaderMaterial_8qav3")
+position = Vector2(151, 338)
+scale = Vector2(2, 2)
+_is_player = true
+
+[node name="Knight" parent="." unique_id=179795167 groups=["enemy"] instance=ExtResource("14_pya7o")]
+z_index = 1
+position = Vector2(469, 310)
+scale = Vector2(2, 2)
+can_shift = false
+
+[node name="Rating Marker" type="Marker2D" parent="." unique_id=735466184]
+unique_name_in_owner = true
+position = Vector2(876, 348)
+scale = Vector2(0.7, 0.7)
+gizmo_extents = 20.0
+
+[node name="Combo Marker" type="Marker2D" parent="." unique_id=1280946567]
+unique_name_in_owner = true
+position = Vector2(953, 380)
+scale = Vector2(0.7, 0.7)
+gizmo_extents = 20.0
+
+[node name="OUTRO" type="AnimationPlayer" parent="." unique_id=1700978209]
+libraries/ = SubResource("AnimationLibrary_2bl01")
+
+[node name="UI" parent="." unique_id=753167888 groups=["ui"] instance=ExtResource("17_krpmy")]
+script = ExtResource("21_ixu30")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="UI" unique_id=2003198882]
+libraries/ = SubResource("AnimationLibrary_4hshl")
+autoplay = &"float"
+script = ExtResource("23_4xr5v")
+
+[node name="shards" type="Node2D" parent="UI" unique_id=2038786235]
+z_index = -1
+
+[node name="AhmypenisitsonFireeee1" type="Sprite2D" parent="UI/shards" unique_id=457281965]
+texture_filter = 1
+position = Vector2(77, -180)
+scale = Vector2(2, 2)
+texture = ExtResource("21_6jl6m")
+
+[node name="AhmypenisitsonFireeee2" type="Sprite2D" parent="UI/shards" unique_id=1657455961]
+texture_filter = 1
+position = Vector2(-7, -170)
+scale = Vector2(2, 2)
+texture = ExtResource("22_ixu30")
+
+[node name="AhmypenisitsonFireeee3" type="Sprite2D" parent="UI/shards" unique_id=1201514694]
+texture_filter = 1
+position = Vector2(-102, -221)
+scale = Vector2(2, 2)
+texture = ExtResource("23_4hshl")
+
+[node name="AhmypenisitsonFireeee4" type="Sprite2D" parent="UI/shards" unique_id=2105088713]
+texture_filter = 1
+position = Vector2(-79, -175)
+scale = Vector2(2, 2)
+texture = ExtResource("24_0w7s7")
+
+[node name="AhmypenisitsonFireeee5" type="Sprite2D" parent="UI/shards" unique_id=903538211]
+texture_filter = 1
+position = Vector2(100, -210)
+scale = Vector2(2, 2)
+texture = ExtResource("25_u6y5f")
+
+[node name="AhmypenisitsonFireeee6" type="Sprite2D" parent="UI/shards" unique_id=715930139]
+texture_filter = 1
+position = Vector2(49, -234)
+scale = Vector2(2, 2)
+texture = ExtResource("26_8xnwn")
+
+[node name="note_frame_l-glass" type="Polygon2D" parent="UI" unique_id=1911077159]
+visible = false
+clip_children = 1
+z_index = -1
+position = Vector2(0, -240)
+offset = Vector2(-150, 0)
+polygon = PackedVector2Array(0, 0, 0, 120, 300, 120)
+
+[node name="glass" type="Sprite2D" parent="UI/note_frame_l-glass" unique_id=1997181016]
+texture_filter = 1
+position = Vector2(0, 60)
+scale = Vector2(2, 2)
+texture = ExtResource("21_g6bd8")
+
+[node name="note_frame_r-glass" type="Polygon2D" parent="UI" unique_id=2058549195]
+visible = false
+clip_children = 1
+z_index = -1
+position = Vector2(0, -240)
+offset = Vector2(-150, 0)
+polygon = PackedVector2Array(0, 0, 300, 0, 300, 120)
+
+[node name="glass" type="Sprite2D" parent="UI/note_frame_r-glass" unique_id=885138145]
+texture_filter = 1
+position = Vector2(0, 60)
+scale = Vector2(2, 2)
+texture = ExtResource("21_g6bd8")
+
+[node name="glass_handler" type="Node" parent="UI" unique_id=2082176045 node_paths=PackedStringArray("left", "right")]
+script = ExtResource("22_avxae")
+left = NodePath("../note_frame_l-glass")
+right = NodePath("../note_frame_r-glass")
+
+[node name="BattleUI" parent="UI" unique_id=2019588590 instance=ExtResource("18_gwk70")]
+z_index = -1
+offset_left = -320.0
+offset_top = -240.0
+offset_right = -320.0
+offset_bottom = -240.0
+characters = Array[ExtResource("19_0urkh")]([ExtResource("20_y1xr1"), ExtResource("21_03tl5"), ExtResource("22_0ikh3")])
+
+[node name="ColorRect" type="ColorRect" parent="UI/BattleUI" unique_id=1324254679]
+layout_mode = 0
+offset_top = 480.0
+offset_right = 640.0
+offset_bottom = 960.0
+color = Color(0, 0, 0, 1)
+
+[node name="slash" type="Parallax2D" parent="UI" unique_id=486376014]
+visible = false
+z_index = -2
+texture_filter = 1
+ignore_camera_scroll = true
+script = ExtResource("35_ahvyo")
+
+[node name="ColorRect" type="ColorRect" parent="UI/slash" unique_id=206537799]
+offset_left = -320.0
+offset_top = -240.0
+offset_right = 320.0
+offset_bottom = 240.0
+color = Color(0, 0, 0, 1)
+
+[node name="slash" type="Sprite2D" parent="UI/slash" unique_id=2128148915]
+position = Vector2(147, 246)
+scale = Vector2(2, 2)
+texture = ExtResource("35_n80be")
+
+[node name="Timer" type="Timer" parent="UI/slash" unique_id=1635272367]
+wait_time = 0.5
+
+[node name="Enemy2" parent="UI" unique_id=1555357181 instance=ExtResource("23_lq1f5")]
+visible = false
+position = Vector2(168, -184)
+scale = Vector2(0.5, 0.5)
+id = 2
+auto_play = true
+enemy_slot = true
+
+[node name="Enemy3" parent="UI" unique_id=423621693 instance=ExtResource("23_lq1f5")]
+visible = false
+position = Vector2(168, -184)
+scale = Vector2(0.5, 0.5)
+id = 3
+auto_play = true
+enemy_slot = true
+
+[node name="black_cover" type="ColorRect" parent="UI" unique_id=1631095603]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -240.0
+offset_right = -320.0
+offset_bottom = -240.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="introStuff" type="Node2D" parent="." unique_id=355919656]
+
+[node name="Intro" type="AnimationPlayer" parent="introStuff" unique_id=799729256]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_x8p6k")
+autoplay = &"intro"
+script = ExtResource("23_4xr5v")
+interpolated = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="introStuff" unique_id=852340077]
+
+[node name="ColorRect" type="ColorRect" parent="introStuff" unique_id=280676669]
+modulate = Color(1, 1, 1, 0)
+z_index = 5
+offset_left = -102.0
+offset_top = -73.0
+offset_right = 756.0
+offset_bottom = 626.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="Krisside" type="Sprite2D" parent="introStuff" unique_id=621921634]
+position = Vector2(-302, 228)
+scale = Vector2(2, 2)
+texture = ExtResource("24_pihki")
+
+[node name="Oushit" type="Sprite2D" parent="introStuff" unique_id=1244817265]
+position = Vector2(-327, 270)
+scale = Vector2(2, 2)
+texture = ExtResource("25_8pxwj")
+
+[node name="Oushi2t" type="Sprite2D" parent="introStuff" unique_id=542575901]
+visible = false
+position = Vector2(-318, 272)
+scale = Vector2(2, 2)
+texture = ExtResource("26_4xr5v")
+
+[node name="Die1" type="Sprite2D" parent="introStuff" unique_id=1429546642]
+position = Vector2(-359, 319)
+scale = Vector2(2, 2)
+texture = ExtResource("26_yfs5o")
+
+[node name="T" type="Sprite2D" parent="introStuff" unique_id=361036289]
+visible = false
+position = Vector2(-349, 315)
+scale = Vector2(2, 2)
+texture = ExtResource("28_3voto")
+
+[node name="Tennadefeat" parent="introStuff" unique_id=1850519872 instance=ExtResource("28_yfs5o")]
+position = Vector2(-32, 140)
+scale = Vector2(2.2, 2.2)
+
+[connection signal="timeout" from="UI/slash/Timer" to="UI/slash" method="_on_timer_timeout"]
+
+[editable path="Knight Stage 3"]
+[editable path="UI"]
+[editable path="UI/Player"]

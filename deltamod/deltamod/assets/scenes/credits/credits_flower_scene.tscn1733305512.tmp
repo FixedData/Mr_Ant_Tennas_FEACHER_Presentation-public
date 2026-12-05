@@ -1,0 +1,325 @@
+[gd_scene format=4 uid="uid://pafom5b5ocfa"]
+
+[ext_resource type="Script" uid="uid://cs5vw5gmxi1rh" path="res://deltamod/deltamod/assets/scenes/credits/credits_flower_scene.gd" id="1_qc6yx"]
+[ext_resource type="Texture2D" uid="uid://duna0p8k3t0wh" path="res://deltamod/deltamod/assets/scenes/credits/resources/tilesetcredit.png" id="2_cgxtd"]
+[ext_resource type="Texture2D" uid="uid://clbt6w1h7qpo1" path="res://deltamod/deltamod/assets/scenes/credits/resources/wall.png" id="3_xkchu"]
+[ext_resource type="Script" uid="uid://c53kqdnmbumk8" path="res://deltamod/deltamod/assets/scenes/credits/kris_controller.gd" id="4_kcap7"]
+[ext_resource type="Texture2D" uid="uid://nvrm6vidbj3w" path="res://deltamod/deltamod/assets/scenes/credits/resources/sword.png" id="5_eaxfn"]
+[ext_resource type="Script" uid="uid://d17yv6wfgl74w" path="res://noah/offset_sprite_2d.gd" id="6_keklk"]
+[ext_resource type="AudioStream" uid="uid://dpnwgvpmmp55t" path="res://deltamod/deltamod/assets/scenes/credits/resources/music/flower_1.ogg" id="8_pvnk7"]
+[ext_resource type="AudioStream" uid="uid://coxu2qujfyc61" path="res://deltamod/deltamod/assets/scenes/credits/resources/music/flower2.ogg" id="9_268d4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rpufu"]
+texture = ExtResource("2_cgxtd")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/next_alternative_id = 2
+0:2/animation_columns = 3
+0:2/animation_frame_0/duration = 0.5
+0:2/animation_frame_1/duration = 0.5
+0:2/animation_frame_2/duration = 0.5
+0:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_icapm"]
+texture = ExtResource("3_xkchu")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_8qav3"]
+sources/0 = SubResource("TileSetAtlasSource_rpufu")
+sources/4 = SubResource("TileSetAtlasSource_icapm")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6qsli"]
+texture = ExtResource("3_xkchu")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_wlakc"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_6qsli")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21rcv"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(16, 32, 16, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lecu"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(32, 32, 16, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygxqe"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(48, 32, 16, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_icapm"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(0, 96, 32, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qsli"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(32, 96, 32, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axncg"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(64, 96, 32, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdvj2"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(0, 112, 32, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pximb"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(32, 112, 32, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_broi0"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(64, 112, 32, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnjph"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(16, 64, 16, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n66mr"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(32, 64, 16, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aq1xo"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(48, 64, 16, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wpfhg"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(64, 16, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1q4wg"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(16, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0c61"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(32, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rpufu"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(48, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fq3vh"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(64, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nuama"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(80, 0, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xvevw"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(16, 16, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dk0m4"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(32, 16, 16, 16)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eeri1"]
+atlas = ExtResource("5_eaxfn")
+region = Rect2(48, 16, 16, 16)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8qav3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21rcv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7lecu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygxqe")
+}],
+"loop": 0,
+"name": &"slash_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_icapm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qsli")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axncg")
+}],
+"loop": 0,
+"name": &"slash_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tdvj2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pximb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_broi0")
+}],
+"loop": 0,
+"name": &"slash_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnjph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n66mr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aq1xo")
+}],
+"loop": 0,
+"name": &"slash_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wpfhg")
+}],
+"loop": 1,
+"name": &"sleep",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1q4wg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0c61")
+}],
+"loop": 1,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rpufu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fq3vh")
+}],
+"loop": 1,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nuama")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xvevw")
+}],
+"loop": 1,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dk0m4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eeri1")
+}],
+"loop": 1,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8qav3"]
+size = Vector2(15, 8)
+
+[node name="CreditsMenu" type="Node2D" unique_id=398628088]
+texture_filter = 1
+script = ExtResource("1_qc6yx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2097264280]
+offset_left = -334.0
+offset_top = -71.0
+offset_right = 659.0
+offset_bottom = 552.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1079177449]
+position = Vector2(120, 90)
+zoom = Vector2(2.666, 2.666)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=645505245]
+tile_map_data = PackedByteArray("AAACAA4AAAAAAAAAAAADAA4AAAAAAAAAAAAEAA4AAAABAAAAAAAFAA4AAAAAAAAAAAAGAA4AAAAAAAAAAAAHAA4AAAAAAAAAAAAIAA4AAAACAAAAAAAJAA4AAAAAAAAAAAALAA4AAAABAAAAAAAMAA4AAAAAAAAAAAANAA4AAAACAAAAAAAOAA4AAAAAAAAAAAAOAA0AAAAAAAAAAAAOAAwAAAAAAAAAAAAOAAsAAAAAAAAAAAAOAAoAAAABAAAAAAAdAAoAAAAAAAIAAAAeAAoAAAAAAAIAAAAfAAoAAAAAAAIAAAAgAAoAAAAAAAIAAAAhAAoAAAAAAAIAAAAiAAoAAAAAAAIAAAAdAAsAAAAAAAIAAAAeAAsAAAAAAAIAAAAfAAsAAAAAAAIAAAAgAAsAAAAAAAIAAAAhAAsAAAAAAAIAAAAiAAsAAAAAAAIAAAAZAAwAAAAAAAIAAAAaAAwAAAAAAAIAAAAbAAwAAAAAAAIAAAAcAAwAAAAAAAIAAAAdAAwAAAAAAAIAAAAeAAwAAAAAAAIAAAAfAAwAAAAAAAIAAAAgAAwAAAAAAAIAAAAhAAwAAAAAAAIAAAAiAAwAAAAAAAIAAAAZAA0AAAAAAAIAAAAaAA0AAAAAAAIAAAAbAA0AAAAAAAIAAAAcAA0AAAAAAAIAAAAdAA0AAAAAAAIAAAAeAA0AAAAAAAIAAAAfAA0AAAAAAAIAAAAgAA0AAAAAAAIAAAAhAA0AAAAAAAIAAAAiAA0AAAAAAAIAAAAZAA4AAAAAAAIAAAAaAA4AAAAAAAIAAAAbAA4AAAAAAAIAAAAcAA4AAAAAAAIAAAAdAA4AAAAAAAIAAAAeAA4AAAAAAAIAAAAfAA4AAAAAAAIAAAAgAA4AAAAAAAIAAAAhAA4AAAAAAAIAAAAiAA4AAAAAAAIAAAAKAA4AAAAAAAIAAAAOAAkAAAAAAAAAAAAOAAgAAAAAAAAAAAAPAAgAAAACAAAAAAAQAAgAAAAAAAAAAAARAAgAAAACAAAAAAASAAgAAAAAAAAAAAATAAgAAAAAAAAAAAAUAAgAAAABAAAAAAAVAAgAAAAAAAAAAAAWAAgAAAAAAAAAAAAXAAgAAAAAAAAAAAAYAAgAAAAAAAAAAAAZAAgAAAAAAAAAAAAaAAgAAAAAAAAAAAAbAAgAAAAAAAAAAAAcAAgAAAADAAAAAAAPAAkAAAAAAAEAAAAQAAkAAAAAAAEAAAARAAkAAAAAAAEAAAASAAkAAAAAAAEAAAATAAkAAAAAAAEAAAAUAAkAAAAAAAEAAAAVAAkAAAAAAAEAAAAWAAkAAAAAAAEAAAAXAAkAAAAAAAEAAAAYAAkAAAAAAAEAAAAZAAkAAAAAAAEAAAAaAAkAAAAAAAEAAAAbAAkAAAAAAAEAAAAcAAkAAAAAAAEAAAAZAAoAAAAAAAIAAAAZAAsAAAAAAAIAAAAaAAsAAAAAAAIAAAAaAAoAAAAAAAIAAAAbAAoAAAAAAAIAAAAbAAsAAAAAAAIAAAAcAAoAAAAAAAIAAAAcAAsAAAAAAAIAAAAdAAgAAAAAAAIAAAAdAAkAAAAAAAIAAAAeAAkAAAAAAAIAAAAeAAgAAAAAAAIAAAAfAAgAAAAAAAIAAAAgAAgAAAAAAAIAAAAgAAkAAAAAAAIAAAAhAAkAAAAAAAIAAAAhAAgAAAAAAAIAAAAfAAkAAAAAAAIAAAAiAAgAAAAAAAIAAAAiAAkAAAAAAAIAAAAiAAcAAAAAAAIAAAAhAAcAAAAAAAIAAAAgAAcAAAAAAAIAAAAfAAcAAAAAAAIAAAAeAAcAAAAAAAIAAAAdAAcAAAAAAAIAAAAcAAcAAAAAAAIAAAAbAAcAAAAAAAIAAAAaAAcAAAAAAAIAAAAaAAYAAAAAAAIAAAAZAAYAAAAAAAIAAAAZAAcAAAAAAAIAAAAbAAYAAAAAAAIAAAAcAAYAAAAAAAIAAAAdAAYAAAAAAAIAAAAeAAYAAAAAAAIAAAAfAAYAAAAAAAIAAAAgAAYAAAAAAAIAAAAhAAYAAAAAAAIAAAAiAAYAAAAAAAIAAAAhAAUAAAAAAAIAAAAgAAUAAAAAAAIAAAAfAAUAAAAAAAIAAAAeAAUAAAAAAAIAAAAdAAUAAAAAAAIAAAAcAAUAAAAAAAIAAAAbAAUAAAAAAAIAAAAaAAUAAAAAAAIAAAAZAAUAAAAAAAIAAAAZAAQAAAAAAAIAAAAaAAQAAAAAAAIAAAAbAAQAAAAAAAIAAAAcAAQAAAAAAAIAAAAdAAQAAAAAAAIAAAAeAAQAAAAAAAIAAAAfAAQAAAAAAAIAAAAgAAQAAAAAAAIAAAAhAAQAAAAAAAIAAAAiAAUAAAAAAAIAAAAiAAQAAAAAAAIAAAAYAAQAAAAAAAIAAAAYAAUAAAAAAAIAAAAYAAYAAAAAAAIAAAAXAAYAAAAAAAIAAAAXAAcAAAAAAAIAAAAWAAcAAAAAAAIAAAAVAAcAAAAAAAIAAAAYAAcAAAAAAAIAAAAUAAcAAAAAAAIAAAAVAAYAAAAAAAIAAAAWAAYAAAAAAAIAAAAXAAUAAAAAAAIAAAAUAAoAAAAAAAIAAAAVAAoAAAAAAAIAAAAWAAoAAAAAAAIAAAAXAAoAAAAAAAIAAAAXAAsAAAAAAAIAAAAYAAsAAAAAAAIAAAAYAAoAAAAAAAIAAAAWAAsAAAAAAAIAAAAYAAwAAAAAAAIAAAAVAAsAAAAAAAIAAAAWAAwAAAAAAAIAAAAXAAwAAAAAAAIAAAAWAAUAAAAAAAIAAAAXAAQAAAAAAAIAAAAXAA0AAAAAAAIAAAAYAA0AAAAAAAIAAAAYAA4AAAAAAAIAAAAYAAMAAAAAAAIAAAAZAAMAAAAAAAIAAAAaAAMAAAAAAAIAAAAbAAMAAAAAAAIAAAAcAAMAAAAAAAIAAAAdAAMAAAAAAAIAAAAeAAMAAAAAAAIAAAAfAAMAAAAAAAIAAAAgAAMAAAAAAAIAAAAhAAMAAAAAAAIAAAAiAAMAAAAAAAIAAAACAA8AAAAAAAEAAAADAA8AAAAAAAEAAAAEAA8AAAAAAAEAAAAFAA8AAAAAAAEAAAAGAA8AAAAAAAEAAAAHAA8AAAAAAAEAAAAIAA8AAAAAAAEAAAAJAA8AAAAAAAEAAAAKAA8AAAAAAAEAAAALAA8AAAAAAAEAAAAMAA8AAAAAAAEAAAANAA8AAAAAAAEAAAAOAA8AAAAAAAEAAAABAA8AAAAAAAEAAAAAAA8AAAAAAAEAAAABAA4AAAACAAAAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAEAAAABAAEAAAAAAAEAAAACAAIAAAAAAAEAAAADAAMAAAAAAAEAAAAEAAQAAAAAAAEAAAAFAAUAAAAAAAEAAAAGAAYAAAAAAAEAAAAHAAcAAAAAAAEAAAAIAAYAAAAAAAEAAAAJAAUAAAAAAAEAAAAKAAQAAAAAAAEAAAALAAMAAAAAAAEAAAAAAAcAAAAAAAEAAAABAAYAAAAAAAEAAAACAAUAAAAAAAEAAAAFAAIAAAAAAAEAAAAGAAEAAAAAAAEAAAAHAAAAAAAAAAEAAAAIAAEAAAAAAAEAAAAJAAIAAAAAAAEAAAA=")
+tile_set = SubResource("TileSet_8qav3")
+
+[node name="collider" type="TileMapLayer" parent="." unique_id=1828690453]
+tile_map_data = PackedByteArray("AAACAA8AAAAAAAAAAAADAA8AAAAAAAAAAAAEAA8AAAAAAAAAAAAFAA8AAAAAAAAAAAAGAA8AAAAAAAAAAAAHAA8AAAAAAAAAAAAIAA8AAAAAAAAAAAAJAA8AAAAAAAAAAAAKAA8AAAAAAAAAAAALAA8AAAAAAAAAAAAMAA8AAAAAAAAAAAANAA8AAAAAAAAAAAAOAA8AAAAAAAAAAAAPAA8AAAAAAAAAAAAPAA4AAAAAAAAAAAAPAA0AAAAAAAAAAAAPAAwAAAAAAAAAAAAPAAsAAAAAAAAAAAANAAkAAAAAAAAAAAANAAoAAAAAAAAAAAANAAsAAAAAAAAAAAANAAwAAAAAAAAAAAANAA0AAAAAAAAAAAAMAA0AAAAAAAAAAAALAA0AAAAAAAAAAAAKAA0AAAAAAAAAAAAJAA0AAAAAAAAAAAAIAA0AAAAAAAAAAAAHAA0AAAAAAAAAAAAGAA0AAAAAAAAAAAAFAA0AAAAAAAAAAAAEAA0AAAAAAAAAAAADAA0AAAAAAAAAAAACAA0AAAAAAAAAAAABAA0AAAAAAAAAAAABAA8AAAAAAAAAAAAPAAoAAAAAAAAAAAAPAAkAAAAAAAAAAAAQAAkAAAAAAAAAAAARAAkAAAAAAAAAAAASAAkAAAAAAAAAAAATAAkAAAAAAAAAAAAUAAkAAAAAAAAAAAAVAAkAAAAAAAAAAAAWAAkAAAAAAAAAAAAXAAkAAAAAAAAAAAAYAAkAAAAAAAAAAAAZAAkAAAAAAAAAAAAaAAkAAAAAAAAAAAAbAAkAAAAAAAAAAAAcAAkAAAAAAAAAAAAdAAkAAAAAAAAAAAAdAAgAAAAAAAAAAAAdAAcAAAAAAAAAAAAcAAcAAAAAAAAAAAAbAAcAAAAAAAAAAAAaAAcAAAAAAAAAAAAZAAcAAAAAAAAAAAAYAAcAAAAAAAAAAAAXAAcAAAAAAAAAAAAWAAcAAAAAAAAAAAAVAAcAAAAAAAAAAAAOAAcAAAAAAAAAAAANAAcAAAAAAAAAAAANAAgAAAAAAAAAAAAPAAcAAAAAAAAAAAAQAAcAAAAAAAAAAAARAAcAAAAAAAAAAAASAAcAAAAAAAAAAAATAAcAAAAAAAAAAAAUAAcAAAAAAAAAAAAAAA0AAAAAAAAAAAD//w0AAAAAAAAAAAD//w4AAAAAAAAAAAD//w8AAAAAAAAAAAAAAA8AAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_wlakc")
+
+[node name="kris" type="CharacterBody2D" parent="." unique_id=2030328035]
+position = Vector2(17, 232)
+script = ExtResource("4_kcap7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="kris" unique_id=1344713311]
+sprite_frames = SubResource("SpriteFrames_8qav3")
+animation = &"walk_right"
+autoplay = "walk_right"
+script = ExtResource("6_keklk")
+offsets = Dictionary[StringName, Vector2]({
+&"slash_down": Vector2(0, 8),
+&"slash_left": Vector2(-8, 0),
+&"slash_right": Vector2(8, 0),
+&"slash_up": Vector2(0, -8),
+&"sleep": Vector2(0, 0),
+&"walk_down": Vector2(0, 0),
+&"walk_left": Vector2(0, 0),
+&"walk_right": Vector2(0, 0),
+&"walk_up": Vector2(0, 0)
+})
+metadata/_custom_type_script = "uid://d17yv6wfgl74w"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="kris" unique_id=952509233]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_8qav3")
+
+[node name="flower1" type="AudioStreamPlayer" parent="." unique_id=485904055]
+stream = ExtResource("8_pvnk7")
+volume_db = 2.243
+pitch_scale = 0.1
+autoplay = true
+bus = &"Music"
+
+[node name="flower2" type="AudioStreamPlayer" parent="." unique_id=533652217]
+stream = ExtResource("9_268d4")
+volume_db = 2.243
+bus = &"Music"

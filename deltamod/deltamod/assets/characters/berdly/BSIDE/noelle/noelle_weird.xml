@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="noelle_weird.png">
+<SubTexture name="idle0000" x="21" y="0" width="22" height="48" frameX="-9" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="idle0001" x="43" y="0" width="23" height="48" frameX="-8" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="idle0002" x="66" y="0" width="25" height="48" frameX="-5" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="idle0003" x="91" y="0" width="24" height="48" frameX="-6" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="idle0004" x="0" y="49" width="22" height="48" frameX="-8" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="u0000" x="0" y="0" width="21" height="49" frameX="-9" frameY="-5" frameWidth="37" frameHeight="52" />
+<SubTexture name="u0001" x="115" y="48" width="21" height="47" frameX="-9" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="d0000" x="133" y="97" width="22" height="45" frameX="-9" frameY="-9" frameWidth="37" frameHeight="52" />
+<SubTexture name="d0001" x="142" y="0" width="20" height="47" frameX="-11" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="l0000" x="22" y="49" width="24" height="48" frameX="-7" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="l0001" x="46" y="49" width="22" height="48" frameX="-8" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="r0000" x="68" y="49" width="23" height="48" frameX="-10" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="r0001" x="91" y="49" width="23" height="48" frameX="-10" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="miss0000" x="115" y="0" width="27" height="48" frameX="-1" frameY="-6" frameWidth="37" frameHeight="52" />
+<SubTexture name="dead0000" x="195" y="0" width="24" height="38" frameX="-9" frameY="-16" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0000" x="159" y="144" width="22" height="40" frameX="-9" frameY="-14" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0001" x="137" y="144" width="22" height="41" frameX="-9" frameY="-13" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0002" x="0" y="97" width="31" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0003" x="31" y="97" width="33" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0004" x="64" y="97" width="34" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0005" x="98" y="97" width="35" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0006" x="162" y="0" width="33" height="47" frameX="-5" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0007" x="0" y="144" width="34" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="cast0008" x="162" y="47" width="33" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="snowgrave0000" x="162" y="94" width="33" height="47" frameX="-4" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="snowgrave0001" x="34" y="144" width="34" height="47" frameX="-3" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="snowgrave0002" x="68" y="144" width="34" height="47" frameX="-3" frameY="-7" frameWidth="37" frameHeight="52" />
+<SubTexture name="snowgrave0003" x="102" y="144" width="35" height="47" frameX="-2" frameY="-7" frameWidth="37" frameHeight="52" />
+</TextureAtlas>

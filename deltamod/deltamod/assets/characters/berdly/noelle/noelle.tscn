@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b4ai3lrqhmmmt"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_xp211"]
+[ext_resource type="SpriteFrames" uid="uid://h20gkgmao20v" path="res://deltamod/deltamod/assets/characters/berdly/noelle/noelle.res" id="2_4pigp"]
+
+[node name="Noelle" type="Node2D" unique_id=613714700 node_paths=PackedStringArray("animation_player")]
+texture_filter = 1
+position = Vector2(-0.5, 0)
+script = ExtResource("1_xp211")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"cast": &"cast",
+&"down": &"d",
+&"downed": &"dead",
+&"idle": &"idle",
+&"intro": &"intro",
+&"intro_anim": &"intro_anim",
+&"left": &"l",
+&"mad_down": &"d_mad",
+&"mad_idle": &"idle_mad",
+&"mad_left": &"l_mad",
+&"mad_right": &"r_mad",
+&"mad_up": &"u_mad",
+&"miss": &"miss",
+&"right": &"r",
+&"scared": &"scared",
+&"snowgrave": &"snowgrave",
+&"up": &"u",
+&"weird_idle": &"idle_weird"
+})
+offsets = Dictionary[StringName, Vector2]({
+&"down": Vector2(0, 0),
+&"idle": Vector2(0, 0),
+&"intro": Vector2(-2, -0.5),
+&"intro_anim": Vector2(-2, -0.5),
+&"left": Vector2(0, 0),
+&"miss": Vector2(0, 0),
+&"right": Vector2(0, 0),
+&"scared": Vector2(-2, -0.5),
+&"up": Vector2(0, 0)
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1418239097]
+sprite_frames = ExtResource("2_4pigp")
+animation = &"idle"
+offset = Vector2(0.5, 0)

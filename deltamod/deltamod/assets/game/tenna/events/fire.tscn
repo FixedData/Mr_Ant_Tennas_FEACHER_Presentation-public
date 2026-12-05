@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://brpgdc2g2afp6"]
+
+[ext_resource type="Texture2D" uid="uid://cqqkfiypbw01p" path="res://deltamod/deltamod/assets/game/tenna/events/fire.png" id="2_axstp"]
+[ext_resource type="Script" uid="uid://fk2mmgr2km0i" path="res://deltamod/deltamod/assets/game/tenna/events/fire.gd" id="2_uivnp"]
+
+[node name="Fire" type="Node2D" unique_id=125383837]
+texture_filter = 1
+texture_repeat = 2
+script = ExtResource("2_uivnp")
+texture = ExtResource("2_axstp")

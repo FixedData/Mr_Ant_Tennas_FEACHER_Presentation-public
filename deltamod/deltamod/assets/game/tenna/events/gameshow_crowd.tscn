@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://clgaxalefmkgv"]
+
+[ext_resource type="Script" uid="uid://rbh51nenhqnq" path="res://deltamod/deltamod/assets/game/tenna/events/gameshow_crowd.gd" id="1_dcvq1"]
+
+[node name="GameshowCrowd" type="Node2D" unique_id=1123106095]
+script = ExtResource("1_dcvq1")

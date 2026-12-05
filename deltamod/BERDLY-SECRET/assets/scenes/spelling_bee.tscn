@@ -1,0 +1,489 @@
+[gd_scene format=3 uid="uid://rs8sggudmjpm"]
+
+[ext_resource type="Shader" uid="uid://bhu6241gkj6yn" path="res://noah/shaders/squigglevision.gdshader" id="1_0f8pj"]
+[ext_resource type="Texture2D" uid="uid://b30cx0qha554g" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/weird/noellespelligbee.png" id="2_0f8pj"]
+[ext_resource type="Texture2D" uid="uid://cihnu05li5sj4" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/weird/berdlyspelligbee.png" id="3_lbajt"]
+[ext_resource type="Texture2D" uid="uid://b3adhf1weoyav" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/weird/icey.png" id="4_lbajt"]
+[ext_resource type="FontFile" uid="uid://c8kol5o8vcifq" path="res://deltamod/deltamod/assets/fonts/Deltarune_24.fnt" id="4_ucp7a"]
+[ext_resource type="Shader" uid="uid://bhlnx58l7opmu" path="res://deltamod/BERDLY-SECRET/assets/scenes/spelling_bee.gdshader" id="5_0f8pj"]
+
+[sub_resource type="Animation" id="Animation_dmndh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpellingBee/Node2D/Label:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SpellingBee/Node2D/Label2:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpellingBee/Node2D/Label3:visible_ratio")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SpellingBee/Node2D/Label2:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("SpellingBee/Node2D/Label3:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SpellingBee/Node2D/Label:text")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["PRODIGY"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SpellingBee/Node2D/Label3:text")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["PRODIGY"]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SpellingBee/Node2D/AnimatedSprite2D:offset")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SpellingBee/Node2D/AnimatedSprite2D:animation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"normal"]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("SpellingBee/Node2D:material:shader_parameter/strength")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("SpellingBee/Node2D/ColorRect2:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("SpellingBee/DICK:material:shader_parameter/strength")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("SpellingBee/Node2D/Icey:modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fvhp3"]
+resource_name = "new_animation"
+length = 20.833334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpellingBee/Node2D/Label:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4, 4.8, 5.5666666, 5.866667),
+"transitions": PackedFloat32Array(1, 1, 1, 0, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SpellingBee/Node2D/Label2:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.3, 0.82929784, 1.6, 1.9333333, 2.5333335, 2.9, 3.766667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.211, 0.561, 0.561, 0.838, 0.838, 1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpellingBee/Node2D/Label3:visible_ratio")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.8333334, 2.7333336, 3.3000002, 4.666667, 5.6, 5.9333334, 7.766667, 8.466666, 9.6, 10, 10.766666, 13),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.415, 0.415, 1.0, 1.0, 0.0, 0.25295487, 0.337, 0.59621054, 0.59621054, 0.675198, 1.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SpellingBee/Node2D/Label2:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 4.8, 5.5666666),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("SpellingBee/Node2D/Label3:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 4.766667, 5.5666666, 6.0333333, 6.266667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SpellingBee/Node2D/Label:text")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 5.5666666, 5.8333335),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": ["PRODIGY", "PRODIGY", "DECEMBER"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SpellingBee/Node2D/Label3:text")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 5.6, 5.9333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": ["PRODIGY", "PRODIGY", "DECEMBER"]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SpellingBee/Node2D/AnimatedSprite2D:offset")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(7.903475, 8, 8.1, 8.2, 8.3, 8.4),
+"transitions": PackedFloat32Array(0, 0, 0, 0, 0, 0),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(2, 0), Vector2(-2, 0), Vector2(2, 0), Vector2(-2, 0), Vector2(0, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SpellingBee/Node2D/AnimatedSprite2D:animation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(7.9, 8.1, 8.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [&"normal", &"normal", &"ow"]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("SpellingBee/Node2D:material:shader_parameter/strength")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 8.9, 19),
+"transitions": PackedFloat32Array(1, 5.6568513, 1),
+"update": 0,
+"values": [0.0, 0.0, -16.105]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("SpellingBee/Node2D/ColorRect2:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(18.966665, 19),
+"transitions": PackedFloat32Array(0, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("SpellingBee/DICK:material:shader_parameter/strength")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(14.433333, 19),
+"transitions": PackedFloat32Array(2.0000002, 1),
+"update": 0,
+"values": [0.0, 0.0370000017575]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("SpellingBee/Node2D/Icey:modulate")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(13.929585, 20.7),
+"transitions": PackedFloat32Array(1.9318728, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wtfb5"]
+_data = {
+&"RESET": SubResource("Animation_dmndh"),
+&"new_animation": SubResource("Animation_fvhp3")
+}
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_lbajt"]
+frequency = 1.0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_0f8pj"]
+noise = SubResource("FastNoiseLite_lbajt")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rbogo"]
+shader = ExtResource("1_0f8pj")
+shader_parameter/scale = Vector2(60, 60)
+shader_parameter/strength = -16.105
+shader_parameter/fps = 10.0
+shader_parameter/noise = SubResource("NoiseTexture2D_0f8pj")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hsvml"]
+atlas = ExtResource("2_0f8pj")
+region = Rect2(0, 0, 22, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nvtxq"]
+atlas = ExtResource("2_0f8pj")
+region = Rect2(22, 0, 22, 30)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5my6a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hsvml")
+}],
+"loop": 1,
+"name": &"normal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nvtxq")
+}],
+"loop": 1,
+"name": &"ow",
+"speed": 5.0
+}]
+
+[sub_resource type="FontVariation" id="FontVariation_5my6a"]
+base_font = ExtResource("4_ucp7a")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_x5ayx"]
+noise_type = 5
+frequency = 0.026
+fractal_lacunarity = 2.075
+fractal_gain = 41.635
+fractal_weighted_strength = 0.85
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_vr8r4"]
+noise = SubResource("FastNoiseLite_x5ayx")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_x5cbe"]
+shader = ExtResource("5_0f8pj")
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_vr8r4")
+shader_parameter/strength = 0.0370000017575
+shader_parameter/speed = Vector2(0.095, 0.05)
+
+[node name="SpellingBee" type="AnimationPlayer" unique_id=1758653628]
+libraries/ = SubResource("AnimationLibrary_wtfb5")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1144093899]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_rbogo")
+use_parent_material = true
+position = Vector2(230, 185)
+
+[node name="ColorRect" type="ColorRect" parent="Node2D" unique_id=860703472]
+unique_name_in_owner = true
+offset_left = -93.0
+offset_top = -114.0
+offset_right = 285.0
+offset_bottom = 154.0
+color = Color(0, 0, 0, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node2D" unique_id=962708852]
+unique_name_in_owner = true
+texture_filter = 1
+use_parent_material = true
+position = Vector2(57, 55)
+sprite_frames = SubResource("SpriteFrames_5my6a")
+animation = &"ow"
+
+[node name="Berdlyspelligbee" type="Sprite2D" parent="Node2D" unique_id=1207941513]
+unique_name_in_owner = true
+texture_filter = 1
+use_parent_material = true
+position = Vector2(144, 55)
+texture = ExtResource("3_lbajt")
+
+[node name="Icey" type="Sprite2D" parent="Node2D" unique_id=1856903908]
+texture_filter = 1
+use_parent_material = true
+position = Vector2(142, 47)
+texture = ExtResource("4_lbajt")
+
+[node name="Label" type="Label" parent="Node2D" unique_id=423887887]
+unique_name_in_owner = true
+texture_filter = 1
+use_parent_material = true
+offset_left = 14.0
+offset_top = -21.0
+offset_right = 190.0
+offset_bottom = 21.0
+theme_override_fonts/font = SubResource("FontVariation_5my6a")
+theme_override_font_sizes/font_size = 14
+text = "DECEMBER"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="Node2D" unique_id=305292115]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+use_parent_material = true
+offset_left = -29.0
+offset_top = 16.0
+offset_right = 147.0
+offset_bottom = 58.0
+theme_override_colors/font_color = Color(1, 0.80784315, 0.19607843, 1)
+theme_override_fonts/font = SubResource("FontVariation_5my6a")
+theme_override_font_sizes/font_size = 6
+text = "PRODIGY"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="Node2D" unique_id=1081025671]
+unique_name_in_owner = true
+texture_filter = 1
+use_parent_material = true
+offset_left = 54.0
+offset_top = 15.0
+offset_right = 230.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0, 0.7490196, 0.9529412, 1)
+theme_override_fonts/font = SubResource("FontVariation_5my6a")
+theme_override_font_sizes/font_size = 6
+text = "DECEMBER"
+horizontal_alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="Node2D" unique_id=838441286]
+unique_name_in_owner = true
+offset_left = -93.0
+offset_top = -114.0
+offset_right = 285.0
+offset_bottom = 154.0
+color = Color(0, 0, 0, 1)
+
+[node name="DICK" type="ColorRect" parent="." unique_id=579074932]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_x5cbe")
+offset_left = 117.0
+offset_top = 43.0
+offset_right = 567.0
+offset_bottom = 418.0

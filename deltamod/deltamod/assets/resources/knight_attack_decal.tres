@@ -1,0 +1,46 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bwpmoj271vkex"]
+
+[ext_resource type="Texture2D" uid="uid://bgfc21p46xdwh" path="res://deltamod/deltamod/assets/images/attack_decals/knightslavsh.png" id="1_fbgcj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eglbv"]
+atlas = ExtResource("1_fbgcj")
+region = Rect2(0, 0, 120, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rcivc"]
+atlas = ExtResource("1_fbgcj")
+region = Rect2(120, 0, 120, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gw87n"]
+atlas = ExtResource("1_fbgcj")
+region = Rect2(240, 0, 120, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hoqyl"]
+atlas = ExtResource("1_fbgcj")
+region = Rect2(360, 0, 120, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3uog"]
+atlas = ExtResource("1_fbgcj")
+region = Rect2(480, 0, 120, 23)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eglbv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rcivc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gw87n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hoqyl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3uog")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 15.0
+}]

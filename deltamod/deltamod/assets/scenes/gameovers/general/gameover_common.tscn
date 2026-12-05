@@ -1,0 +1,219 @@
+[gd_scene format=3 uid="uid://c4uvgfjsgswx5"]
+
+[ext_resource type="Texture2D" uid="uid://oonkfbn08rxg" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/gameover.png" id="1_cncsg"]
+[ext_resource type="Script" uid="uid://comy3tdxqh1vl" path="res://deltamod/deltamod/assets/scenes/gameovers/general/gameover_common.gd" id="1_w63up"]
+[ext_resource type="Texture2D" uid="uid://hleolrghn7ju" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/soul00.png" id="2_quxjm"]
+[ext_resource type="Texture2D" uid="uid://cqr6brej7aj86" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/soul01.png" id="3_g3ycf"]
+[ext_resource type="AudioStream" uid="uid://bneko5umtvt8t" path="res://deltamod/deltamod/assets/sounds/snd_break1.wav" id="5_yq5k0"]
+[ext_resource type="AudioStream" uid="uid://5ejpl1m6gksg" path="res://deltamod/deltamod/assets/sounds/snd_break2.wav" id="6_04jfm"]
+[ext_resource type="Texture2D" uid="uid://cu5qh5qvr6d4t" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/chunk0.png" id="7_nccg4"]
+[ext_resource type="Script" uid="uid://cv3u52o3wi707" path="res://deltamod/deltamod/assets/scenes/gameovers/general/chunk.gd" id="8_cp8jx"]
+[ext_resource type="Texture2D" uid="uid://ccour44dogdbe" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/chunk1.png" id="9_sgd58"]
+[ext_resource type="Texture2D" uid="uid://dn6wuv5mwa4fd" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/chunk2.png" id="10_w87kq"]
+[ext_resource type="Texture2D" uid="uid://dnismfulw7v6c" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/chunk3.png" id="11_5hep8"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="12_cp8jx"]
+[ext_resource type="Texture2D" uid="uid://5i3cylq6ol7w" path="res://deltamod/deltamod/assets/scenes/gameovers/general/resources/ugly soul.png" id="13_sgd58"]
+[ext_resource type="Shader" uid="uid://jf5pvt5iro8y" path="res://deltamod/deltamod/assets/scenes/offset_calibration/deltarune_offset_calibrator.gdshader" id="14_w87kq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8qav3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_g3ycf")
+}],
+"loop": 1,
+"name": &"broken",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_quxjm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8bm06"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_nccg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_sgd58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_w87kq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5hep8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="FontVariation" id="FontVariation_cp8jx"]
+base_font = ExtResource("12_cp8jx")
+spacing_glyph = 12
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8qav3"]
+shader = ExtResource("14_w87kq")
+shader_parameter/strength = 0.705
+shader_parameter/radius = 4.0
+
+[sub_resource type="FontVariation" id="FontVariation_wlakc"]
+base_font = ExtResource("12_cp8jx")
+spacing_glyph = 4
+
+[node name="GameoverCommon" type="CanvasLayer" unique_id=1416876790]
+process_mode = 2
+script = ExtResource("1_w63up")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=255618370]
+texture_filter = 1
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(0, 0, 0, 1)
+
+[node name="Gameover" type="Sprite2D" parent="." unique_id=91740184]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+position = Vector2(318, 119)
+scale = Vector2(2, 2)
+texture = ExtResource("1_cncsg")
+
+[node name="sfx_break1" type="AudioStreamPlayer" parent="." unique_id=2065460796]
+stream = ExtResource("5_yq5k0")
+
+[node name="sfx_break2" type="AudioStreamPlayer" parent="." unique_id=1202144150]
+stream = ExtResource("6_04jfm")
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1634270970]
+
+[node name="soul" type="AnimatedSprite2D" parent="." unique_id=302869081]
+texture_filter = 1
+position = Vector2(320, 292.755)
+sprite_frames = SubResource("SpriteFrames_8qav3")
+
+[node name="Soul Chunks" type="Node2D" parent="soul" unique_id=319316711]
+visible = false
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+
+[node name="Chunk0" type="AnimatedSprite2D" parent="soul/Soul Chunks" unique_id=790683971]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_8bm06")
+autoplay = "default"
+script = ExtResource("8_cp8jx")
+velocity = Vector2(-150, -400)
+gravity = 500.0
+
+[node name="Chunk1" type="AnimatedSprite2D" parent="soul/Soul Chunks" unique_id=340379577]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_8bm06")
+autoplay = "default"
+script = ExtResource("8_cp8jx")
+velocity = Vector2(50, -500)
+gravity = 600.0
+
+[node name="Chunk2" type="AnimatedSprite2D" parent="soul/Soul Chunks" unique_id=1988006717]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_8bm06")
+autoplay = "default"
+script = ExtResource("8_cp8jx")
+velocity = Vector2(0, 200)
+gravity = 600.0
+
+[node name="Chunk3" type="AnimatedSprite2D" parent="soul/Soul Chunks" unique_id=72999392]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_8bm06")
+autoplay = "default"
+script = ExtResource("8_cp8jx")
+velocity = Vector2(400, 150)
+gravity = 600.0
+
+[node name="Chunk4" type="AnimatedSprite2D" parent="soul/Soul Chunks" unique_id=1731139229]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_8bm06")
+autoplay = "default"
+script = ExtResource("8_cp8jx")
+velocity = Vector2(500, 50)
+gravity = 500.0
+
+[node name="Label" type="Label" parent="." unique_id=2073066709]
+texture_filter = 1
+offset_left = 167.0
+offset_top = 305.0
+offset_right = 641.0
+offset_bottom = 380.0
+theme_override_fonts/font = SubResource("FontVariation_cp8jx")
+theme_override_font_sizes/font_size = 32
+text = "This is not
+your fate...!"
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="ugly soul" type="Sprite2D" parent="." unique_id=1429980035]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+position = Vector2(320, 371)
+scale = Vector2(2, 2)
+texture = ExtResource("13_sgd58")
+
+[node name="buttons" type="HBoxContainer" parent="." unique_id=474646355]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+offset_top = 348.0
+offset_right = 640.0
+offset_bottom = 388.0
+theme_override_constants/separation = 95
+alignment = 1
+
+[node name="Label" type="Label" parent="buttons" unique_id=536537835]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("12_cp8jx")
+theme_override_font_sizes/font_size = 36
+text = "CONTINUE"
+
+[node name="Label2" type="Label" parent="buttons" unique_id=1261162974]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("12_cp8jx")
+theme_override_font_sizes/font_size = 36
+text = "GIVE UP"
+
+[node name="give up text" type="Label" parent="." unique_id=31632708]
+texture_filter = 1
+material = SubResource("ShaderMaterial_8qav3")
+offset_left = 195.0
+offset_top = 189.0
+offset_right = 445.0
+offset_bottom = 291.0
+theme_override_fonts/font = SubResource("FontVariation_wlakc")
+theme_override_font_sizes/font_size = 32
+text = "THEN THE WORLD
+WAS COVERED
+IN DARKNESS."
+vertical_alignment = 1
+visible_characters = 0
+visible_characters_behavior = 3
+visible_ratio = 0.0
+
+[node name="white" type="ColorRect" parent="." unique_id=51768616]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0)
+metadata/_edit_lock_ = true
+
+[node name="Timer" type="Timer" parent="." unique_id=820132334]

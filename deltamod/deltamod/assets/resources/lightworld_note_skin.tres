@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="NoteSkin" format=3 uid="uid://dq44ofhn7tfai"]
+
+[ext_resource type="SpriteFrames" uid="uid://da75tbbr4bsx0" path="res://deltamod/BERDLY-SECRET/assets/images/noteskin/lightweorld.tres" id="1_g4i2b"]
+[ext_resource type="Script" uid="uid://rwa2lqwuhfdc" path="res://noah/resources/note_skin.gd" id="1_o2dwj"]
+
+[resource]
+script = ExtResource("1_o2dwj")
+strums_texture = ExtResource("1_g4i2b")
+notes_texture = ExtResource("1_g4i2b")
+pixel_texture = true
+sustain_opacity = 1.0
+notes_scale = 4.0
+metadata/_custom_type_script = "uid://rwa2lqwuhfdc"

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://0mrsph48kf5o"
+path="res://.godot/imported/nes-font-bmp.fnt-ef8f78f11a9350ecd2a16992e3bd6390.fontdata"
+
+[deps]
+
+source_file="res://deltamod/deltamod/assets/fonts/nes-font-bmp.fnt"
+dest_files=["res://.godot/imported/nes-font-bmp.fnt-ef8f78f11a9350ecd2a16992e3bd6390.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

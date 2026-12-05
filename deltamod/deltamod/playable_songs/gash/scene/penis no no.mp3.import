@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6bn4g626cgyo"
+path="res://.godot/imported/penis no no.mp3-91e03b0e9227f532b12bfa49979abe4b.mp3str"
+
+[deps]
+
+source_file="res://deltamod/deltamod/playable_songs/gash/scene/penis no no.mp3"
+dest_files=["res://.godot/imported/penis no no.mp3-91e03b0e9227f532b12bfa49979abe4b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c3hpd42ho2sud"
+path="res://.godot/imported/static noise.ogg-7f5ba51e52810e1ece53835876957f86.oggvorbisstr"
+
+[deps]
+
+source_file="res://deltamod/deltamod/assets/scenes/title/resources/static noise.ogg"
+dest_files=["res://.godot/imported/static noise.ogg-7f5ba51e52810e1ece53835876957f86.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

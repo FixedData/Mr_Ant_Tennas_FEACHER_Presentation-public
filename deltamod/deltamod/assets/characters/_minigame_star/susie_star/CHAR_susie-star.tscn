@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b0bglm2lhgpii"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_6m0ei"]
+[ext_resource type="SpriteFrames" uid="uid://c2c4fyiieyhyd" path="res://deltamod/deltamod/assets/characters/_minigame_star/susie_star/drumsie.res" id="2_75emn"]
+
+[node name="CharSusieStar" type="Node2D" unique_id=1064026342 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_6m0ei")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"middledrum",
+&"left": &"leftdrum",
+&"right": &"rightdrum",
+&"up": &"middledrum"
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=658242633]
+sprite_frames = ExtResource("2_75emn")
+animation = &"middledrum"

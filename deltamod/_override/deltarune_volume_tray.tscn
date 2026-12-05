@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://fx2iy0d5xpj"]
+
+[ext_resource type="Script" uid="uid://bkhx34k0m3dov" path="res://deltamod/_override/deltarune_volume_tray.gd" id="1_45u67"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="2_m4gda"]
+[ext_resource type="Texture2D" uid="uid://dgh7alcn7uwli" path="res://deltamod/_override/resources/mikebar.png" id="3_fxaen"]
+[ext_resource type="Shader" uid="uid://c38u0aixrjl35" path="res://deltamod/_override/resources/uv_y_clip_modulate.gdshader" id="3_m4gda"]
+[ext_resource type="Texture2D" uid="uid://cknl86dctr6g8" path="res://deltamod/_override/resources/mikebar_percent.png" id="4_vhptk"]
+[ext_resource type="Texture2D" uid="uid://cftoikyctp0yp" path="res://deltamod/_override/resources/vol_text.png" id="6_fxaen"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_45u67"]
+shader = ExtResource("3_m4gda")
+shader_parameter/perc = 0.999999977648
+shader_parameter/red = false
+
+[node name="DeltaruneVolumeTray" type="Node2D" unique_id=909890164]
+texture_filter = 1
+script = ExtResource("1_45u67")
+metadata/_custom_type_script = "uid://bmduxtmsxogx7"
+
+[node name="not_max" type="Control" parent="." unique_id=1633448932]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="vol_label" type="Label" parent="not_max" unique_id=1571598184]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 74.0
+offset_right = 29.0
+offset_bottom = 98.0
+theme_override_fonts/font = ExtResource("2_m4gda")
+theme_override_font_sizes/font_size = 24
+text = "00"
+
+[node name="MikebarPercent" type="TextureRect" parent="not_max" unique_id=588986107]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 100.0
+offset_right = 22.0
+offset_bottom = 119.0
+texture = ExtResource("4_vhptk")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=383685247]
+modulate = Color(0.3491902, 0.3491902, 0.3491902, 1)
+material = SubResource("ShaderMaterial_45u67")
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_fxaen")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=316968764]
+offset_left = 8.0
+offset_top = 28.0
+offset_right = 48.0
+offset_bottom = 71.0
+texture = ExtResource("6_fxaen")
+stretch_mode = 2
+
+[node name="max_label" type="Control" parent="." unique_id=1622866523]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Label" type="Label" parent="max_label" unique_id=283609425]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 67.0
+offset_right = 25.0
+offset_bottom = 99.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_m4gda")
+theme_override_font_sizes/font_size = 32
+text = "M"
+
+[node name="Label2" type="Label" parent="max_label" unique_id=1987635301]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 87.0
+offset_right = 29.0
+offset_bottom = 119.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_m4gda")
+theme_override_font_sizes/font_size = 32
+text = "A"
+
+[node name="Label3" type="Label" parent="max_label" unique_id=306478702]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 107.0
+offset_right = 33.0
+offset_bottom = 139.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("2_m4gda")
+theme_override_font_sizes/font_size = 32
+text = "X"
+
+[node name="Hide Timer" type="Timer" parent="." unique_id=1772357338]
+one_shot = true
+
+[connection signal="timeout" from="Hide Timer" to="." method="hide_volume"]

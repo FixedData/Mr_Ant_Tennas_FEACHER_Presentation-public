@@ -1,0 +1,356 @@
+[gd_scene format=3 uid="uid://b31gl4uag44rv"]
+
+[ext_resource type="Texture2D" uid="uid://n2ghr15r5vkm" path="res://deltamod/deltamod/assets/scenes/title/resources/daltarune.png" id="1_lye0w"]
+[ext_resource type="Script" uid="uid://b8ll8fu1jjyib" path="res://deltamod/deltamod/assets/scenes/title/title_scene.gd" id="1_tr2rn"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="2_5jnoh"]
+[ext_resource type="Texture2D" uid="uid://be7b3gq0q6flb" path="res://deltamod/modules/resources/delta_static.tres" id="3_wm4ye"]
+[ext_resource type="Script" uid="uid://tqd60pbdur8l" path="res://deltamod/modules/animated_noise_texture.gd" id="4_tr2rn"]
+[ext_resource type="AudioStream" uid="uid://36a7a5ke317t" path="res://deltamod/deltamod/assets/scenes/title/resources/tennatitleclap.ogg" id="5_pdhjd"]
+[ext_resource type="AudioStream" uid="uid://c3hpd42ho2sud" path="res://deltamod/deltamod/assets/scenes/title/resources/static noise.ogg" id="5_wm4ye"]
+[ext_resource type="AudioStream" uid="uid://cackr48j8fl3x" path="res://deltamod/deltamod/assets/scenes/title/resources/berdlytitleappear.ogg" id="6_kntxn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8qav3"]
+font = ExtResource("2_5jnoh")
+font_size = 24
+
+[sub_resource type="Animation" id="Animation_4emtw"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Polygon2D:polygon")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [PackedVector2Array(96, 226, 124, 226, 124, 206, 140, 206, 140, 274, 96, 274)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Polygon2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(408, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("blocker:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(604, 281)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("blocker:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Polygon2D:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Node2D/VBoxContainer/tenna_label:visible_characters")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node2D/VBoxContainer/plus_label:visible_characters")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Node2D/VBoxContainer/berdly_label:visible_characters")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Node2D:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_kdic3"]
+resource_name = "finish"
+length = 1.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.03333354, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_miysb"]
+resource_name = "title"
+length = 13.133333
+markers = [{
+"color": Color(1, 0, 0, 1),
+"name": &"show tenna",
+"time": 5.8333335
+}, {
+"color": Color(0, 0.56078434, 1, 1),
+"name": &"berd",
+"time": 10.5
+}, {
+"color": Color(0, 1, 0, 1),
+"name": &"goobye",
+"time": 11.633333
+}]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Polygon2D:polygon")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.5, 1.9999998, 2.5, 2.9999995, 3.4999998, 3.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [PackedVector2Array(96, 226, 124, 226, 124, 206, 140, 206, 140, 274, 96, 274), PackedVector2Array(96, 226, 136, 226, 136, 250, 112, 250, 112, 262, 136, 262, 136, 274, 96, 274), PackedVector2Array(96, 226, 136, 226, 136, 250, 136, 274, 124, 274, 124, 250, 112, 250, 112, 274, 96, 274), PackedVector2Array(96, 206, 112, 206, 112, 274, 96, 274), PackedVector2Array(96, 226, 108, 226, 108, 250, 120, 250, 120, 226, 136, 226, 136, 274, 96, 274), PackedVector2Array(96, 226, 112, 226, 112, 246, 124, 246, 124, 266, 112, 266, 112, 294, 96, 294, 96, 266, 84, 266, 84, 246, 96, 246), PackedVector2Array(96, 226, 136, 226, 136, 250, 124, 250, 124, 238, 112, 238, 112, 274, 96, 274), PackedVector2Array(96, 226, 148, 226, 148, 274, 128, 274, 128, 266, 116, 266, 116, 274, 96, 274)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Polygon2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 1.9999998, 2.5, 2.9999995, 3.4999998, 3.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(0, 0), Vector2(408, 0), Vector2(56, 0), Vector2(356, 0), Vector2(108, 0), Vector2(304, 0), Vector2(148, -20), Vector2(252, 0), Vector2(188, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("blocker:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5000001, 2, 2.5000002, 3.0000002, 3.5000002, 3.9, 4.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(604, 281), Vector2(452, 281), Vector2(352, 281), Vector2(296, 281), Vector2(249, 281), Vector2(222, 281), Vector2(167, 281), Vector2(117, 281), Vector2(66, 282), Vector2(66, 11)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("blocker:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5000001, 2, 2.5000002, 3.0000002, 3.5000002, 3.9, 4.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(0, 0), Vector2(152, 0), Vector2(147, 0), Vector2(203, 0), Vector2(196, 0), Vector2(225, 0), Vector2(228, 0), Vector2(277, 0), Vector2(277, 0), Vector2(277, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Polygon2D:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 4.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/5/type = "audio"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("player")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"clips": [{
+"end_offset": 3.563655,
+"start_offset": 0.0,
+"stream": ExtResource("5_wm4ye")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("5_pdhjd")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("6_kntxn")
+}],
+"times": PackedFloat32Array(0, 5.8333335, 10.5)
+}
+tracks/5/use_blend = true
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Node2D/VBoxContainer/tenna_label:visible_characters")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 5.8333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, -1]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Node2D/VBoxContainer/plus_label:visible_characters")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 10.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, -1]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Node2D/VBoxContainer/berdly_label:visible_characters")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 10.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, -1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mck4t"]
+_data = {
+&"RESET": SubResource("Animation_4emtw"),
+&"finish": SubResource("Animation_kdic3"),
+&"title": SubResource("Animation_miysb")
+}
+
+[node name="TitleScreen" type="Node2D" unique_id=1373904523]
+texture_filter = 1
+script = ExtResource("1_tr2rn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=260791607]
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=79778590]
+position = Vector2(320, 240)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D" unique_id=1299437925]
+scale = Vector2(2, 2)
+texture = ExtResource("1_lye0w")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Node2D" unique_id=1176691620]
+offset_left = -320.0
+offset_top = 44.505
+offset_right = 320.0
+offset_bottom = 100.50505
+theme_override_constants/separation = -6
+alignment = 1
+
+[node name="tenna_label" type="Label" parent="Node2D/VBoxContainer" unique_id=1058885056]
+layout_mode = 2
+text = "Mr \"Ant\" Tenna's FEACHER presentation"
+label_settings = SubResource("LabelSettings_8qav3")
+horizontal_alignment = 1
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="plus_label" type="Label" parent="Node2D/VBoxContainer" unique_id=1312124471]
+layout_mode = 2
+text = "+"
+label_settings = SubResource("LabelSettings_8qav3")
+horizontal_alignment = 1
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="berdly_label" type="Label" parent="Node2D/VBoxContainer" unique_id=1165731647]
+layout_mode = 2
+text = "Berdly's Serenade Spectacular"
+label_settings = SubResource("LabelSettings_8qav3")
+horizontal_alignment = 1
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="blocker" type="ColorRect" parent="." unique_id=676927522]
+offset_right = 604.0
+offset_bottom = 281.0
+color = Color(0, 0, 0, 1)
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=714542822]
+visible = false
+clip_children = 1
+position = Vector2(408, 0)
+polygon = PackedVector2Array(96, 226, 124, 226, 124, 206, 140, 206, 140, 274, 96, 274)
+
+[node name="Sprite2D" type="Sprite2D" parent="Polygon2D" unique_id=1022081563]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+texture = ExtResource("3_wm4ye")
+script = ExtResource("4_tr2rn")
+fps = 15
+metadata/_edit_lock_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1868490875]
+libraries/ = SubResource("AnimationLibrary_mck4t")
+
+[node name="player" type="AudioStreamPlayer" parent="." unique_id=202487231]

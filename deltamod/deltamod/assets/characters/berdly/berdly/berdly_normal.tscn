@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://yfsoibslo82"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_omh4a"]
+[ext_resource type="SpriteFrames" uid="uid://c554q1d6blawb" path="res://deltamod/deltamod/assets/characters/berdly/berdly/berdly.res" id="2_hwmn4"]
+
+[node name="Berdly_Normal" type="Node2D" unique_id=1243142049 node_paths=PackedStringArray("animation_player")]
+texture_filter = 1
+script = ExtResource("1_omh4a")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"alt_idle": &"lost",
+&"alt_up": &"noo",
+&"down": &"d",
+&"grin_down": &"d_weirdgrin",
+&"grin_idle": &"idle_weirdgrin",
+&"grin_left": &"l_weirdgrin",
+&"grin_right": &"r_weirdgrin",
+&"grin_up": &"u_weirdgrin",
+&"idle": &"idle",
+&"left": &"l",
+&"lost": &"lost",
+&"noo": &"noo",
+&"right": &"r",
+&"srs_down": &"d_srs",
+&"srs_idle": &"idle_srs",
+&"srs_left": &"l_srs",
+&"srs_right": &"r_srs",
+&"srs_up": &"u_srs",
+&"up": &"u",
+&"weird_down": &"d_weird",
+&"weird_idle": &"idle_weird",
+&"weird_left": &"l_weird",
+&"weird_right": &"r_weird",
+&"weird_up": &"u_weird"
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=64775825]
+position = Vector2(5, 4)
+sprite_frames = ExtResource("2_hwmn4")
+animation = &"idle"
+offset = Vector2(0.485, 0.49)

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="UISkin" format=3 uid="uid://c1y87a6wxdx0r"]
+
+[ext_resource type="Script" uid="uid://bhm743f04ojig" path="res://noah/resources/ui_skin.gd" id="1_l1vwy"]
+
+[resource]
+script = ExtResource("1_l1vwy")
+pause_scene = "uid://dinam7qc71j57"
+metadata/_custom_type_script = "uid://bhm743f04ojig"

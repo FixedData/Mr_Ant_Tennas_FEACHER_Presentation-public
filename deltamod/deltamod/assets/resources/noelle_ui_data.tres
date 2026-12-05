@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CharUIStructure" format=3 uid="uid://5tbji1s4u01f"]
+
+[ext_resource type="Script" uid="uid://c210oeorgnaa" path="res://deltamod/deltamod/assets/images/UI/char_ui_struct.gd" id="1_3h0xg"]
+
+[resource]
+script = ExtResource("1_3h0xg")
+group = &"noelle"
+portrait_path = "uid://ctrb5r1d8vrkp"
+name_path = "uid://2h32yde5t8df"
+max_hp = 90
+highlight_colour = Color(0.99607843, 1, 0.007843138, 1)
+note_types = Array[StringName]([&"GF Sing"])
+metadata/_custom_type_script = "uid://c210oeorgnaa"

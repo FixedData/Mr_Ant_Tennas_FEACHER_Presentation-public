@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bcyowkycaelkw"]
+
+[ext_resource type="Texture2D" uid="uid://bek6kuxe7pdkf" path="res://deltamod/deltamod/assets/images/attack_decals/tenna.png" id="1_1oj5g"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1oj5g")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

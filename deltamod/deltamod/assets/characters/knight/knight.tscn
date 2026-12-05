@@ -1,0 +1,181 @@
+[gd_scene format=3 uid="uid://bkb58sjsrsucl"]
+
+[ext_resource type="Script" uid="uid://dwynawv0wx5ns" path="res://deltamod/deltamod/assets/characters/knight/knight.gd" id="1_lcdro"]
+[ext_resource type="SpriteFrames" uid="uid://c1w7iax2a5im6" path="res://deltamod/deltamod/assets/characters/knight/Knight.res" id="2_fmfxq"]
+[ext_resource type="Script" uid="uid://bs1amojmqx2sc" path="res://deltamod/modules/afterimage.gd" id="3_lcdro"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="4_vu7rf"]
+
+[sub_resource type="Animation" id="Animation_fmfxq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset/float_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_lcdro"]
+resource_name = "idle"
+length = 1.0000033854875714
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset/float_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -4)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vu7rf"]
+_data = {
+&"RESET": SubResource("Animation_fmfxq"),
+&"idle": SubResource("Animation_lcdro")
+}
+
+[sub_resource type="Animation" id="Animation_vu7rf"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_urf5d"]
+resource_name = "down"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 2.5), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_aswv2"]
+resource_name = "left"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-2.5, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_3qdqp"]
+resource_name = "right"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2.5, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_of20m"]
+resource_name = "up"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("shake_offset/jump_offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -2.5), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3qdqp"]
+_data = {
+&"RESET": SubResource("Animation_vu7rf"),
+&"down": SubResource("Animation_urf5d"),
+&"left": SubResource("Animation_aswv2"),
+&"right": SubResource("Animation_3qdqp"),
+&"up": SubResource("Animation_of20m")
+}
+
+[node name="Knight" type="Node2D" unique_id=1315187757 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_lcdro")
+animation_player = NodePath("shake_offset/jump_offset/float_offset/AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"d",
+&"idle": &"idle",
+&"intro": &"intro",
+&"leave": &"leave",
+&"left": &"l",
+&"pre-slash": &"pre-slash",
+&"return": &"return",
+&"right": &"r",
+&"up": &"u",
+&"waiting": &"waiting"
+})
+
+[node name="afterimage_generator" type="Node2D" parent="." unique_id=443019616 node_paths=PackedStringArray("target")]
+modulate = Color(1, 1, 1, 0.5882353)
+script = ExtResource("3_lcdro")
+target = NodePath("../shake_offset/jump_offset/float_offset/AnimatedSprite2D")
+velocity = Vector2(20, 0)
+spawn_rate = 0.175
+lifetime = 1.5
+update_framerate = 30
+shift_distance = 11.602
+
+[node name="shake_offset" type="Node2D" parent="." unique_id=677008944]
+
+[node name="jump_offset" type="Node2D" parent="shake_offset" unique_id=1039409083]
+
+[node name="float_offset" type="Node2D" parent="shake_offset/jump_offset" unique_id=969971131]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="shake_offset/jump_offset/float_offset" unique_id=953720742]
+texture_filter = 1
+position = Vector2(0, -41)
+sprite_frames = ExtResource("2_fmfxq")
+animation = &"idle"
+frame_progress = 1.0
+offset = Vector2(0, -4)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=667519252]
+libraries/ = SubResource("AnimationLibrary_vu7rf")
+autoplay = &"idle"
+script = ExtResource("4_vu7rf")
+
+[node name="jump_player" type="AnimationPlayer" parent="." unique_id=2017599860]
+libraries/ = SubResource("AnimationLibrary_3qdqp")
+script = ExtResource("4_vu7rf")

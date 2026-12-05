@@ -1,0 +1,72 @@
+[gd_resource type="Theme" format=3 uid="uid://dvys00kx7rnf"]
+
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="2_k4fyu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_atfmu"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.73333335, 0.73333335, 0.73333335, 0.7372549)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lonxr"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_acvd0"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ooqns"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_65kaw"]
+content_margin_left = 8.0
+content_margin_right = 8.0
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0bu7g"]
+bg_color = Color(1, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d6p7k"]
+bg_color = Color(1, 1, 0, 1)
+
+[resource]
+default_font = ExtResource("2_k4fyu")
+default_font_size = 32
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_disabled_color = Color(0.73333335, 0.73333335, 0.73333335, 0.7372549)
+Button/colors/font_focus_color = Color(1, 1, 0, 1)
+Button/colors/font_hover_color = Color(1, 1, 0, 1)
+Button/styles/disabled = SubResource("StyleBoxFlat_atfmu")
+Button/styles/hover = SubResource("StyleBoxFlat_lonxr")
+Button/styles/normal = SubResource("StyleBoxFlat_acvd0")
+Button/styles/pressed = SubResource("StyleBoxFlat_ooqns")
+LineEdit/styles/normal = SubResource("StyleBoxFlat_65kaw")
+ProgressBar/colors/font_color = Color(1, 1, 1, 1)
+ProgressBar/colors/font_outline_color = Color(0, 0, 0, 1)
+ProgressBar/constants/outline_size = 4
+ProgressBar/font_sizes/font_size = 16
+ProgressBar/fonts/font = ExtResource("2_k4fyu")
+ProgressBar/styles/background = SubResource("StyleBoxFlat_0bu7g")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_d6p7k")
+SpinBox/icons/up = null

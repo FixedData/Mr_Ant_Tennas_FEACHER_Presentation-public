@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="noellebase.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="hair0000" x="66" y="0" width="33" height="52" frameX="-3" frameY="2" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="hair0001" x="99" y="0" width="33" height="52" frameX="-3" frameY="2" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="hair0002" x="0" y="52" width="33" height="52" frameX="-3" frameY="2" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="hair0003" x="0" y="0" width="33" height="52" frameX="-3" frameY="2" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="hair0004" x="33" y="0" width="33" height="52" frameX="-3" frameY="2" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="idledown0000" x="132" y="51" width="24" height="52" frameX="-1" frameY="2" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="mad0000" x="33" y="52" width="27" height="49" frameX="0" frameY="-1" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="lookd0000" x="132" y="0" width="25" height="51" frameX="1" frameY="1" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="looks0000" x="115" y="104" width="23" height="50" frameX="-2" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="lookr0000" x="92" y="104" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="handchest0000" x="157" y="0" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="handchest0001" x="69" y="104" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="handchest0002" x="157" y="50" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="handchest0003" x="23" y="104" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="handchest0004" x="0" y="104" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="handchest0005" x="46" y="104" width="23" height="50" frameX="-3" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="crouchLS0000" x="0" y="154" width="24" height="45" frameX="-1" frameY="-6" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="crouchLD0000" x="60" y="52" width="27" height="46" frameX="2" frameY="-5" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="crouchLU0000" x="87" y="52" width="27" height="43" frameX="-3" frameY="-8" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="walk0000" x="115" y="104" width="23" height="50" frameX="-2" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="walk0001" x="157" y="100" width="23" height="49" frameX="-2" frameY="-1" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="walk0002" x="115" y="104" width="23" height="50" frameX="-2" frameY="0" frameWidth="34" frameHeight="49"/>
+	<SubTexture name="walk0003" x="180" y="0" width="23" height="49" frameX="-2" frameY="-1" frameWidth="34" frameHeight="49"/>
+</TextureAtlas>

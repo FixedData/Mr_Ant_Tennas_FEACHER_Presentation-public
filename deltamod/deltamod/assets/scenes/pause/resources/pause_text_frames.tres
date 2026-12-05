@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bmnqrybtrnqqv"]
+
+[ext_resource type="Texture2D" uid="uid://b2jk5gw5gybbj" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttonnames4.png" id="1_22fdg"]
+[ext_resource type="Texture2D" uid="uid://ct3dsbc8pohgs" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttonnames3.png" id="2_4gmvv"]
+[ext_resource type="Texture2D" uid="uid://j30fopdoch44" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttonnames2.png" id="3_ybkqw"]
+[ext_resource type="Texture2D" uid="uid://dmr8pral6nlf" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttonnames1.png" id="4_6exfi"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_22fdg")
+}],
+"loop": 1,
+"name": &"config",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4gmvv")
+}],
+"loop": 1,
+"name": &"quit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ybkqw")
+}],
+"loop": 1,
+"name": &"restart",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6exfi")
+}],
+"loop": 1,
+"name": &"resume",
+"speed": 5.0
+}]

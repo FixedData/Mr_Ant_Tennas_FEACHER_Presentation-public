@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://clntlk8fge6ml"]
+
+[ext_resource type="SpriteFrames" uid="uid://dug4j3yk4r3es" path="res://deltamod/deltamod/assets/game/knight/fountain.res" id="1_5uvd8"]
+[ext_resource type="Script" uid="uid://bwtj3me7rnxxh" path="res://deltamod/deltamod/assets/game/knight/fountain.gd" id="1_jwbs0"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="2_1pdv0"]
+
+[sub_resource type="Animation" id="Animation_5uvd8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fountain/AnimatedSprite2D2:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_1pdv0"]
+resource_name = "new_animation"
+length = 12.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fountain/AnimatedSprite2D2:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4, 8, 12),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, -2),
+"update": 0,
+"values": [Vector2(0, 0.5), Vector2(6, 0.5), Vector2(0, 0.5), Vector2(-6, 0.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dk8vb"]
+_data = {
+&"RESET": SubResource("Animation_5uvd8"),
+&"new_animation": SubResource("Animation_1pdv0")
+}
+
+[sub_resource type="Animation" id="Animation_jwbs0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../fountain/AnimatedSprite2D3:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_jvh0t"]
+resource_name = "new_animation"
+length = 6.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../fountain/AnimatedSprite2D3:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0.5), Vector2(4, 0.5), Vector2(0, 0.5), Vector2(-4, 0.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6rufg"]
+_data = {
+&"RESET": SubResource("Animation_jwbs0"),
+&"new_animation": SubResource("Animation_jvh0t")
+}
+
+[sub_resource type="Animation" id="Animation_hxim7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fountain/AnimatedSprite2D4:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_s12j6"]
+resource_name = "new_animation"
+length = 3.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fountain/AnimatedSprite2D4:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2.0333333, 3),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0.5), Vector2(2, 0.5), Vector2(0, 0.5), Vector2(-2, 0.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_d1xg2"]
+_data = {
+&"RESET": SubResource("Animation_hxim7"),
+&"new_animation": SubResource("Animation_s12j6")
+}
+
+[node name="Node2D" type="Node2D" unique_id=864151984]
+script = ExtResource("1_jwbs0")
+
+[node name="fountain" type="Node2D" parent="." unique_id=1360544145]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="fountain" unique_id=1626396499]
+texture_filter = 1
+position = Vector2(71, 22)
+sprite_frames = ExtResource("1_5uvd8")
+animation = &"flow"
+autoplay = "flow"
+frame_progress = 0.887177
+offset = Vector2(0, 0.5)
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="fountain" unique_id=446679230]
+modulate = Color(1, 1, 1, 0.34901962)
+use_parent_material = true
+position = Vector2(71, 22)
+sprite_frames = ExtResource("1_5uvd8")
+animation = &"flow"
+autoplay = "flow"
+offset = Vector2(0, 0.5)
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="fountain" unique_id=28924317]
+modulate = Color(1, 1, 1, 0.6509804)
+use_parent_material = true
+position = Vector2(71, 22)
+sprite_frames = ExtResource("1_5uvd8")
+animation = &"flow"
+autoplay = "flow"
+frame_progress = 0.7107052
+offset = Vector2(0, 0.5)
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="fountain" unique_id=305010387]
+texture_filter = 1
+use_parent_material = true
+position = Vector2(71, 22)
+sprite_frames = ExtResource("1_5uvd8")
+animation = &"flow"
+autoplay = "flow"
+offset = Vector2(0, 0.5)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1162893206]
+libraries/ = SubResource("AnimationLibrary_dk8vb")
+script = ExtResource("2_1pdv0")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=296832100]
+root_node = NodePath("../AnimationPlayer")
+libraries/ = SubResource("AnimationLibrary_6rufg")
+script = ExtResource("2_1pdv0")
+
+[node name="AnimationPlayer3" type="AnimationPlayer" parent="." unique_id=224242649]
+libraries/ = SubResource("AnimationLibrary_d1xg2")
+script = ExtResource("2_1pdv0")

@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://dpu0uppx4yioi"]
+
+[ext_resource type="Script" uid="uid://dtxro2eeathrq" path="res://deltamod/deltamod/assets/scenes/start/demo/main_menu_scene_tenna.gd" id="1_knrk4"]
+[ext_resource type="Texture2D" uid="uid://c8o2f0d80clgy" path="res://deltamod/deltamod/assets/scenes/start/demo/resources/tv.png" id="2_x522g"]
+[ext_resource type="Texture2D" uid="uid://berild7se6tl7" path="res://deltamod/deltamod/assets/scenes/start/demo/resources/mouth.png" id="3_c7cty"]
+[ext_resource type="SpriteFrames" uid="uid://du2x8n1w7edvy" path="res://deltamod/deltamod/assets/scenes/start/demo/resources/static.res" id="3_t1yi0"]
+[ext_resource type="Texture2D" uid="uid://wbo5n8s4y037" path="res://deltamod/deltamod/assets/game/soul_ow.png" id="4_t1yi0"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="4_x522g"]
+[ext_resource type="Script" uid="uid://bs1amojmqx2sc" path="res://deltamod/modules/afterimage.gd" id="7_c7cty"]
+[ext_resource type="AudioStream" uid="uid://d37mrxlsligjm" path="res://deltamod/deltamod/assets/sounds/snd_heavy_passing.wav" id="8_c7cty"]
+
+[sub_resource type="Animation" id="Animation_1uldb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Over/ColorRect:color:a")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:offset:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ogv7s"]
+resource_name = "in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Over/ColorRect:color:a")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera2D:offset:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [-120.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kp767"]
+_data = {
+&"RESET": SubResource("Animation_1uldb"),
+&"in": SubResource("Animation_ogv7s")
+}
+
+[node name="Start Menu" type="Node2D" unique_id=1455539978]
+texture_filter = 1
+script = ExtResource("1_knrk4")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1939872461]
+position = Vector2(320, 240)
+
+[node name="Tv" type="Sprite2D" parent="." unique_id=366215150]
+position = Vector2(319, 170)
+scale = Vector2(2, 2)
+texture = ExtResource("2_x522g")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Tv" unique_id=2001653598]
+position = Vector2(0, -2)
+sprite_frames = ExtResource("3_t1yi0")
+animation = &"static"
+autoplay = "static"
+frame_progress = 0.4585589
+
+[node name="Mouth" type="Sprite2D" parent="Tv" unique_id=547909158]
+position = Vector2(-0.5, 0.5)
+texture = ExtResource("3_c7cty")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=298699657]
+libraries/ = SubResource("AnimationLibrary_kp767")
+autoplay = &"in"
+script = ExtResource("4_x522g")
+
+[node name="Over" type="CanvasLayer" parent="." unique_id=1223741480]
+layer = 10
+
+[node name="ColorRect" type="ColorRect" parent="Over" unique_id=1149925993]
+offset_right = 640.0
+offset_bottom = 480.0
+color = Color(0, 0, 0, 0)
+metadata/_edit_lock_ = true
+
+[node name="Soul" type="Sprite2D" parent="." unique_id=901287593]
+position = Vector2(320, 240)
+texture = ExtResource("4_t1yi0")
+
+[node name="afterimage" type="Node2D" parent="." unique_id=396828467 node_paths=PackedStringArray("target")]
+modulate = Color(1, 1, 1, 0.31764707)
+script = ExtResource("7_c7cty")
+target = NodePath("../Soul")
+spawn_rate = 0.05
+lifetime = 0.285
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1158972773]
+stream = ExtResource("8_c7cty")

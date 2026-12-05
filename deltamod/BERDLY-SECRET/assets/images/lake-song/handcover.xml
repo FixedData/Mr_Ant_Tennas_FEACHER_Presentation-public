@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="handcover.png">
+<SubTexture name="walk0000" x="7" y="0" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="walk0001" x="0" y="8" width="8" height="7" frameX="-32" frameY="-32" frameWidth="76" frameHeight="49" />
+<SubTexture name="walk0002" x="7" y="0" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="walk0003" x="0" y="8" width="8" height="7" frameX="-32" frameY="-32" frameWidth="76" frameHeight="49" />
+<SubTexture name="l0000" x="0" y="0" width="7" height="8" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="l0001" x="15" y="0" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="d0000" x="23" y="0" width="8" height="6" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="d0001" x="7" y="0" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="r0000" x="0" y="15" width="9" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="r0001" x="7" y="0" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="u0000" x="15" y="7" width="8" height="7" frameX="-32" frameY="-34" frameWidth="76" frameHeight="49" />
+<SubTexture name="u0001" x="9" y="15" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+<SubTexture name="m0000" x="7" y="0" width="8" height="7" frameX="-32" frameY="-33" frameWidth="76" frameHeight="49" />
+</TextureAtlas>

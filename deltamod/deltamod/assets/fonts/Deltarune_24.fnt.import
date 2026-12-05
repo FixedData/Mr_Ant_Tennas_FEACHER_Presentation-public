@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://c8kol5o8vcifq"
+path="res://.godot/imported/Deltarune_24.fnt-7a6a2687a382e66349abf98303a07041.fontdata"
+
+[deps]
+
+source_file="res://deltamod/deltamod/assets/fonts/Deltarune_24.fnt"
+dest_files=["res://.godot/imported/Deltarune_24.fnt-7a6a2687a382e66349abf98303a07041.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

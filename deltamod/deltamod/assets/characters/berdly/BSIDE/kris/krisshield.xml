@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="krisshield.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="i0000" x="34" y="41" width="32" height="40" frameX="0" frameY="-2" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="i0001" x="102" y="41" width="33" height="40" frameX="1" frameY="-2" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="i0002" x="0" y="41" width="34" height="40" frameX="2" frameY="-2" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="i0003" x="34" y="0" width="34" height="41" frameX="2" frameY="-1" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="i0004" x="68" y="0" width="34" height="41" frameX="2" frameY="-1" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="i0005" x="0" y="81" width="33" height="41" frameX="1" frameY="-1" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="l0000" x="0" y="0" width="34" height="41" frameX="1" frameY="-1" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="l0001" x="102" y="0" width="33" height="41" frameX="0" frameY="-1" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="r0000" x="0" y="122" width="30" height="39" frameX="-1" frameY="-3" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="r0001" x="33" y="81" width="31" height="40" frameX="-1" frameY="-2" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="u0000" x="135" y="0" width="27" height="44" frameX="-1" frameY="2" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="u0001" x="135" y="44" width="27" height="43" frameX="-1" frameY="1" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="d0000" x="64" y="81" width="32" height="37" frameX="0" frameY="-5" frameWidth="31" frameHeight="40"/>
+	<SubTexture name="d0001" x="66" y="41" width="33" height="38" frameX="0" frameY="-4" frameWidth="31" frameHeight="40"/>
+</TextureAtlas>

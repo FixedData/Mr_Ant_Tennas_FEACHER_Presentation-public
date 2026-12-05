@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cxe07l8ed8cad"]
+
+[ext_resource type="SpriteFrames" uid="uid://m0ul4bqnrme5" path="res://deltamod/modules/dialogue_box/dialogue_frames.tres" id="1_758ep"]
+[ext_resource type="Script" uid="uid://dcnc5clhin5r3" path="res://deltamod/modules/dialogue_box/dialogue.gd" id="2_oi3j2"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="3_758ep"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_wlakc"]
+playback_mode = 1
+streams_count = 1
+
+[node name="Control" type="AnimatedSprite2D" unique_id=1635916282]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("1_758ep")
+script = ExtResource("2_oi3j2")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1694181869]
+offset_left = -133.5
+offset_top = -27.5
+offset_right = 400.5
+offset_bottom = 84.5
+scale = Vector2(0.5, 0.5)
+theme_override_constants/line_separation = 3
+theme_override_constants/paragraph_separation = 0
+theme_override_fonts/normal_font = ExtResource("3_758ep")
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+scroll_active = false
+autowrap_trim_flags = 128
+visible_characters_behavior = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=804028095]
+stream = SubResource("AudioStreamRandomizer_wlakc")

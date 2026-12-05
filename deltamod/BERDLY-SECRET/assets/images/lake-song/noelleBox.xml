@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="noelleBox.png">
+<SubTexture name="somber0000" x="0" y="0" width="56" height="64" frameX="0" frameY="0" frameWidth="54" frameHeight="62" />
+<SubTexture name="eyeSomber0000" x="56" y="0" width="56" height="64" frameX="0" frameY="0" frameWidth="54" frameHeight="62" />
+<SubTexture name="somberLeft0000" x="112" y="0" width="56" height="64" frameX="0" frameY="0" frameWidth="54" frameHeight="62" />
+<SubTexture name="eerie0000" x="0" y="64" width="56" height="64" frameX="0" frameY="0" frameWidth="54" frameHeight="62" />
+<SubTexture name="closedSerious0000" x="56" y="64" width="56" height="64" frameX="0" frameY="0" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning10000" x="112" y="64" width="55" height="59" frameX="-1" frameY="-3" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning20000" x="168" y="0" width="55" height="59" frameX="-1" frameY="-3" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning30000" x="0" y="128" width="54" height="54" frameX="-1" frameY="-8" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning40000" x="54" y="128" width="54" height="54" frameX="-1" frameY="-8" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning50000" x="108" y="128" width="54" height="54" frameX="-1" frameY="-8" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning60000" x="162" y="128" width="54" height="54" frameX="-1" frameY="-8" frameWidth="54" frameHeight="62" />
+<SubTexture name="drowning70000" x="162" y="128" width="54" height="54" frameX="-1" frameY="-8" frameWidth="54" frameHeight="62" />
+<SubTexture name="creepy0000" x="168" y="59" width="54" height="59" frameX="-1" frameY="-3" frameWidth="54" frameHeight="62" />
+<SubTexture name="close0000" x="223" y="0" width="49" height="53" frameX="-4" frameY="-8" frameWidth="54" frameHeight="62" />
+</TextureAtlas>

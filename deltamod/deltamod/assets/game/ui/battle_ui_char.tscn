@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dtj6tgrbgq7pl"]
+
+[ext_resource type="Texture2D" uid="uid://csmji0e64owwp" path="res://deltamod/deltamod/assets/images/UI/char_frame.png" id="1_dknyd"]
+[ext_resource type="Script" uid="uid://cs1ddkem31v08" path="res://deltamod/deltamod/assets/game/ui/battle_ui_char.gd" id="2_exriq"]
+[ext_resource type="Texture2D" uid="uid://dxailrq2pedob" path="res://deltamod/deltamod/assets/images/UI/kris.png" id="2_r1ys3"]
+[ext_resource type="Texture2D" uid="uid://d221qogrsk4eg" path="res://deltamod/deltamod/assets/images/UI/krisfull.png" id="3_exriq"]
+[ext_resource type="FontFile" uid="uid://bwfn1c7sh4nt5" path="res://deltamod/deltamod/assets/fonts/alekrodchenko-solid.fnt" id="4_5hwyv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_puhop"]
+bg_color = Color(0.5019608, 0, 0, 1)
+
+[sub_resource type="FontVariation" id="FontVariation_idn08"]
+base_font = ExtResource("4_5hwyv")
+spacing_glyph = 1
+spacing_top = -2
+
+[node name="body" type="TextureRect" unique_id=426440909]
+self_modulate = Color(1, 1, 1, 0)
+texture = ExtResource("1_dknyd")
+script = ExtResource("2_exriq")
+
+[node name="portrait" type="Sprite2D" parent="." unique_id=1306382805]
+position = Vector2(25, 19)
+texture = ExtResource("2_r1ys3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1804476797]
+layout_mode = 0
+offset_left = 1.0
+offset_right = 213.0
+offset_bottom = 40.0
+texture = ExtResource("3_exriq")
+metadata/_edit_lock_ = true
+
+[node name="healthbar" type="ProgressBar" parent="." unique_id=1710316835]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 22.0
+offset_right = 204.0
+offset_bottom = 31.0
+theme_override_styles/background = SubResource("StyleBoxFlat_puhop")
+value = 50.0
+show_percentage = false
+
+[node name="hp" type="Label" parent="." unique_id=1186344967]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 4.0
+offset_right = 204.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_idn08")
+text = "ok"
+
+[node name="hp_max" type="Label" parent="." unique_id=1601435928]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 4.0
+offset_right = 204.0
+offset_bottom = 22.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_idn08")
+text = "000"
+horizontal_alignment = 2
+
+[node name="Timer" type="Timer" parent="." unique_id=735905416]
+
+[node name="Active Timer" type="Timer" parent="." unique_id=96602175]
+
+[connection signal="timeout" from="Timer" to="." method="reset_portrait"]
+[connection signal="timeout" from="Active Timer" to="." method="_on_active_timer_timeout"]

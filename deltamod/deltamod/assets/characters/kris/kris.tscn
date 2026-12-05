@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://hklx82q30f1a"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_tuh87"]
+[ext_resource type="SpriteFrames" uid="uid://drmyk3lvmboma" path="res://deltamod/deltamod/assets/characters/kris/Kris.res" id="2_tuh87"]
+
+[node name="Kris" type="Node2D" unique_id=1315187757 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_tuh87")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"alt_down": &"gui-d",
+&"alt_idle": &"alt-idle",
+&"alt_left": &"gui-l",
+&"alt_miss": &"alt-miss",
+&"alt_right": &"gui-r",
+&"alt_up": &"gui-u",
+&"default": &"default",
+&"down": &"d",
+&"downed": &"downed",
+&"heal": &"heal",
+&"idle": &"idle",
+&"left": &"l",
+&"miss": &"miss",
+&"preheal": &"preheal",
+&"right": &"r",
+&"slash": &"slash",
+&"trans_battle": &"transbat",
+&"transfrom": &"toNorm",
+&"transto": &"toGui",
+&"up": &"u"
+})
+offsets = Dictionary[StringName, Vector2]({
+&"default": Vector2(-4, 2),
+&"heal": Vector2(10, 0),
+&"idle": Vector2(0, 0),
+&"preheal": Vector2(10, 0),
+&"slash": Vector2(4, 3)
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953720742]
+texture_filter = 1
+use_parent_material = true
+sprite_frames = ExtResource("2_tuh87")
+animation = &"idle"
+frame_progress = 0.4
+offset = Vector2(2, -5)

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Song" format=3 uid="uid://uwskq6fgem4b"]
+
+[ext_resource type="Script" uid="uid://sdlh2p3y8fwk" path="res://noah/resources/song_difficulty_data.gd" id="1_dyyj7"]
+[ext_resource type="Script" uid="uid://watdarflaprc" path="res://noah/resources/song.gd" id="2_spfje"]
+
+[sub_resource type="Resource" id="Resource_puqsu"]
+script = ExtResource("1_dyyj7")
+chart = "res://deltamod/deltamod/playable_songs/serenade-spectacular/chart/serenade spectacular-hard.tres"
+metadata/_custom_type_script = "uid://sdlh2p3y8fwk"
+
+[resource]
+script = ExtResource("2_spfje")
+vocals = Array[String](["uid://rsudmnbmp5y5", "uid://bb2ie60spnab7", "uid://bec8u7xhpupp8"])
+instrumental = "uid://ugv6fbi5eypm"
+tempo = 150.0
+scene = "uid://ddrfn87yyfoxi"
+difficulties = Dictionary[String, ExtResource("1_dyyj7")]({
+"hard": SubResource("Resource_puqsu")
+})
+title = "serenade spectacular"
+artist = "vladosikos17"
+charter = "Grimlock"
+metadata/_custom_type_script = "uid://watdarflaprc"

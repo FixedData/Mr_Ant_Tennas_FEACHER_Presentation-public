@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d35xbaeyjq5ug"]
+
+[ext_resource type="Texture2D" uid="uid://cj4bn6u6fuqjk" path="res://deltamod/deltamod/assets/game/tenna/events/cheerpenis1.png" id="1_cf0kw"]
+[ext_resource type="Texture2D" uid="uid://c1jy15ng3hj6u" path="res://deltamod/deltamod/assets/game/tenna/events/cheerpenis2.png" id="2_0fj1l"]
+[ext_resource type="Texture2D" uid="uid://dywwsnti6xmru" path="res://deltamod/deltamod/assets/game/tenna/events/cheerpenis3.png" id="3_xc6yr"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cf0kw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_0fj1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xc6yr")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

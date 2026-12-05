@@ -1,0 +1,2360 @@
+[gd_scene format=3 uid="uid://bkqncba35wlr0"]
+
+[ext_resource type="Script" uid="uid://cs5wvsqt54jns" path="res://deltamod/deltamod/playable_songs/feacher/SONG_feacher.gd" id="1_s3e0w"]
+[ext_resource type="Script" uid="uid://34un3g8csm32" path="res://deltamod/deltamod/playable_songs/feacher/scene/UNUSED/event_reciever.gd" id="2_ec83q"]
+[ext_resource type="Script" uid="uid://dvq4aklt38frn" path="res://deltamod/_override/deltarune_playstate.gd" id="3_vn6p3"]
+[ext_resource type="Resource" uid="uid://kyk0hdw1f3hp" path="res://deltamod/deltamod/assets/resources/darkworld_ui_skin.tres" id="4_n1u0i"]
+[ext_resource type="Script" uid="uid://b4lmffueni5k" path="res://noah/game/camera_controller.gd" id="5_v8jb1"]
+[ext_resource type="PackedScene" uid="uid://dv5412kv0rdl0" path="res://deltamod/deltamod/assets/game/tenna/stage.tscn" id="6_5c0k2"]
+[ext_resource type="Script" uid="uid://cqiwvpso6rbqk" path="res://deltamod/deltamod/playable_songs/feacher/scene/UNUSED/intro_setup.gd" id="7_12eg1"]
+[ext_resource type="AudioStream" uid="uid://ckuqj50j8xpcs" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/snd_its_tv_time.wav" id="8_dka0c"]
+[ext_resource type="Texture2D" uid="uid://vk1dvd7igs73" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/tenna pee background  (1).png" id="9_kfkmo"]
+[ext_resource type="Texture2D" uid="uid://ct8iec4y0o4p4" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/tenna pee background  (2).png" id="10_ss0id"]
+[ext_resource type="Texture2D" uid="uid://djjvoj2f6q7up" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/tenna pee background  (3).png" id="11_3535r"]
+[ext_resource type="Texture2D" uid="uid://doke312sf1pxf" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/tenna pee background  (4).png" id="12_akn8j"]
+[ext_resource type="Texture2D" uid="uid://dn34detw114sm" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/tenna pee background  (5).png" id="13_3vtpf"]
+[ext_resource type="Texture2D" uid="uid://cfiolkqjkoek3" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/tenna pee background  (6).png" id="14_4rhdw"]
+[ext_resource type="Texture2D" uid="uid://bmbgofxpaivir" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/ralseisideprofile.png" id="15_v32xt"]
+[ext_resource type="Texture2D" uid="uid://2c752ypxb5na" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/ral5.png" id="16_rcgwq"]
+[ext_resource type="Texture2D" uid="uid://dottghx4th52x" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/susiesideprofile.png" id="17_nxxb7"]
+[ext_resource type="Texture2D" uid="uid://cxvdguamrtpp3" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/suzilla5.png" id="18_1dscc"]
+[ext_resource type="Texture2D" uid="uid://b3rqa2b45bq8h" path="res://deltamod/deltamod/assets/scenes/start/resources/berdly/transition/krisside.png" id="19_c5x70"]
+[ext_resource type="Texture2D" uid="uid://c7eqlab1rt52v" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay9.png" id="20_a6rkk"]
+[ext_resource type="Texture2D" uid="uid://bq3rpqsaqt5pj" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay10.png" id="21_8hpgj"]
+[ext_resource type="Texture2D" uid="uid://c50jrrhj5bvwb" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay11.png" id="22_aehq6"]
+[ext_resource type="Texture2D" uid="uid://cexy4w6e1wgee" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay12.png" id="23_tt15a"]
+[ext_resource type="Texture2D" uid="uid://bwnblmcbhu1mb" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay3.png" id="24_1co14"]
+[ext_resource type="Texture2D" uid="uid://cdiipmw8idem0" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay2.png" id="25_btp4p"]
+[ext_resource type="Texture2D" uid="uid://kh07rn07rb6y" path="res://deltamod/deltamod/assets/game/tenna/tenna pre cutscene/characters/booty hole/tennawireplay1.png" id="26_y80c5"]
+[ext_resource type="PackedScene" uid="uid://cxe07l8ed8cad" path="res://deltamod/modules/dialogue_box/dialogue.tscn" id="27_v1y3m"]
+[ext_resource type="AudioStream" uid="uid://dcu5sd33n1hy5" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short.wav" id="28_qcuuh"]
+[ext_resource type="AudioStream" uid="uid://xj7hm60y4rgm" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_2.wav" id="29_skn0s"]
+[ext_resource type="AudioStream" uid="uid://h3owdbtvjv4p" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_3.wav" id="30_ykewf"]
+[ext_resource type="AudioStream" uid="uid://csxroeq7bkk1d" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_4.wav" id="31_crmc8"]
+[ext_resource type="AudioStream" uid="uid://dt6ar0xkpph5r" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_6.wav" id="32_qpmne"]
+[ext_resource type="AudioStream" uid="uid://bwvsc2vgxytgq" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_7.wav" id="33_24tgi"]
+[ext_resource type="AudioStream" uid="uid://llxwl4xjny3m" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_8.wav" id="34_hojd3"]
+[ext_resource type="AudioStream" uid="uid://m2je55q1ux8f" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_9.wav" id="35_fl5ui"]
+[ext_resource type="AudioStream" uid="uid://dpqvahcsjfr7u" path="res://deltamod/deltamod/playable_songs/feacher/resources/snd_tv_voice_short_10(1).wav" id="36_xomf6"]
+[ext_resource type="Texture2D" uid="uid://d088yfve7pdja" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt3.png" id="37_slnhu"]
+[ext_resource type="Texture2D" uid="uid://bp55ak7irgqvh" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt5.png" id="38_fwj7i"]
+[ext_resource type="Texture2D" uid="uid://fct00bdkrv1i" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt7.png" id="39_nkflr"]
+[ext_resource type="Texture2D" uid="uid://bcr7lpmr5qbyn" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtimetxt1.png" id="40_7b25a"]
+[ext_resource type="Texture2D" uid="uid://bp5nky58yrs3g" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!3.png" id="41_28jnd"]
+[ext_resource type="Texture2D" uid="uid://bcgp8dx20n1lt" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!4.png" id="42_ta8ng"]
+[ext_resource type="Texture2D" uid="uid://dcyp8i0g3irgc" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!5.png" id="43_smw3m"]
+[ext_resource type="Texture2D" uid="uid://cdb36iwu2ggix" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!6.png" id="44_p7gav"]
+[ext_resource type="Texture2D" uid="uid://c2fkbd70tavo7" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!7.png" id="45_gcvdf"]
+[ext_resource type="Texture2D" uid="uid://bdmn2oej2cg7h" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!8.png" id="46_a0r1r"]
+[ext_resource type="Texture2D" uid="uid://cnsgj6cxa4uoj" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!1.png" id="47_nc2qt"]
+[ext_resource type="Texture2D" uid="uid://cw4bab1fw5wwb" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/tv_time/tvtime!2.png" id="48_r37in"]
+[ext_resource type="Script" uid="uid://cvoqgjhmibefe" path="res://deltamod/deltamod/playable_songs/feacher/scene/UNUSED/intro_handler.gd" id="49_7173h"]
+[ext_resource type="Shader" uid="uid://c8yyoj5a3sg8q" path="res://deltamod/modules/resources/SHD_blend_mode_master.gdshader" id="50_dvqnj"]
+[ext_resource type="PackedScene" uid="uid://brpgdc2g2afp6" path="res://deltamod/deltamod/assets/game/tenna/events/fire.tscn" id="51_g311n"]
+[ext_resource type="PackedScene" uid="uid://bswuy0ibhayni" path="res://deltamod/deltamod/playable_songs/feacher/scene/resources/rockstar_event.tscn" id="52_h05xk"]
+[ext_resource type="PackedScene" uid="uid://dq45iiqen18mf" path="res://deltamod/deltamod/playable_songs/feacher/scene/resources/chef_event.tscn" id="53_7g46t"]
+[ext_resource type="Shader" uid="uid://beg1wq0820n24" path="res://deltamod/deltamod/playable_songs/feacher/scene/resources/quant_colours.gdshader" id="54_i3isw"]
+[ext_resource type="Texture2D" uid="uid://be7b3gq0q6flb" path="res://deltamod/modules/resources/delta_static.tres" id="55_kq8wd"]
+[ext_resource type="Script" uid="uid://tqd60pbdur8l" path="res://deltamod/modules/animated_noise_texture.gd" id="56_v87l1"]
+[ext_resource type="PackedScene" uid="uid://hklx82q30f1a" path="res://deltamod/deltamod/assets/characters/kris/kris.tscn" id="57_40qq2"]
+[ext_resource type="PackedScene" uid="uid://bo7hsbrfs6goj" path="res://deltamod/deltamod/assets/characters/susie/susie.tscn" id="58_etfrd"]
+[ext_resource type="PackedScene" uid="uid://bm0neclf8nsas" path="res://deltamod/deltamod/assets/characters/ralsei/ralsei.tscn" id="59_j4n01"]
+[ext_resource type="PackedScene" uid="uid://dc8cig5nm15xj" path="res://deltamod/deltamod/assets/characters/tenna/tenna.tscn" id="60_teaaf"]
+[ext_resource type="PackedScene" uid="uid://cxxlhh5br7cvb" path="res://deltamod/deltamod/assets/game/ui/darkworld_ui.tscn" id="61_bri5j"]
+[ext_resource type="PackedScene" uid="uid://q5vot7lbksmr" path="res://deltamod/deltamod/assets/game/ui/battle_ui.tscn" id="62_is3u8"]
+[ext_resource type="Script" uid="uid://c210oeorgnaa" path="res://deltamod/deltamod/assets/images/UI/char_ui_struct.gd" id="63_41u8n"]
+[ext_resource type="Resource" uid="uid://c0kh13um5d4d2" path="res://deltamod/deltamod/assets/resources/kris_ui_data.tres" id="64_5fnc4"]
+[ext_resource type="Resource" uid="uid://ktp1jp76ndp2" path="res://deltamod/deltamod/assets/resources/susie_ui_data.tres" id="65_cfmi4"]
+[ext_resource type="Resource" uid="uid://dgt0hgeinf2or" path="res://deltamod/deltamod/assets/resources/ralsei_ui_data.tres" id="66_0fhly"]
+[ext_resource type="PackedScene" uid="uid://ce3dgr61438sa" path="res://noah/templates/4key_strums_template.tscn" id="67_lwi0a"]
+[ext_resource type="Script" uid="uid://difbjgevl2bh" path="res://noah/tools/debug_song_loader.gd" id="68_o46ep"]
+[ext_resource type="Resource" path="res://deltamod/deltamod/playable_songs/feacher/META_feacher.res" id="69_eybqh"]
+
+[sub_resource type="Animation" id="Animation_c7vil"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UI:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Fire Event:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Intro/story_intro/black:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Intro/story_intro/tenna:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"off normal"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("tenna stage:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Intro/story_intro/tenna:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Intro/story_intro/tenna:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(526, 167)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Intro/story_intro/susie:animation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Intro/story_intro/ralsei:animation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Intro/story_intro/susie:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(96, 259)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Intro/story_intro/ralsei:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 260)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Intro/story_intro/fake bg:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Intro/story_intro/tenna:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Intro/story_intro/kris:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Intro/story_intro/susie:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Intro/story_intro/ralsei:visible")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:visible")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:visible")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Intro/story_intro/dialogue_intro:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Intro/story_intro/dialogue_intro/dialogue handler:can_interact")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_5nwhm"]
+resource_name = "intro0"
+length = 24.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro/story_intro/ralsei:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Intro/story_intro/ralsei:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 260)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Intro/story_intro/susie:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(96, 259)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Intro/story_intro/susie:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Intro/story_intro/kris:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Intro/story_intro/tenna:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.16666667),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"off normal"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Intro/story_intro/tenna:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(526, 167)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Intro/story_intro/tenna:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("UI:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Fire Event:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Intro/story_intro/black:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 4.9666667),
+"transitions": PackedFloat32Array(1.7411015, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.13333334),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:animation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:animation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:scale")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/17/type = "method"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("tenna stage:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Intro/story_intro/fake bg:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Intro/story_intro/ralsei:visible")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("Intro/story_intro/susie:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Intro/story_intro/kris:visible")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("Intro/story_intro/tenna:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/24/type = "method"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("Intro/story_intro/dialogue_intro")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("Intro/story_intro/dialogue_intro:visible")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0, 5.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/26/type = "method"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("Intro/story_intro/fake bg")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/27/type = "method"
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/path = NodePath("Intro/story_intro/dialogue_intro/dialogue handler")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/keys = {
+"times": PackedFloat32Array(5.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"advance_dialogue"
+}]
+}
+tracks/28/type = "value"
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/path = NodePath("Intro/story_intro/dialogue_intro/dialogue handler:can_interact")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/keys = {
+"times": PackedFloat32Array(0, 5.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_rhf0o"]
+resource_name = "intro1"
+length = 22.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro/story_intro/ralsei:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Intro/story_intro/ralsei:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 260)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Intro/story_intro/susie:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(96, 259)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Intro/story_intro/susie:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Intro/story_intro/kris:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Intro/story_intro/tenna:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"off down"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Intro/story_intro/tenna:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(526, 167)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Intro/story_intro/tenna:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("UI:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Fire Event:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Intro/story_intro/black:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.13333334),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:animation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:animation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:scale")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/17/type = "method"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("tenna stage:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Intro/story_intro/fake bg:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Intro/story_intro/ralsei:visible")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("Intro/story_intro/susie:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Intro/story_intro/kris:visible")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("Intro/story_intro/tenna:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/24/type = "method"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("Intro/story_intro/fake bg")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_w1ffk"]
+resource_name = "intro2"
+length = 0.26666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro/story_intro/ralsei:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Intro/story_intro/ralsei:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 260)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Intro/story_intro/susie:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(96, 259)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Intro/story_intro/susie:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Intro/story_intro/kris:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Intro/story_intro/tenna:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"off normal"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Intro/story_intro/tenna:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(526, 167)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Intro/story_intro/tenna:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("UI:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Fire Event:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Intro/story_intro/black:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:animation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:animation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:scale")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/17/type = "method"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("tenna stage:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Intro/story_intro/fake bg:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Intro/story_intro/ralsei:visible")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("Intro/story_intro/susie:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Intro/story_intro/kris:visible")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("Intro/story_intro/tenna:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/24/type = "method"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("Intro/story_intro/fake bg")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_xl25k"]
+resource_name = "intro3"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro/story_intro/ralsei:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Intro/story_intro/ralsei:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 260)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Intro/story_intro/susie:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(96, 259)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Intro/story_intro/susie:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Intro/story_intro/kris:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Intro/story_intro/tenna:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"off normal"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Intro/story_intro/tenna:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(526, 167)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Intro/story_intro/tenna:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("UI:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Fire Event:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Intro/story_intro/black:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.13333334),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:animation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:animation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:scale")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/17/type = "method"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("tenna stage:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Intro/story_intro/fake bg:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Intro/story_intro/ralsei:visible")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("Intro/story_intro/susie:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Intro/story_intro/kris:visible")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("Intro/story_intro/tenna:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/24/type = "method"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("Intro/story_intro/fake bg")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_2qxe5"]
+resource_name = "intro4"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro/story_intro/ralsei:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"new_animation"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Intro/story_intro/ralsei:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 260)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Intro/story_intro/susie:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(123, 240)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Intro/story_intro/susie:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"shock"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Intro/story_intro/kris:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Intro/story_intro/tenna:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"tv time"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Intro/story_intro/tenna:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(2.682209e-07, 0.033333093, 0.09999874, 0.1666663, 0.19999912, 0.26666668, 0.36666515),
+"transitions": PackedFloat32Array(383801.6, 0.5176325, 0.53588676, 0.6830201, 0.6830201, 0.6830201, 0.6830201),
+"update": 0,
+"values": [Vector2(526, 167), Vector2(527, 154), Vector2(525, 172.5), Vector2(524.5, 177.74998), Vector2(525.5, 164.5), Vector2(526, 168.5), Vector2(526, 167)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Intro/story_intro/tenna:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(2.682209e-07, 0.033333093, 0.09999874, 0.1666663, 0.19999912, 0.26666668, 0.36666515),
+"transitions": PackedFloat32Array(383801.6, 0.5176325, 0.53588676, 0.6830201, 0.6830201, 0.6830201, 0.6830201),
+"update": 0,
+"values": [Vector2(2, 2), Vector2(1.674157, 2.1655407), Vector2(2.1348317, 1.9256755), Vector2(2.0561805, 1.8547298), Vector2(1.9438199, 2.033784), Vector2(2.0449438, 1.9797299), Vector2(2, 2)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("UI:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Fire Event:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Intro/story_intro/black:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.033332348, 0.16666555, 1.2666659, 1.3999991, 2.1, 2.233333, 2.8333316, 2.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true, false, true, false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:animation")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.033332348, 1.2666659, 2.1, 2.8333316),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"default", &"2", &"3", &"4"]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.033332348, 0.16666555),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, true]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg:animation")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.033332348, 1.3999991, 2.233333, 2.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"default", &"2", &"3", &"4"]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0.033332348, 0.16666555, 1.2666659, 1.3999991, 2.1, 2.233333, 2.8333316, 2.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(78.000015, 2), Vector2(1.5258789e-05, -1), Vector2(30.00002, 2.0000014), Vector2(1.5258789e-05, -1), Vector2(10.500019, -0.49999714), Vector2(1.5258789e-05, -1), Vector2(-50.499977, -0.74999857), Vector2(1.5258789e-05, -1)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimetxt:scale")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0.033332348, 0.16666555, 1.2666659, 1.3999991, 2.1, 2.233333, 2.8333316, 2.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.5, 0.5), Vector2(1, 1), Vector2(0.5, 0.5), Vector2(1, 1), Vector2(0.5, 0.5), Vector2(1, 1), Vector2(0.5, 0.5)]
+}
+tracks/17/type = "method"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Intro/story_intro/dialogue_intro/correction/tvtimebg")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0.033332348, 1.3999991, 2.233333, 2.9666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("tenna stage:visible")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Intro/story_intro/fake bg:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Intro/story_intro/ralsei:visible")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("Intro/story_intro/susie:visible")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Intro/story_intro/kris:visible")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("Intro/story_intro/tenna:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0, 12.233334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/24/type = "method"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("Intro/story_intro/fake bg")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/25/type = "audio"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("Intro/AudioStreamPlayer")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("8_dka0c")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/25/use_blend = true
+tracks/26/type = "method"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("Intro")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(5),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"build_bg"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pd6xj"]
+_data = {
+&"RESET": SubResource("Animation_c7vil"),
+&"intro0": SubResource("Animation_5nwhm"),
+&"intro1": SubResource("Animation_rhf0o"),
+&"intro2": SubResource("Animation_w1ffk"),
+&"intro3": SubResource("Animation_xl25k"),
+&"intro4": SubResource("Animation_2qxe5")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_kfkmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ss0id")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3535r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_akn8j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3vtpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4rhdw")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t64jl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_v32xt")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_rcgwq")
+}],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rnvui"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_nxxb7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_1dscc")
+}],
+"loop": 1,
+"name": &"shock",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_c5x70")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x2dri"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_a6rkk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_8hpgj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_aehq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tt15a")
+}],
+"loop": 1,
+"name": &"battle transition",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_1co14")
+}],
+"loop": 1,
+"name": &"off down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_btp4p")
+}],
+"loop": 1,
+"name": &"off normal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_y80c5")
+}],
+"loop": 1,
+"name": &"tv time",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kcm5m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_slnhu")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_fwj7i")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_nkflr")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_7b25a")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r1eu7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_28jnd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_ta8ng")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_smw3m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_p7gav")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("45_gcvdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_a0r1r")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("47_nc2qt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_r37in")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wlakc"]
+shader = ExtResource("50_dvqnj")
+shader_parameter/blend_mode = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c6i5l"]
+shader = ExtResource("54_i3isw")
+shader_parameter/snap = 198.665
+
+[node name="Feacher" type="Node2D" unique_id=138125275]
+texture_filter = 1
+script = ExtResource("1_s3e0w")
+
+[node name="Event Handler" type="Node" parent="." unique_id=1331904005 node_paths=PackedStringArray("stage_actors", "tenna_stage", "fire_event", "rockstar_event", "chef_event", "transition_static")]
+script = ExtResource("2_ec83q")
+stage_actors = [NodePath("../Kris"), NodePath("../Susie"), NodePath("../Ralsei"), NodePath("../Tenna")]
+tenna_stage = NodePath("../tenna stage")
+fire_event = NodePath("../Fire Event")
+rockstar_event = NodePath("../Rockstar Event")
+chef_event = NodePath("../Chef Event")
+transition_static = NodePath("../Static Transition")
+
+[node name="PlayState" type="Node" parent="." unique_id=1105548611 groups=["playstate"]]
+process_mode = 1
+script = ExtResource("3_vn6p3")
+ui_skin = ExtResource("4_n1u0i")
+next_scene = "uid://dpu0uppx4yioi"
+camera_bop_strength = Vector2(0, 0)
+ui_bop_strength = Vector2(0, 0)
+metadata/_custom_type_script = "uid://cmgmd88pfh7dd"
+
+[node name="camera_block" type="Node" parent="." unique_id=400039318]
+
+[node name="Camera" type="Camera2D" parent="camera_block" unique_id=1969881465]
+position = Vector2(317, 270)
+position_smoothing_speed = 3.0
+
+[node name="CameraController" type="Node" parent="." unique_id=1309664363 node_paths=PackedStringArray("parent_2d") groups=["cameras"]]
+script = ExtResource("5_v8jb1")
+parent_2d = NodePath("../camera_block/Camera")
+shake_speed = 25.0
+metadata/_custom_type_script = "uid://b4lmffueni5k"
+
+[node name="tenna stage" parent="." unique_id=1882755374 instance=ExtResource("6_5c0k2")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(-3, 0)
+
+[node name="Intro" type="Node2D" parent="." unique_id=1358102073 node_paths=PackedStringArray("feacher", "tenna_stage", "actors")]
+script = ExtResource("7_12eg1")
+feacher = NodePath("..")
+tenna_stage = NodePath("../tenna stage")
+actors = [NodePath("../Kris"), NodePath("../Susie"), NodePath("../Ralsei"), NodePath("../Tenna")]
+
+[node name="story_intro" type="AnimationPlayer" parent="Intro" unique_id=2021292275]
+unique_name_in_owner = true
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_pd6xj")
+
+[node name="fake bg" type="AnimatedSprite2D" parent="Intro/story_intro" unique_id=1838273567]
+z_index = -22
+texture_filter = 1
+position = Vector2(302, 201)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+frame_progress = 0.4948805
+
+[node name="ralsei" type="AnimatedSprite2D" parent="Intro/story_intro" unique_id=1091943759]
+visible = false
+texture_filter = 1
+position = Vector2(40, 260)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_t64jl")
+
+[node name="susie" type="AnimatedSprite2D" parent="Intro/story_intro" unique_id=1649474180]
+texture_filter = 1
+position = Vector2(96, 259)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_rnvui")
+
+[node name="kris" type="AnimatedSprite2D" parent="Intro/story_intro" unique_id=820352052]
+visible = false
+texture_filter = 1
+position = Vector2(149, 265)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+
+[node name="tenna" type="AnimatedSprite2D" parent="Intro/story_intro" unique_id=163573255]
+visible = false
+texture_filter = 1
+position = Vector2(526, 167)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_x2dri")
+animation = &"off normal"
+
+[node name="black" type="ColorRect" parent="Intro/story_intro" unique_id=1049943804]
+anchors_preset = -1
+anchor_right = 0.07300001
+anchor_bottom = 0.051000003
+offset_left = -122.0
+offset_top = -111.0
+offset_right = 589.7304
+offset_bottom = 405.31808
+scale = Vector2(1.33337, 1.4312881)
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="dialogue_intro" parent="Intro/story_intro" unique_id=583963466 instance=ExtResource("27_v1y3m")]
+visible = false
+z_index = 14
+position = Vector2(320, 401)
+first_sounds = Array[AudioStream]([ExtResource("28_qcuuh"), ExtResource("29_skn0s"), ExtResource("30_ykewf"), ExtResource("31_crmc8"), ExtResource("32_qpmne"), ExtResource("33_24tgi"), ExtResource("34_hojd3"), ExtResource("35_fl5ui"), ExtResource("36_xomf6")])
+
+[node name="correction" type="Node2D" parent="Intro/story_intro/dialogue_intro" unique_id=1811083012]
+scale = Vector2(0.5, 0.5)
+
+[node name="tvtimetxt" type="AnimatedSprite2D" parent="Intro/story_intro/dialogue_intro/correction" unique_id=346471802]
+visible = false
+z_index = 2
+position = Vector2(78.000015, 2)
+sprite_frames = SubResource("SpriteFrames_kcm5m")
+animation = &"4"
+
+[node name="tvtimebg" type="AnimatedSprite2D" parent="Intro/story_intro/dialogue_intro/correction" unique_id=1049277777]
+visible = false
+show_behind_parent = true
+z_index = 2
+position = Vector2(-4.5, -5)
+sprite_frames = SubResource("SpriteFrames_r1eu7")
+animation = &"4"
+
+[node name="dialogue handler" type="Node" parent="Intro/story_intro/dialogue_intro" unique_id=999077214]
+script = ExtResource("49_7173h")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Intro" unique_id=1127570295]
+
+[node name="Fire Event" type="Node2D" parent="." unique_id=505830009]
+visible = false
+position = Vector2(-41, -1)
+
+[node name="ColorRect" type="ColorRect" parent="Fire Event" unique_id=1457978349]
+material = SubResource("ShaderMaterial_wlakc")
+offset_right = 717.0
+offset_bottom = 505.0
+color = Color(1, 0.23137255, 0, 0)
+
+[node name="Fire" parent="Fire Event" unique_id=1941555802 instance=ExtResource("51_g311n")]
+z_index = 1
+position = Vector2(365, 490)
+wave_amp = 3.0
+wave_rate = 2.0
+update_fps = 15
+
+[node name="Rockstar Event" parent="." unique_id=406615404 instance=ExtResource("52_h05xk")]
+visible = false
+position = Vector2(318, 314)
+scale = Vector2(2, 2)
+
+[node name="Chef Event" parent="." unique_id=1227517024 instance=ExtResource("53_7g46t")]
+visible = false
+position = Vector2(317, 248)
+scale = Vector2(2, 2)
+
+[node name="Static Transition" type="Sprite2D" parent="." unique_id=211686160]
+visible = false
+z_index = 1
+material = SubResource("ShaderMaterial_c6i5l")
+position = Vector2(320, 240)
+scale = Vector2(4, 4)
+texture = ExtResource("55_kq8wd")
+script = ExtResource("56_v87l1")
+fps = 15
+metadata/_edit_lock_ = true
+
+[node name="Kris" parent="." unique_id=1315187757 groups=["player"] instance=ExtResource("57_40qq2")]
+position = Vector2(160, 234)
+scale = Vector2(2, 2)
+
+[node name="Susie" parent="." unique_id=666339381 groups=["susie"] instance=ExtResource("58_etfrd")]
+position = Vector2(128, 295)
+scale = Vector2(2, 2)
+
+[node name="Ralsei" parent="." unique_id=1542460971 groups=["ralsei"] instance=ExtResource("59_j4n01")]
+position = Vector2(99, 357)
+scale = Vector2(2, 2)
+
+[node name="Tenna" parent="." unique_id=1470846642 groups=["enemy"] instance=ExtResource("60_teaaf")]
+position = Vector2(474, 319)
+scale = Vector2(2, 2)
+
+[node name="UI" parent="." unique_id=753167888 groups=["ui"] instance=ExtResource("61_bri5j")]
+visible = false
+
+[node name="Control" parent="UI" unique_id=2019588590 instance=ExtResource("62_is3u8")]
+z_index = -1
+offset_left = -320.0
+offset_top = -240.0
+offset_right = -320.0
+offset_bottom = -240.0
+start_open = false
+characters = Array[ExtResource("63_41u8n")]([ExtResource("64_5fnc4"), ExtResource("65_cfmi4"), ExtResource("66_0fhly")])
+
+[node name="Enemy2" parent="UI" unique_id=1555357181 instance=ExtResource("67_lwi0a")]
+visible = false
+position = Vector2(168, -184)
+scale = Vector2(0.5, 0.5)
+id = 2
+auto_play = true
+enemy_slot = true
+
+[node name="Enemy3" parent="UI" unique_id=423621693 instance=ExtResource("67_lwi0a")]
+visible = false
+position = Vector2(168, -184)
+scale = Vector2(0.5, 0.5)
+id = 3
+auto_play = true
+enemy_slot = true
+
+[node name="debug" type="Node" parent="." unique_id=2103366693]
+script = ExtResource("68_o46ep")
+song = ExtResource("69_eybqh")

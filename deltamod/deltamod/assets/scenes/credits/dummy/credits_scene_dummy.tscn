@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://gsscmj5ttytw"]
+
+[ext_resource type="Script" uid="uid://hmdbqlyb25eo" path="res://deltamod/deltamod/assets/scenes/credits/dummy/credits_scene_dummy.gd" id="1_ddsy7"]
+[ext_resource type="Texture2D" uid="uid://dslm7o4s1ncq0" path="res://deltamod/deltamod/assets/scenes/credits/dummy/resources/CREDITS.png" id="1_ew0e6"]
+[ext_resource type="AudioStream" uid="uid://btq4r4axsfq16" path="res://deltamod/deltamod/assets/scenes/credits/dummy/resources/CREDIT_THEME.ogg" id="2_lkme5"]
+[ext_resource type="AudioStream" uid="uid://cl7n7lhnp1c7w" path="res://deltamod/deltamod/assets/sounds/confetti-pop-sound.mp3" id="3_ddsy7"]
+
+[node name="Node2D" type="Node2D" unique_id=2001990893]
+script = ExtResource("1_ddsy7")
+
+[node name="Credits" type="Sprite2D" parent="." unique_id=993142130]
+position = Vector2(793, 455)
+scale = Vector2(0.8240038, 0.98743016)
+texture = ExtResource("1_ew0e6")
+
+[node name="Label" type="Label" parent="." unique_id=1329456092]
+offset_left = 234.0
+offset_top = -17.0
+offset_right = 1019.0
+offset_bottom = 288.59998
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 197
+text = "CREDITS"
+
+[node name="Label2" type="Label" parent="." unique_id=1983575650]
+offset_left = 171.0
+offset_top = 198.0
+offset_right = 908.0
+offset_bottom = 548.0
+theme_override_font_sizes/font_size = 60
+text = "I DID EVERYTGHING - vlad"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1076871315]
+position = Vector2(662, 356)
+zoom = Vector2(0.48, 0.48)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=472235046]
+stream = ExtResource("2_lkme5")
+autoplay = true
+bus = &"Music"
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1215246521]
+stream = ExtResource("3_ddsy7")
+autoplay = true

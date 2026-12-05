@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bgq1o65qi4jrk"]
+
+[ext_resource type="Script" uid="uid://bj7tgh8jkngdx" path="res://noah/game/character.gd" id="1_tycyt"]
+[ext_resource type="SpriteFrames" uid="uid://lhj2igmqppyh" path="res://deltamod/deltamod/assets/characters/lake-song/noelle/noelle.res" id="2_rxwc6"]
+
+[node name="Noelle" type="Node2D" unique_id=1430895740 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_tycyt")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"down",
+&"idle": &"idle",
+&"left": &"left",
+&"right": &"right",
+&"up": &"up"
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=481886643]
+texture_filter = 1
+sprite_frames = ExtResource("2_rxwc6")
+animation = &"idle"
+offset = Vector2(3.5, 0.495)

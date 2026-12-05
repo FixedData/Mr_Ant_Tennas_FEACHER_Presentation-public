@@ -1,0 +1,461 @@
+[gd_scene format=3 uid="uid://c5frqmxge2yx3"]
+
+[ext_resource type="Script" uid="uid://nfy1qy0ymccf" path="res://deltamod/deltamod/playable_songs/gash/scene/gash_stage_3.gd" id="1_66bvw"]
+[ext_resource type="Shader" uid="uid://dht6ljs1sus43" path="res://deltamod/deltamod/playable_songs/gash/scene/distortion.gdshader" id="1_haflg"]
+[ext_resource type="Texture2D" uid="uid://bxydwr58advy4" path="res://deltamod/deltamod/assets/game/knight/knightbg2.png" id="2_66bvw"]
+[ext_resource type="Script" uid="uid://cb03q7rch1oel" path="res://deltamod/deltamod/playable_songs/gash/scene/knight_final_bg.gd" id="3_g8gqv"]
+[ext_resource type="PackedScene" uid="uid://daodbatigc2yh" path="res://deltamod/deltamod/assets/characters/knight-final/knight-final.tscn" id="4_ey57y"]
+[ext_resource type="Texture2D" uid="uid://b3apw5noq4oog" path="res://deltamod/deltamod/assets/game/knight/builet1.png" id="5_ey57y"]
+[ext_resource type="Texture2D" uid="uid://cjeo34odcvgxb" path="res://deltamod/deltamod/assets/scenes/start/resources/knight/transition/slashwarningsmall.png" id="6_f365f"]
+[ext_resource type="Shader" uid="uid://dq05uy0fl4x7r" path="res://deltamod/deltamod/assets/game/knight/resources/SHDR_knight_blur.gdshader" id="8_tclw4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4d5ev"]
+shader = ExtResource("1_haflg")
+shader_parameter/amp = 0.085
+shader_parameter/freq = 30.0
+shader_parameter/speed = 2.0
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_7o1ua"]
+blend_mode = 3
+
+[sub_resource type="Gradient" id="Gradient_ahvyo"]
+offsets = PackedFloat32Array(0.3443163, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wlakc"]
+gradient = SubResource("Gradient_ahvyo")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.49287748, 0.3903134)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_8qav3"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_g6bd8"]
+offsets = PackedFloat32Array(0.11037891, 0.5914333)
+colors = PackedColorArray(0.77, 0.77, 0.77, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7o1ua"]
+gradient = SubResource("Gradient_g6bd8")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_tclw4"]
+particles_animation = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 1
+particles_anim_loop = true
+
+[sub_resource type="Curve" id="Curve_upnrl"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.18602262, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_sg0t8"]
+curve = SubResource("Curve_upnrl")
+
+[sub_resource type="Curve" id="Curve_jl1hu"]
+_limits = [0.0, 1.9, 0.0, 1.0]
+_data = [Vector2(0, 0.341573), 0.0, 0.6234221, 0, 0, Vector2(0.80331266, 1.7609757), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_p2c8x"]
+curve = SubResource("Curve_jl1hu")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_vc8tf"]
+particle_flag_disable_z = true
+use_rotation_3d = true
+spread = 0.0
+initial_velocity_min = 116.2
+initial_velocity_max = 202.4
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_p2c8x")
+alpha_curve = SubResource("CurveTexture_sg0t8")
+anim_speed_min = 30.0
+anim_speed_max = 30.0
+
+[sub_resource type="Animation" id="Animation_2bl01"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_dg6qi"]
+resource_name = "iodiot"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 6.283185307179586]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r40nr"]
+_data = {
+&"RESET": SubResource("Animation_2bl01"),
+&"iodiot": SubResource("Animation_dg6qi")
+}
+
+[sub_resource type="Animation" id="Animation_g8gqv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("slash_graphic:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("slashLeft:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SlashRight:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Knight Final:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [260.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Knight Final:position:x")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [340.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ey57y"]
+_data = {
+&"RESET": SubResource("Animation_g8gqv")
+}
+
+[sub_resource type="Animation" id="Animation_fnnyn"]
+resource_name = "transition"
+length = 2.800003479364887
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("slash_graphic:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.30000007),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-28, -21), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("slash_graphic:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.30000007),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 0, 0, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("slash_graphic:scale:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.30000007),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [4.0, 2.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("slash_graphic:scale:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.13333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 24.73]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("slashLeft:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.23333347, 0.46666682, 0.66666675, 1.4333334),
+"transitions": PackedFloat32Array(1, 0.5, 2, 2.5491211, 2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(-60, 0), Vector2(-60, 0), Vector2(-725, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SlashRight:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.23333347, 0.46666682, 0.66666675, 1.4333334),
+"transitions": PackedFloat32Array(1, 0.5, 2, 2.5491211, 2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(60, 0), Vector2(60, 0), Vector2(725, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("slash_flash:color")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.26666677, 0.5000001),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 0.3372549, 0.3372549, 1), Color(1, 0.3372549, 0.3372549, 1), Color(1, 1, 1, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("slash_flash:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.2666669),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("slash_flash:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(1.1920929e-07),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("slash_flash:polygon")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(1.1920929e-07, 0.2666669, 0.43333352),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75), PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75), PackedVector2Array(-97, -68, 620, 480, 641, 480, -98, -72)]
+}
+tracks/10/type = "method"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath(".")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.26666677),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"was_cut"
+}]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("slash_graphic:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Knight Final:position:x")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 1.4333333),
+"transitions": PackedFloat32Array(0, 1, 1),
+"update": 0,
+"values": [340.0, 380.0, 500.0]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Knight Final:position:y")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.7, 1.4333333),
+"transitions": PackedFloat32Array(0, 0.48296815, 2.4622886, 1),
+"update": 0,
+"values": [260.0, 220.0, 273.0, -119.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wwu4w"]
+_data = {
+&"transition": SubResource("Animation_fnnyn")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8qav3"]
+shader = ExtResource("8_tclw4")
+shader_parameter/count = 4
+shader_parameter/spacing = 0.15
+shader_parameter/speed = 0.1
+shader_parameter/fade_curve = 0.25
+shader_parameter/quant_step = 24.0
+shader_parameter/u_mix = 0.53
+
+[node name="phase 3" type="ColorRect" unique_id=13911191]
+z_index = 1
+texture_filter = 1
+clip_contents = true
+offset_left = -10.0
+offset_right = 725.0
+offset_bottom = 549.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_66bvw")
+
+[node name="bg modulate" type="Node2D" parent="." unique_id=840661405]
+
+[node name="Parallax2D" type="Parallax2D" parent="bg modulate" unique_id=83154004]
+repeat_size = Vector2(640, 480)
+autoscroll = Vector2(100, 0)
+repeat_times = 2
+
+[node name="knight_final_bg" type="Sprite2D" parent="bg modulate/Parallax2D" unique_id=2120708367]
+material = SubResource("ShaderMaterial_4d5ev")
+scale = Vector2(2, 2)
+texture = ExtResource("2_66bvw")
+centered = false
+script = ExtResource("3_g8gqv")
+
+[node name="radial grad" type="Sprite2D" parent="bg modulate" unique_id=1480579598]
+material = SubResource("CanvasItemMaterial_7o1ua")
+scale = Vector2(5.670638, 4.2485623)
+texture = SubResource("GradientTexture2D_wlakc")
+centered = false
+
+[node name="radial grad2" type="Sprite2D" parent="bg modulate" unique_id=484353940]
+modulate = Color(1, 1, 1, 0.34901962)
+material = SubResource("CanvasItemMaterial_8qav3")
+position = Vector2(320, 240)
+scale = Vector2(6, 6)
+texture = SubResource("GradientTexture2D_7o1ua")
+script = ExtResource("3_g8gqv")
+
+[node name="particles" type="GPUParticles2D" parent="bg modulate" unique_id=2058177791]
+material = SubResource("CanvasItemMaterial_tclw4")
+position = Vector2(324, 209)
+emitting = false
+amount = 59
+texture = ExtResource("5_ey57y")
+lifetime = 3.3899999999999997
+explosiveness = 0.01
+randomness = 1.0
+use_fixed_seed = true
+seed = 2527567506
+interpolate = false
+process_material = SubResource("ParticleProcessMaterial_vc8tf")
+
+[node name="idiot" type="AnimationPlayer" parent="bg modulate/particles" unique_id=1795323329]
+libraries/ = SubResource("AnimationLibrary_r40nr")
+
+[node name="Knight Final" parent="." unique_id=1095021500 groups=["enemy"] instance=ExtResource("4_ey57y")]
+z_index = 1
+position = Vector2(340, 260)
+scale = Vector2(2, 2)
+
+[node name="slashLeft" type="Polygon2D" parent="." unique_id=526349757]
+clip_children = 1
+polygon = PackedVector2Array(0, 0, 1, 546, 725, 546)
+
+[node name="SlashRight" type="Polygon2D" parent="." unique_id=664734328]
+clip_children = 1
+polygon = PackedVector2Array(0, 0, 722, 0, 725, 546)
+
+[node name="slash_graphic" type="Sprite2D" parent="." unique_id=1365815891]
+visible = false
+modulate = Color(1, 1.0000004, 1.0000004, 1)
+position = Vector2(-28.000011, -21.000008)
+rotation = -0.9267698
+scale = Vector2(4.000001, 0.9999788)
+texture = ExtResource("6_f365f")
+
+[node name="slash_flash" type="Polygon2D" parent="." unique_id=1912094595]
+color = Color(1, 0.3372549, 0.3372549, 1)
+polygon = PackedVector2Array(-97, -68, 581, 480, 676, 479, -93, -75)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2098178581]
+libraries/ = SubResource("AnimationLibrary_ey57y")
+libraries/gubby = SubResource("AnimationLibrary_wwu4w")
+
+[node name="effect" type="ColorRect" parent="." unique_id=607191292]
+material = SubResource("ShaderMaterial_8qav3")
+layout_mode = 0
+offset_right = 735.0
+offset_bottom = 548.0
+color = Color(0, 0, 0, 0)

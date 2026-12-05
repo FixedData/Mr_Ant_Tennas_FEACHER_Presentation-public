@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://bwfn1c7sh4nt5"
+path="res://.godot/imported/alekrodchenko-solid.fnt-bdc63280c8050a4188c488807f916997.fontdata"
+
+[deps]
+
+source_file="res://deltamod/deltamod/assets/fonts/alekrodchenko-solid.fnt"
+dest_files=["res://.godot/imported/alekrodchenko-solid.fnt-bdc63280c8050a4188c488807f916997.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

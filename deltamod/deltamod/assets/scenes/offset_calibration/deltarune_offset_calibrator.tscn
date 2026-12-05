@@ -1,0 +1,338 @@
+[gd_scene format=3 uid="uid://bujxulsr20bic"]
+
+[ext_resource type="Script" uid="uid://corsp4huhfqkd" path="res://deltamod/deltamod/assets/scenes/offset_calibration/deltarune_offset_calibrator.gd" id="1_1y0vi"]
+[ext_resource type="Script" uid="uid://b1blhjns06ilt" path="res://noah/conductor.gd" id="2_1y0vi"]
+[ext_resource type="AudioStream" uid="uid://d3bvhfikkcmy" path="res://deltamod/deltamod/assets/scenes/offset_calibration/resources/calibrator_theme.ogg" id="3_1y0vi"]
+[ext_resource type="Shader" uid="uid://c2qsxjx4l7fcm" path="res://deltamod/deltamod/assets/scenes/offset_calibration/resources/endless_fade_loop.gdshader" id="4_iy14c"]
+[ext_resource type="Shader" uid="uid://jf5pvt5iro8y" path="res://deltamod/deltamod/assets/scenes/offset_calibration/deltarune_offset_calibrator.gdshader" id="7_iy14c"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="7_u6xkq"]
+[ext_resource type="AudioStream" uid="uid://b3rst0pmgtyfv" path="res://deltamod/deltamod/assets/scenes/offset_calibration/resources/calibrator_intro.ogg" id="8_7mn6f"]
+[ext_resource type="Texture2D" uid="uid://cmwfkw3eeiv6" path="res://deltamod/deltamod/assets/scenes/offset_calibration/resources/IMAGE_DEPTH.png" id="8_iy14c"]
+[ext_resource type="AudioStream" uid="uid://bvrhh1iwfffpe" path="res://deltamod/deltamod/assets/sounds/impact.ogg" id="9_7mn6f"]
+[ext_resource type="Script" uid="uid://rrhqv82dhe5i" path="res://deltamod/modules/custom_fps_tween_engine.gd" id="9_anpdf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a0kpp"]
+shader = ExtResource("4_iy14c")
+shader_parameter/count = 5
+shader_parameter/spacing = 1.0
+shader_parameter/speed = 0.1
+shader_parameter/fade_curve = 0.25
+shader_parameter/quant_step = 119.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iy14c"]
+shader = ExtResource("7_iy14c")
+shader_parameter/strength = 0.7
+shader_parameter/radius = 4.0
+
+[sub_resource type="FontVariation" id="FontVariation_htk0w"]
+base_font = ExtResource("7_u6xkq")
+spacing_glyph = 12
+
+[sub_resource type="FontVariation" id="FontVariation_anpdf"]
+base_font = ExtResource("7_u6xkq")
+spacing_glyph = 6
+spacing_space = 10
+
+[sub_resource type="FontVariation" id="FontVariation_aun3h"]
+base_font = ExtResource("7_u6xkq")
+spacing_glyph = 6
+spacing_space = 10
+
+[sub_resource type="Animation" id="Animation_iy14c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("resonance:visible_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("main:visible_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.457]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("main:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:text")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["           WE MEET AGAIN."]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("main:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40.745, 134)]
+}
+
+[sub_resource type="Animation" id="Animation_7mn6f"]
+resource_name = "intro"
+length = 9.466666
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AudioStreamPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 2.889997,
+"start_offset": 0.0,
+"stream": ExtResource("8_7mn6f")
+}],
+"times": PackedFloat32Array(0.033332825)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../BG:self_modulate:a")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 6.0999985),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../calibrator:modulate:a")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(7.9333324, 9.433332),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("..")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(7.9333324),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"begin_calibration"
+}]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("resonance:visible_ratio")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(4.333332, 5.966667, 6.966667, 7.9333324),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.6, 0.6, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_anpdf"]
+resource_name = "introbefore"
+length = 25.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.4333334, 4.6666665, 8.599999, 8.766666, 10.4, 11.2, 12.1, 12.866666, 14.266666, 18.033335, 18.233335, 19.233334, 20.166668, 20.833334, 21.566668),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.357, 0.351, 1.0, 1.0, 0.153, 0.401, 0.408, 0.539, 0.724, 1.0, 1.0, 0.252, 0.501, 0.501, 0.857, 1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("main:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(6.5, 7.7000003, 8.766666, 15.999999, 17.200003, 18.300003, 24.133333, 25.333334),
+"transitions": PackedFloat32Array(1, 0, 1, 1, 0, 1, 1, 0),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("main:text")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(2.3113875, 8.599999, 18.233335),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": ["       WE MEET AGAIN.", "         OUR CONNECTION,REUNITED 
+            HOW BEAUTIFUL.", "         SHALL WE
+          BEGIN?"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.8333333, 8.299999, 8.566666, 17.633333, 17.966667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-9.9, 134), Vector2(-9.9, 134), Vector2(-156.015, 134), Vector2(-156.015, 134), Vector2(1.485, 134)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_anpdf"]
+_data = {
+&"RESET": SubResource("Animation_iy14c"),
+&"intro": SubResource("Animation_7mn6f"),
+&"introbefore": SubResource("Animation_anpdf")
+}
+
+[node name="Offset Calibrator" type="Node2D" unique_id=1670701705]
+texture_filter = 1
+script = ExtResource("1_1y0vi")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1154318023]
+modulate = Color(0.39942783, 0.3994278, 0.39942777, 1)
+z_index = -1
+material = SubResource("ShaderMaterial_a0kpp")
+position = Vector2(320, 240)
+scale = Vector2(4, 4)
+texture = ExtResource("8_iy14c")
+
+[node name="Conductor" type="Node" parent="." unique_id=1284148128 node_paths=PackedStringArray("stream_player")]
+script = ExtResource("2_1y0vi")
+stream_player = NodePath("../calibrator/Base")
+
+[node name="calibrator" type="Node2D" parent="." unique_id=1959078945]
+
+[node name="Base" type="AudioStreamPlayer" parent="calibrator" unique_id=968735576]
+stream = ExtResource("3_1y0vi")
+bus = &"Music"
+parameters/looping = true
+
+[node name="Offset Label" type="Label" parent="calibrator" unique_id=1756417995]
+texture_filter = 1
+material = SubResource("ShaderMaterial_iy14c")
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 140.915
+offset_right = 640.0
+offset_bottom = 172.915
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_htk0w")
+theme_override_font_sizes/font_size = 32
+text = "OFFSET: 0"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="calibrator" unique_id=1413488216]
+offset_top = 290.0
+offset_right = 640.0
+offset_bottom = 498.0
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_right = 16
+
+[node name="Instructions" type="Label" parent="calibrator/MarginContainer" unique_id=1143460261]
+texture_filter = 1
+material = SubResource("ShaderMaterial_iy14c")
+layout_mode = 2
+theme_override_constants/line_spacing = 12
+theme_override_fonts/font = ExtResource("7_u6xkq")
+theme_override_font_sizes/font_size = 32
+text = "Press any key to calibrate your offset
+(Positive: Early, Negative: Late)
+(This may not be entirely accurate)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Visualizer" type="Node2D" parent="calibrator" unique_id=1949466874]
+position = Vector2(320, 240)
+
+[node name="intro" type="Node2D" parent="." unique_id=772565146]
+
+[node name="resonance" type="Label" parent="intro" unique_id=853744243]
+texture_filter = 1
+material = SubResource("ShaderMaterial_iy14c")
+offset_left = 18.0
+offset_top = 31.0
+offset_right = 626.0
+offset_bottom = 239.0
+theme_override_constants/line_spacing = 20
+theme_override_fonts/font = SubResource("FontVariation_anpdf")
+theme_override_font_sizes/font_size = 32
+text = "WE MUST CREATE
+RESONANCE."
+horizontal_alignment = 1
+visible_characters = 0
+visible_characters_behavior = 1
+visible_ratio = 0.0
+
+[node name="main" type="Label" parent="intro" unique_id=746604703]
+texture_filter = 1
+material = SubResource("ShaderMaterial_iy14c")
+offset_left = 40.745
+offset_top = 134.0
+offset_right = 800.745
+offset_bottom = 342.0
+theme_override_constants/line_spacing = -5
+theme_override_fonts/font = SubResource("FontVariation_aun3h")
+theme_override_font_sizes/font_size = 32
+text = "           WE MEET AGAIN."
+visible_characters = 11
+visible_ratio = 0.457
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="intro" unique_id=1674863743]
+libraries/ = SubResource("AnimationLibrary_anpdf")
+script = ExtResource("9_anpdf")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="intro" unique_id=1198387278]
+
+[node name="impact" type="AudioStreamPlayer" parent="intro" unique_id=780991677]
+stream = ExtResource("9_7mn6f")

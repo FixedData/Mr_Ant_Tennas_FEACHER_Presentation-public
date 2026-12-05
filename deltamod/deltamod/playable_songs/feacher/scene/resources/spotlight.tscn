@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d2gncdw5xx3u5"]
+
+[ext_resource type="Texture2D" uid="uid://boyhkmcsst1r4" path="res://deltamod/deltamod/assets/game/tenna/events/rockstar/spotlighbts1.png" id="1_wufou"]
+[ext_resource type="Texture2D" uid="uid://dqonurollbaxt" path="res://deltamod/deltamod/assets/game/tenna/events/rockstar/spotlighbts2.png" id="2_rjp3u"]
+[ext_resource type="Script" uid="uid://bpat4b7u8ri80" path="res://deltamod/deltamod/playable_songs/feacher/scene/resources/spotlight.gd" id="2_s7m5p"]
+[ext_resource type="Texture2D" uid="uid://psp3o5sh8oo4" path="res://deltamod/deltamod/assets/game/tenna/events/rockstar/spotlighbts4.png" id="3_s7m5p"]
+
+[node name="Spotlighbts1" type="Sprite2D" unique_id=779273129]
+texture = ExtResource("1_wufou")
+script = ExtResource("2_s7m5p")
+COLORS = Array[Color]([Color(0.9529412, 0.88235295, 0.8039216, 1), Color(0.78039217, 0.9607843, 0.8862745, 1), Color(0.88235295, 0.79607844, 0.9529412, 1), Color(0.8039216, 0.8745098, 0.9607843, 1)])
+
+[node name="Spotlighbts2" type="Sprite2D" parent="." unique_id=1665693866]
+texture = ExtResource("2_rjp3u")
+
+[node name="Spotlighbts4" type="Sprite2D" parent="." unique_id=2102575941]
+visible = false
+texture = ExtResource("3_s7m5p")

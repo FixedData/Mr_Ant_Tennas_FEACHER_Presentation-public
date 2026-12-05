@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bm0neclf8nsas"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_78ond"]
+[ext_resource type="SpriteFrames" uid="uid://bk6msrsrr6tpn" path="res://deltamod/deltamod/assets/characters/ralsei/Ralsei1.res" id="2_78ond"]
+
+[node name="Ralsei" type="Node2D" unique_id=1315187757 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_78ond")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"default": &"default",
+&"down": &"down",
+&"downed": &"downed",
+&"idle": &"idle",
+&"left": &"left",
+&"miss": &"miss",
+&"right": &"right",
+&"trans_battle": &"transbat",
+&"up": &"up"
+})
+offsets = Dictionary[StringName, Vector2]({
+&"default": Vector2(1, -6),
+&"down": Vector2(0, -8),
+&"idle": Vector2(0, -8),
+&"left": Vector2(0, -8),
+&"right": Vector2(0, -8),
+&"transbat": Vector2(4.5, -8.5),
+&"up": Vector2(0, -8)
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953720742]
+texture_filter = 1
+use_parent_material = true
+position = Vector2(0, -8)
+sprite_frames = ExtResource("2_78ond")
+animation = &"idle"

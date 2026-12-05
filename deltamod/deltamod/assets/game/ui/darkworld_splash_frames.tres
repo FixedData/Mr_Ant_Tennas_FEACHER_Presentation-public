@@ -1,0 +1,77 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ttv1mdhil8tp"]
+
+[ext_resource type="Texture2D" uid="uid://b7fqf1jwbkhio" path="res://deltamod/deltamod/assets/game/ui/images/notes/splash/notesplash2.png" id="1_5vwsj"]
+[ext_resource type="Texture2D" uid="uid://bkop205sfr40m" path="res://deltamod/deltamod/assets/game/ui/images/notes/splash/notesplash3.png" id="2_35e6p"]
+[ext_resource type="Texture2D" uid="uid://bn0en2eetg3d1" path="res://deltamod/deltamod/assets/game/ui/images/notes/splash/notesplash4.png" id="3_gka6k"]
+[ext_resource type="Texture2D" uid="uid://ivriflvuvasn" path="res://deltamod/deltamod/assets/game/ui/images/notes/splash/notesplash5.png" id="4_by845"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5vwsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_35e6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gka6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_by845")
+}],
+"loop": 0,
+"name": &"down_splash",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5vwsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_35e6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gka6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_by845")
+}],
+"loop": 0,
+"name": &"left_splash",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5vwsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_35e6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gka6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_by845")
+}],
+"loop": 0,
+"name": &"right_splash",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5vwsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_35e6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gka6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_by845")
+}],
+"loop": 0,
+"name": &"up_splash",
+"speed": 14.0
+}]

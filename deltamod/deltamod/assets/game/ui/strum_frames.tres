@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ba5q74tti8gk2"]
+
+[ext_resource type="Texture2D" uid="uid://bkgm3mmlubaa" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame-ds0.png" id="1_22e2k"]
+[ext_resource type="Texture2D" uid="uid://dp015j4776kcp" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame-ds1.png" id="2_eymny"]
+[ext_resource type="Texture2D" uid="uid://baw8vdcmuew50" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame-ds2.png" id="3_sf80o"]
+[ext_resource type="Texture2D" uid="uid://btva5aybmp3k5" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame-ds3.png" id="4_02flp"]
+[ext_resource type="Texture2D" uid="uid://cidf78j4h03hd" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame0.png" id="5_56fhp"]
+[ext_resource type="Texture2D" uid="uid://cq6r2t28o6bho" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame1.png" id="6_i6wwm"]
+[ext_resource type="Texture2D" uid="uid://s5giaul7jpul" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame2.png" id="7_j6en7"]
+[ext_resource type="Texture2D" uid="uid://cis7vyxap62m" path="res://deltamod/deltamod/assets/game/ui/images/cold_transition/strum_frame3.png" id="8_4b7pd"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_22e2k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_eymny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sf80o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_02flp")
+}],
+"loop": 0,
+"name": &"downscroll",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_56fhp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i6wwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_j6en7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4b7pd")
+}],
+"loop": 0,
+"name": &"upscroll",
+"speed": 5.0
+}]

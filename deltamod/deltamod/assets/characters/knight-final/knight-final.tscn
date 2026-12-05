@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://daodbatigc2yh"]
+
+[ext_resource type="Script" uid="uid://bj580jo27ny2" path="res://deltamod/deltamod/assets/characters/knight-final/knight_final.gd" id="1_4d5ev"]
+[ext_resource type="SpriteFrames" uid="uid://bv257nv0agdjq" path="res://deltamod/deltamod/assets/characters/knight-final/knight2.res" id="2_y1ppk"]
+[ext_resource type="Script" uid="uid://bs1amojmqx2sc" path="res://deltamod/modules/afterimage.gd" id="3_rm72b"]
+
+[sub_resource type="Animation" id="Animation_4d5ev"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("float offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_y1ppk"]
+resource_name = "float"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("float offset:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -4)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rm72b"]
+_data = {
+&"RESET": SubResource("Animation_4d5ev"),
+&"float": SubResource("Animation_y1ppk")
+}
+
+[node name="Knight Final" type="Node2D" unique_id=1095021500 node_paths=PackedStringArray("animation_player")]
+texture_filter = 1
+script = ExtResource("1_4d5ev")
+animation_player = NodePath("float offset/AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"down",
+&"idle": &"idle",
+&"left": &"left",
+&"right": &"right",
+&"slash": &"slash",
+&"up": &"up"
+})
+hold_frames = Dictionary[StringName, int]({
+&"down": 2,
+&"left": 2,
+&"right": 2,
+&"up": 2
+})
+
+[node name="AfterimageFactory" type="Node2D" parent="." unique_id=1964906039 node_paths=PackedStringArray("target")]
+script = ExtResource("3_rm72b")
+scale_mode = true
+target = NodePath("../float offset/AnimatedSprite2D")
+velocity = Vector2(0.5, 0.5)
+spawn_rate = 0.175
+lifetime = 0.5
+update_framerate = 30
+metadata/_custom_type_script = "uid://bs1amojmqx2sc"
+
+[node name="float offset" type="Node2D" parent="." unique_id=275986421]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="float offset" unique_id=1262801483]
+sprite_frames = ExtResource("2_y1ppk")
+animation = &"idle"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1344363273]
+libraries/ = SubResource("AnimationLibrary_rm72b")
+autoplay = &"float"

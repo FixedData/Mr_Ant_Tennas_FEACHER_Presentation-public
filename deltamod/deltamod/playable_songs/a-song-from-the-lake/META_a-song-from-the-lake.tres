@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Song" format=3 uid="uid://yj7kps55sd53"]
+
+[ext_resource type="Script" uid="uid://sdlh2p3y8fwk" path="res://noah/resources/song_difficulty_data.gd" id="1_3u2o3"]
+[ext_resource type="Script" uid="uid://watdarflaprc" path="res://noah/resources/song.gd" id="2_2pdow"]
+
+[sub_resource type="Resource" id="Resource_odfci"]
+script = ExtResource("1_3u2o3")
+chart = "res://deltamod/deltamod/playable_songs/a-song-from-the-lake/a song from the lake-chart-hard.tres"
+metadata/_custom_type_script = "uid://sdlh2p3y8fwk"
+
+[resource]
+script = ExtResource("2_2pdow")
+vocals = Array[String](["uid://bet2ek65gb4s6", "uid://d14fgewctxid0"])
+instrumental = "uid://db60m4xr2roby"
+tempo = 130.0
+scene = "uid://col0bg0u3hrya"
+difficulties = Dictionary[String, ExtResource("1_3u2o3")]({
+"hard": SubResource("Resource_odfci")
+})
+title = "a song from the lake"
+artist = "vlad"
+charter = "grimlock"
+metadata/_custom_type_script = "uid://watdarflaprc"

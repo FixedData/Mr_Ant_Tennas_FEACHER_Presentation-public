@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b3njgjaregvld"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_5p1ub"]
+[ext_resource type="SpriteFrames" uid="uid://bem4kt1av0aki" path="res://deltamod/deltamod/assets/characters/kris-chef/krischey.res" id="2_ell3w"]
+
+[node name="CharKrisChef" type="Node2D" unique_id=1274712481 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_5p1ub")
+animation_player = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1008444997]
+sprite_frames = ExtResource("2_ell3w")
+animation = &"throw"
+frame = 3
+frame_progress = 1.0

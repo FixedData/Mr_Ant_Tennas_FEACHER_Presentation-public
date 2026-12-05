@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c1xj54jogmqul"]
+
+[ext_resource type="Script" uid="uid://cjdqxjkevt2iw" path="res://noah/global.gd" id="1_swfdr"]
+[ext_resource type="FontFile" uid="uid://ccsgeom053a6k" path="res://deltamod/deltamod/assets/fonts/default.fnt" id="2_40stt"]
+[ext_resource type="PackedScene" uid="uid://c10lld8ifnbrs" path="res://noah/volume_display.tscn" id="2_aun3h"]
+
+[node name="Global" type="CanvasLayer" unique_id=1630799042]
+process_mode = 3
+layer = 1024
+script = ExtResource("1_swfdr")
+metadata/_edit_horizontal_guides_ = [-296.0]
+
+[node name="Performance Label" type="Label" parent="." unique_id=791429693]
+texture_filter = 1
+custom_minimum_size = Vector2(1, 1)
+offset_left = 4.0
+offset_right = 92.0
+offset_bottom = 17.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_40stt")
+theme_override_font_sizes/font_size = 14
+text = "PERFORMANCE"
+
+[node name="Volume Display" parent="." unique_id=703114555 instance=ExtResource("2_aun3h")]

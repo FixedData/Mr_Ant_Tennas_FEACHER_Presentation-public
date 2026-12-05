@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c7lbdly8n7e8n"]
+
+[ext_resource type="Texture2D" uid="uid://bl0vs6fv43jqj" path="res://deltamod/deltamod/assets/images/heal_particle.png" id="1_xwmly"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_7o1ua"]
+particles_animation = true
+particles_anim_h_frames = 6
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="Curve" id="Curve_iov7p"]
+_data = [Vector2(0.503937, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_smlio"]
+curve = SubResource("Curve_iov7p")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_8qav3"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(16.83, 7.09, 1)
+direction = Vector3(0.5, -1, 0)
+spread = 33.909
+initial_velocity_min = 80.0
+initial_velocity_max = 80.0
+angular_velocity_min = -200.00002
+angular_velocity_max = -200.00002
+gravity = Vector3(0, 0, 0)
+damping_min = 69.178
+damping_max = 86.98601
+color = Color(0, 1, 0, 1)
+alpha_curve = SubResource("CurveTexture_smlio")
+anim_speed_min = 1.0
+anim_speed_max = 1.0
+
+[node name="GPUParticles2D" type="GPUParticles2D" unique_id=1657133298]
+texture_filter = 1
+material = SubResource("CanvasItemMaterial_7o1ua")
+emitting = false
+amount = 6
+texture = ExtResource("1_xwmly")
+lifetime = 0.68
+one_shot = true
+explosiveness = 1.0
+interpolate = false
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_8qav3")

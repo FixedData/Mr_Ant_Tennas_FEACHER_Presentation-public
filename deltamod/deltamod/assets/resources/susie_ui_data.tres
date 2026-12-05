@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharUIStructure" format=3 uid="uid://ktp1jp76ndp2"]
+
+[ext_resource type="Script" uid="uid://c210oeorgnaa" path="res://deltamod/deltamod/assets/images/UI/char_ui_struct.gd" id="1_1oggt"]
+
+[resource]
+script = ExtResource("1_1oggt")
+group = &"susie"
+portrait_path = "uid://bgjr7nx7ln2en"
+name_path = "uid://ccht2rlvk1qsi"
+max_hp = 190
+on_downed_hp = -95
+highlight_colour = Color(0.99215686, 0, 0.9882353, 1)
+note_types = Array[StringName]([&"Susie Note"])
+metadata/_custom_type_script = "uid://c210oeorgnaa"

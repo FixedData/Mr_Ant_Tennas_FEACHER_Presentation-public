@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bo7hsbrfs6goj"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_dvhdo"]
+[ext_resource type="SpriteFrames" uid="uid://dw8jyvpkqrpde" path="res://deltamod/deltamod/assets/characters/susie/Susie.res" id="2_dvhdo"]
+
+[node name="Susie" type="Node2D" unique_id=1315187757 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_dvhdo")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"crap": &"crap",
+&"default": &"default",
+&"down": &"down",
+&"downed": &"downed",
+&"idle": &"idle",
+&"left": &"left",
+&"miss": &"miss",
+&"right": &"right",
+&"stepback": &"stepback",
+&"trans_battle": &"transbat",
+&"up": &"up"
+})
+offsets = Dictionary[StringName, Vector2]({
+&"battle intro": Vector2(20, -15),
+&"crap": Vector2(-7, -7),
+&"default": Vector2(5, -7),
+&"down": Vector2(0, -7),
+&"downed": Vector2(0, -7),
+&"idle": Vector2(0, -7),
+&"left": Vector2(0, -7),
+&"miss": Vector2(0, -7),
+&"right": Vector2(0, -7),
+&"shock": Vector2(15, -17),
+&"stand right": Vector2(5, -7),
+&"stepback": Vector2(-10, -7),
+&"transbat": Vector2(20, -15),
+&"up": Vector2(0, -7)
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953720742]
+texture_filter = 1
+use_parent_material = true
+position = Vector2(0, -7)
+sprite_frames = ExtResource("2_dvhdo")
+animation = &"idle"

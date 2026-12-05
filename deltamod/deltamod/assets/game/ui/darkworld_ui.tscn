@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://cxxlhh5br7cvb"]
+
+[ext_resource type="Script" uid="uid://cy0mxyywf8ieu" path="res://deltamod/deltamod/assets/game/ui/darkworld_ui.gd" id="1_0hgoa"]
+[ext_resource type="PackedScene" uid="uid://ce3dgr61438sa" path="res://noah/templates/4key_strums_template.tscn" id="2_at4uc"]
+[ext_resource type="SpriteFrames" uid="uid://ba5q74tti8gk2" path="res://deltamod/deltamod/assets/game/ui/strum_frames.tres" id="2_ln1ub"]
+[ext_resource type="Resource" uid="uid://22vtyjsi218p" path="res://deltamod/deltamod/assets/resources/darkworld_note_skin.tres" id="3_0hgoa"]
+
+[node name="Darkworld UI" type="CanvasLayer" unique_id=753167888]
+offset = Vector2(320, 240)
+transform = Transform2D(1, 0, 0, 1, 320, 240)
+script = ExtResource("1_0hgoa")
+metadata/_custom_type_script = "uid://b8vidbqkywlax"
+
+[node name="note_frame" type="AnimatedSprite2D" parent="." unique_id=1494137945]
+texture_filter = 1
+position = Vector2(0, -180)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("2_ln1ub")
+animation = &"upscroll"
+
+[node name="Player" parent="." unique_id=1619773465 instance=ExtResource("2_at4uc")]
+position = Vector2(0, -205)
+scale = Vector2(0.5, 0.5)
+note_skin = ExtResource("3_0hgoa")
+can_press = true
+can_splash = true
+
+[node name="Left" parent="Player" index="0" unique_id=102609042]
+position = Vector2(-138, 0)
+
+[node name="Down" parent="Player" index="1" unique_id=900293091]
+position = Vector2(-46, 0)
+
+[node name="Up" parent="Player" index="2" unique_id=2131350656]
+position = Vector2(46, 0)
+
+[node name="Right" parent="Player" index="3" unique_id=675437901]
+position = Vector2(138, 0)
+
+[node name="Enemy" parent="." unique_id=1602711545 instance=ExtResource("2_at4uc")]
+visible = false
+position = Vector2(167, -184)
+scale = Vector2(0.5, 0.5)
+id = 1
+auto_play = true
+enemy_slot = true
+
+[node name="Rating Marker" type="Marker2D" parent="." unique_id=2108272651]
+position = Vector2(932, 53)
+gizmo_extents = 30.0
+
+[node name="Combo Marker" type="Marker2D" parent="." unique_id=1620665286]
+position = Vector2(1060, 103)
+gizmo_extents = 40.0
+
+[editable path="Player"]

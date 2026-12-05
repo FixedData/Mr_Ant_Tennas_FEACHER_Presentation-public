@@ -1,0 +1,353 @@
+[gd_scene format=3 uid="uid://rjutlt8pf7k0"]
+
+[ext_resource type="Script" uid="uid://bkuam1hp7ycjy" path="res://deltamod/splash_screen/mama_splash_scene.gd" id="1_tlb4w"]
+[ext_resource type="Texture2D" uid="uid://dkffqnkuyhwcy" path="res://deltamod/splash_screen/resources/mamalogout.png" id="2_bbu1p"]
+[ext_resource type="Texture2D" uid="uid://bl52511sk25ev" path="res://deltamod/splash_screen/resources/mamalogo.svg" id="3_j2588"]
+[ext_resource type="AudioStream" uid="uid://dfdjjud4y7he5" path="res://deltamod/splash_screen/resources/intro.ogg" id="4_5bojm"]
+
+[sub_resource type="Animation" id="Animation_c1q3x"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mamalogout2/Node2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3, -21.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mamalogout2/Node2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(166, 208)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GPUParticles2D:emitting")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GPUParticles2D:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(642, 436)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("ColorRect2:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6x6w5"]
+resource_name = "new_animation"
+length = 10.466666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mamalogout2/Node2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(2, 6.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(3, 21.325), Vector2(3, -21.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mamalogout2/Node2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(2, 2.2666667, 6.5666666, 6.733333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(2, 6.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(166, 208), Vector2(166, 36.17)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GPUParticles2D:emitting")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(2, 2.2333333, 6.5666666, 6.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GPUParticles2D:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(2, 6.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(642, 432), Vector2(642, 280.41)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("ColorRect2:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.43333334, 8.94, 10.433333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/6/type = "method"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(10.4667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"exit"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wvaxq"]
+_data = {
+&"RESET": SubResource("Animation_c1q3x"),
+&"new_animation": SubResource("Animation_6x6w5")
+}
+
+[sub_resource type="Curve" id="Curve_6ctdr"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.9956332, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_rbogo"]
+curve = SubResource("Curve_6ctdr")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_5my6a"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(65.885, 1, 1)
+spread = 104.814
+initial_velocity_min = -27.699999
+initial_velocity_max = 23.88
+gravity = Vector3(0, -98, 0)
+scale_min = 4.0699997
+scale_max = 4.0699997
+alpha_curve = SubResource("CurveTexture_rbogo")
+
+[sub_resource type="Animation" id="Animation_tlb4w"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect3:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_bbu1p"]
+resource_name = "exit"
+length = 0.5
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.4666667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"change_scene"
+}]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect3:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_j2588"]
+_data = {
+&"RESET": SubResource("Animation_tlb4w"),
+&"exit": SubResource("Animation_bbu1p")
+}
+
+[node name="Node2D" type="Node2D" unique_id=2005205100]
+script = ExtResource("1_tlb4w")
+
+[node name="Mamalogout" type="Sprite2D" parent="." unique_id=2120946474]
+texture_filter = 1
+position = Vector2(642, 359)
+scale = Vector2(4, 4)
+texture = ExtResource("2_bbu1p")
+metadata/_edit_lock_ = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1423447036]
+clip_contents = true
+offset_left = 557.0
+offset_top = 238.0
+offset_right = 723.0
+offset_bottom = 446.0
+color = Color(1, 1, 1, 0)
+
+[node name="Mamalogo" type="Sprite2D" parent="ColorRect" unique_id=955488027]
+position = Vector2(82.07001, 118.600006)
+scale = Vector2(0.245, 0.245)
+texture = ExtResource("3_j2588")
+metadata/_edit_lock_ = true
+
+[node name="Mamalogout2" type="Sprite2D" parent="." unique_id=2133521917]
+clip_children = 1
+texture_filter = 1
+position = Vector2(642, 359)
+scale = Vector2(4, 4)
+texture = ExtResource("2_bbu1p")
+metadata/_edit_lock_ = true
+
+[node name="Node2D" type="Node2D" parent="Mamalogout2" unique_id=588873733]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(3, -21.5)
+scale = Vector2(0.9588083, 0.24412899)
+
+[node name="ColorRect5" type="ColorRect" parent="Mamalogout2/Node2D" unique_id=866725748]
+offset_left = -27.0
+offset_top = -4.0
+offset_right = 27.0
+offset_bottom = 5.0
+color = Color(1, 1, 1, 0.078431375)
+metadata/_edit_lock_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="Mamalogout2/Node2D" unique_id=1961216006]
+offset_left = -27.0
+offset_top = -1.0
+offset_right = 27.0
+offset_bottom = 2.272727
+metadata/_edit_lock_ = true
+
+[node name="ColorRect3" type="ColorRect" parent="Mamalogout2/Node2D" unique_id=867598290]
+offset_left = -27.0
+offset_top = -2.0
+offset_right = 27.0
+offset_bottom = 3.0
+color = Color(1, 1, 1, 0.15294118)
+metadata/_edit_lock_ = true
+
+[node name="ColorRect4" type="ColorRect" parent="Mamalogout2/Node2D" unique_id=971582979]
+offset_left = -27.0
+offset_top = -3.0
+offset_right = 27.0
+offset_bottom = 4.0
+color = Color(1, 1, 1, 0.15294118)
+metadata/_edit_lock_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=758048597]
+libraries/ = SubResource("AnimationLibrary_wvaxq")
+autoplay = &"new_animation"
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1029267669]
+position = Vector2(642, 436)
+emitting = false
+amount = 37
+lifetime = 1.19
+interpolate = false
+process_material = SubResource("ParticleProcessMaterial_5my6a")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1734154671]
+position = Vector2(640, 360)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=455859309]
+modulate = Color(1, 1, 1, 0)
+offset_right = 1293.0
+offset_bottom = 721.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="IntroSound" type="AudioStreamPlayer" parent="." unique_id=628937759]
+stream = ExtResource("4_5bojm")
+volume_db = 2.87
+autoplay = true
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=2074966647]
+libraries/ = SubResource("AnimationLibrary_j2588")
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=85679191]
+modulate = Color(1, 1, 1, 0)
+offset_left = -8.0
+offset_top = -45.0
+offset_right = 1315.0
+offset_bottom = 779.0
+color = Color(0, 0, 0, 1)

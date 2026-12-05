@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="krisfeet.png">
+<SubTexture name="walk0000" x="0" y="0" width="10" height="10" frameX="-2" frameY="0" frameWidth="14" frameHeight="8" />
+<SubTexture name="walk0001" x="10" y="0" width="16" height="9" frameX="0" frameY="-1" frameWidth="14" frameHeight="8" />
+</TextureAtlas>

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bruhdnebly6wu"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_074ga"]
+[ext_resource type="SpriteFrames" uid="uid://dqkpqa3en5yhh" path="res://deltamod/deltamod/assets/characters/_minigame_star/kris_star/kristar.res" id="2_a5g14"]
+
+[node name="CharKrisStar" type="Node2D" unique_id=20242251 node_paths=PackedStringArray("animation_player")]
+texture_filter = 1
+script = ExtResource("1_074ga")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"strum1",
+&"left": &"strum2",
+&"right": &"strum2",
+&"up": &"strum3"
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1135934293]
+sprite_frames = ExtResource("2_a5g14")
+animation = &"strum3"

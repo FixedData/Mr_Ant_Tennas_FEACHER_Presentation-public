@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CharUIStructure" format=3 uid="uid://c0kh13um5d4d2"]
+
+[ext_resource type="Script" uid="uid://c210oeorgnaa" path="res://deltamod/deltamod/assets/images/UI/char_ui_struct.gd" id="1_e5psh"]
+
+[resource]
+script = ExtResource("1_e5psh")
+group = &"player"
+portrait_path = "uid://dxailrq2pedob"
+name_path = "uid://d221qogrsk4eg"
+on_downed_hp = -80
+note_types = Array[StringName]([&"alt_prefix", &""])
+metadata/_custom_type_script = "uid://c210oeorgnaa"

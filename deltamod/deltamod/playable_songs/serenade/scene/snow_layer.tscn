@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://uttfnb5374jm"]
+
+[ext_resource type="Script" uid="uid://cgs0kge4g2gnr" path="res://deltamod/deltamod/playable_songs/serenade/scene/snow_layer.gd" id="1_h0lok"]
+[ext_resource type="Texture2D" uid="uid://ea1nn58i3osu" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/weird/snow_layer3.png" id="1_x7kr7"]
+[ext_resource type="Texture2D" uid="uid://bubvx0rn6erp1" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/weird/snow_layer2.png" id="2_h0lok"]
+[ext_resource type="Texture2D" uid="uid://y2ajwsnhslo5" path="res://deltamod/BERDLY-SECRET/assets/images/berdly/weird/snow_layer1.png" id="3_m2n6j"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="5_m2n6j"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8qav3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_x7kr7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_h0lok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_m2n6j")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_m2n6j"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("layer1:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("layer2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("layer3:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ir775"]
+resource_name = "layer0"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("layer1:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_yeocx"]
+resource_name = "layer1"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("layer2:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_u4lby"]
+resource_name = "layer2"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("layer3:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_o32el"]
+_data = {
+&"RESET": SubResource("Animation_m2n6j"),
+&"layer0": SubResource("Animation_ir775"),
+&"layer1": SubResource("Animation_yeocx"),
+&"layer2": SubResource("Animation_u4lby")
+}
+
+[node name="snowLayer" type="Node2D" unique_id=1149804495]
+texture_filter = 1
+scale = Vector2(2, 2)
+script = ExtResource("1_h0lok")
+
+[node name="layer1" type="AnimatedSprite2D" parent="." unique_id=595442621]
+modulate = Color(1, 1, 1, 0)
+sprite_frames = SubResource("SpriteFrames_8qav3")
+
+[node name="layer2" type="AnimatedSprite2D" parent="." unique_id=1046221710]
+modulate = Color(1, 1, 1, 0)
+sprite_frames = SubResource("SpriteFrames_8qav3")
+frame = 1
+
+[node name="layer3" type="AnimatedSprite2D" parent="." unique_id=1306994171]
+modulate = Color(1, 1, 1, 0)
+sprite_frames = SubResource("SpriteFrames_8qav3")
+frame = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1067824106]
+libraries/ = SubResource("AnimationLibrary_o32el")
+script = ExtResource("5_m2n6j")

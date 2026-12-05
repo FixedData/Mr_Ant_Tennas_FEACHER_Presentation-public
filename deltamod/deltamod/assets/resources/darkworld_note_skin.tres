@@ -1,0 +1,199 @@
+[gd_resource type="Resource" script_class="NoteSkin" format=3 uid="uid://22vtyjsi218p"]
+
+[ext_resource type="Script" uid="uid://rwa2lqwuhfdc" path="res://noah/resources/note_skin.gd" id="1_5t4as"]
+[ext_resource type="SpriteFrames" uid="uid://pfpsohj4ixg5" path="res://deltamod/deltamod/assets/game/ui/darkworld_note_frames.tres" id="1_j4ky6"]
+[ext_resource type="Texture2D" uid="uid://cp4u3prlxw3j2" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/hold2.png" id="1_p5q1j"]
+[ext_resource type="Texture2D" uid="uid://dybyn206388io" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/hold3.png" id="2_cuv15"]
+[ext_resource type="SpriteFrames" uid="uid://ttv1mdhil8tp" path="res://deltamod/deltamod/assets/game/ui/darkworld_splash_frames.tres" id="3_qmvue"]
+[ext_resource type="Texture2D" uid="uid://c3sjj4d3ouiev" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/hold4.png" id="3_t5gvj"]
+[ext_resource type="Texture2D" uid="uid://ca1xr7vtv76an" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/splash_1.png" id="4_xavur"]
+[ext_resource type="Texture2D" uid="uid://8kbassje11ny" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/splash_2.png" id="5_mo1ue"]
+[ext_resource type="Texture2D" uid="uid://cw34c57iu33cd" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/splash_3.png" id="6_nggog"]
+[ext_resource type="Texture2D" uid="uid://4kq23l54udg1" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/splash_4.png" id="7_5b4ov"]
+[ext_resource type="Texture2D" uid="uid://b6mu7uuwos2y3" path="res://deltamod/deltamod/assets/game/ui/images/notes/hold_cover/hold1.png" id="8_1i6b3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h5wqg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_p5q1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cuv15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t5gvj")
+}],
+"loop": 1,
+"name": &"down_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_xavur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mo1ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nggog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5b4ov")
+}],
+"loop": 0,
+"name": &"end_down_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_xavur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mo1ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nggog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5b4ov")
+}],
+"loop": 0,
+"name": &"end_left_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_xavur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mo1ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nggog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5b4ov")
+}],
+"loop": 0,
+"name": &"end_right_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_xavur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mo1ue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nggog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5b4ov")
+}],
+"loop": 0,
+"name": &"end_up_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_p5q1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cuv15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t5gvj")
+}],
+"loop": 1,
+"name": &"left_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_p5q1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cuv15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t5gvj")
+}],
+"loop": 1,
+"name": &"right_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_1i6b3")
+}],
+"loop": 0,
+"name": &"start_down_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_1i6b3")
+}],
+"loop": 0,
+"name": &"start_left_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_1i6b3")
+}],
+"loop": 0,
+"name": &"start_right_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_1i6b3")
+}],
+"loop": 0,
+"name": &"start_up_cover",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_p5q1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cuv15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t5gvj")
+}],
+"loop": 1,
+"name": &"up_cover",
+"speed": 12.0
+}]
+
+[resource]
+script = ExtResource("1_5t4as")
+strums_texture = ExtResource("1_j4ky6")
+notes_texture = ExtResource("1_j4ky6")
+splashes_texture = ExtResource("3_qmvue")
+hold_covers_texture = SubResource("SpriteFrames_h5wqg")
+pixel_texture = true
+sustain_opacity = 1.0
+notes_scale = 4.0
+splash_scale = 4.0
+hold_covers_scale = 4.0
+offsets = Dictionary[StringName, Vector2]({
+&"down_cover": Vector2(-3, -5),
+&"end_down_cover": Vector2(-3, -5),
+&"end_left_cover": Vector2(-3, -5),
+&"end_right_cover": Vector2(-3, -5),
+&"end_up_cover": Vector2(-2, -5),
+&"left_cover": Vector2(-3, -5),
+&"right_cover": Vector2(-3, -5),
+&"start_down_cover": Vector2(-3, -5),
+&"start_left_cover": Vector2(-3, -5),
+&"start_right_cover": Vector2(-3, -5),
+&"start_up_cover": Vector2(-2, -5),
+&"up_cover": Vector2(-2, -5)
+})
+metadata/_custom_type_script = "uid://rwa2lqwuhfdc"

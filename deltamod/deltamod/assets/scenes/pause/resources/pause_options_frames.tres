@@ -1,0 +1,77 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bf7qujc5jjdn0"]
+
+[ext_resource type="Texture2D" uid="uid://bmdfg4pcplvo4" path="res://deltamod/deltamod/assets/scenes/pause/resources/config (1).png" id="1_5c86o"]
+[ext_resource type="Texture2D" uid="uid://nslukthjmjcb" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttons8.png" id="2_5c86o"]
+[ext_resource type="Texture2D" uid="uid://drhyfhgeajwjl" path="res://deltamod/deltamod/assets/scenes/pause/resources/quit (1).png" id="3_6gni2"]
+[ext_resource type="Texture2D" uid="uid://dwaunirtlpcrx" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttons6.png" id="4_7c8ve"]
+[ext_resource type="Texture2D" uid="uid://0geext214ebb" path="res://deltamod/deltamod/assets/scenes/pause/resources/restart (1).png" id="5_ify87"]
+[ext_resource type="Texture2D" uid="uid://op626yxergnt" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttons4.png" id="6_6gni2"]
+[ext_resource type="Texture2D" uid="uid://c3jpuum55xdjt" path="res://deltamod/deltamod/assets/scenes/pause/resources/resume (2).png" id="7_xvmwr"]
+[ext_resource type="Texture2D" uid="uid://4da8n40cbayp" path="res://deltamod/deltamod/assets/scenes/pause/resources/buttons2.png" id="8_5jg1h"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5c86o")
+}],
+"loop": 1,
+"name": &"config_i",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_5c86o")
+}],
+"loop": 1,
+"name": &"config_s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_6gni2")
+}],
+"loop": 1,
+"name": &"quit_i",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_7c8ve")
+}],
+"loop": 1,
+"name": &"quit_s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ify87")
+}],
+"loop": 1,
+"name": &"restart_i",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_6gni2")
+}],
+"loop": 1,
+"name": &"restart_s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_xvmwr")
+}],
+"loop": 1,
+"name": &"resume_i",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_5jg1h")
+}],
+"loop": 1,
+"name": &"resume_s",
+"speed": 5.0
+}]

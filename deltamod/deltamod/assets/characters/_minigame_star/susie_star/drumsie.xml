@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="drumsie.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="72" y="0" width="72" height="64" frameX="2" frameY="2" frameWidth="68" frameHeight="60"/>
+	<SubTexture name="leftdrum0000" x="0" y="128" width="72" height="61" frameX="2" frameY="-1" frameWidth="68" frameHeight="60"/>
+	<SubTexture name="leftdrum0001" x="0" y="64" width="72" height="64" frameX="2" frameY="2" frameWidth="68" frameHeight="60"/>
+	<SubTexture name="middledrum0000" x="144" y="61" width="72" height="61" frameX="2" frameY="-1" frameWidth="68" frameHeight="60"/>
+	<SubTexture name="middledrum0001" x="72" y="64" width="72" height="64" frameX="2" frameY="2" frameWidth="68" frameHeight="60"/>
+	<SubTexture name="rightdrum0000" x="144" y="0" width="72" height="61" frameX="2" frameY="-1" frameWidth="68" frameHeight="60"/>
+	<SubTexture name="rightdrum0001" x="0" y="0" width="72" height="64" frameX="2" frameY="2" frameWidth="68" frameHeight="60"/>
+</TextureAtlas>

@@ -1,0 +1,32 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cp012boibfvle"]
+
+[ext_resource type="Texture2D" uid="uid://nvrm6vidbj3w" path="res://deltamod/deltamod/assets/scenes/credits/resources/sword.png" id="1_o8qrl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ucmsm"]
+atlas = ExtResource("1_o8qrl")
+region = Rect2(64, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a262a"]
+atlas = ExtResource("1_o8qrl")
+region = Rect2(80, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eo2pg"]
+atlas = ExtResource("1_o8qrl")
+region = Rect2(64, 48, 16, 16)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ucmsm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a262a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eo2pg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 10.0
+}]

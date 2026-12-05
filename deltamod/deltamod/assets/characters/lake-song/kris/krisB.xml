@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="kris.png">
+<SubTexture name="grab0000" x="44" y="0" width="22" height="39" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="grab0001" x="0" y="0" width="22" height="39" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="grab0002" x="22" y="0" width="22" height="39" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="walk0000" x="21" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="walk0001" x="42" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="walk0002" x="21" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="walk0003" x="42" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="l0000" x="66" y="0" width="21" height="32" frameX="-1" frameY="0" frameWidth="21" frameHeight="38" />
+<SubTexture name="l0001" x="21" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="d0000" x="0" y="39" width="21" height="32" frameX="-1" frameY="0" frameWidth="21" frameHeight="38" />
+<SubTexture name="d0001" x="21" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="r0000" x="87" y="31" width="21" height="30" frameX="-1" frameY="-2" frameWidth="21" frameHeight="38" />
+<SubTexture name="r0001" x="21" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="u0000" x="63" y="39" width="21" height="31" frameX="0" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="u0001" x="21" y="39" width="21" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+<SubTexture name="m0000" x="87" y="0" width="22" height="31" frameX="-1" frameY="-1" frameWidth="21" frameHeight="38" />
+</TextureAtlas>

@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://m0ul4bqnrme5"]
+
+[ext_resource type="Texture2D" uid="uid://rn0ck04qv4t3" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox1.png" id="1_eqxrp"]
+[ext_resource type="Texture2D" uid="uid://brc7pnwe4clvv" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox2.png" id="2_i75vb"]
+[ext_resource type="Texture2D" uid="uid://co55ahnufoa4g" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox3.png" id="3_kpqiv"]
+[ext_resource type="Texture2D" uid="uid://bwes5evxyswxq" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox4.png" id="4_rlp5r"]
+[ext_resource type="Texture2D" uid="uid://c6dg3ny6ihpxc" path="res://deltamod/deltamod/assets/scenes/start/resources/tenna/transition/textbox/textbox5.png" id="5_2pjsl"]
+[ext_resource type="Texture2D" uid="uid://cb3pr6xdpojwg" path="res://deltamod/BERDLY-SECRET/assets/images/lake-song/dialog_box.png" id="6_hytkq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_eqxrp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_i75vb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_kpqiv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rlp5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2pjsl")
+}],
+"loop": 2,
+"name": &"default",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_hytkq")
+}],
+"loop": 1,
+"name": &"default_normal",
+"speed": 5.0
+}]

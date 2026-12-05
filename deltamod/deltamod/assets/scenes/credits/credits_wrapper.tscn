@@ -1,0 +1,516 @@
+[gd_scene format=3 uid="uid://d0bnmb67s4ooy"]
+
+[ext_resource type="Texture2D" uid="uid://d1t74nss2e7ni" path="res://deltamod/deltamod/assets/scenes/credits/resources/ui.png" id="1_68xo4"]
+[ext_resource type="PackedScene" uid="uid://pafom5b5ocfa" path="res://deltamod/deltamod/assets/scenes/credits/credits_flower_scene.tscn" id="1_h6faa"]
+[ext_resource type="Script" uid="uid://c4rqkuubyxj87" path="res://deltamod/deltamod/assets/scenes/credits/top_dawg.gd" id="1_xvbdm"]
+[ext_resource type="FontFile" uid="uid://0mrsph48kf5o" path="res://deltamod/deltamod/assets/fonts/nes-font-bmp.fnt" id="1_yjr5n"]
+[ext_resource type="Texture2D" uid="uid://drpyvh8imbp52" path="res://deltamod/deltamod/assets/scenes/credits/resources/console.png" id="2_h6faa"]
+[ext_resource type="Texture2D" uid="uid://buat3lvfjklh1" path="res://deltamod/deltamod/assets/scenes/credits/resources/kris.png" id="2_mxe07"]
+[ext_resource type="Texture2D" uid="uid://nvrm6vidbj3w" path="res://deltamod/deltamod/assets/scenes/credits/resources/sword.png" id="3_8nqfh"]
+[ext_resource type="Script" uid="uid://bec8p3ypmc2kn" path="res://deltamod/deltamod/assets/scenes/credits/retro_dialogue.gd" id="3_jrwco"]
+[ext_resource type="Shader" uid="uid://d4c5mrdayfder" path="res://deltamod/deltamod/assets/scenes/credits/crt-abberation.gdshader" id="3_n7mck"]
+[ext_resource type="AudioStream" uid="uid://c8rl2re2fdmoy" path="res://deltamod/deltamod/assets/scenes/credits/resources/sfx/snd_board_text_main.wav" id="4_btg3h"]
+[ext_resource type="Texture2D" uid="uid://wbo5n8s4y037" path="res://deltamod/deltamod/assets/game/soul_ow.png" id="4_pghbj"]
+[ext_resource type="AudioStream" uid="uid://bgfixmkjmpeav" path="res://deltamod/deltamod/assets/scenes/credits/resources/sfx/snd_board_text_main_end.wav" id="5_xvbdm"]
+[ext_resource type="Texture2D" uid="uid://c81q0pjoq0gsa" path="res://deltamod/deltamod/assets/scenes/credits/resources/next.png" id="6_btg3h"]
+[ext_resource type="Texture2D" uid="uid://iaowkpeh50r6" path="res://deltamod/deltamod/assets/scenes/credits/resources/Untitled.png" id="6_jxr24"]
+[ext_resource type="AudioStream" uid="uid://soa4764vbug2" path="res://deltamod/deltamod/assets/scenes/credits/resources/music/snd_tv_poweron2.wav" id="8_yxhbn"]
+[ext_resource type="Texture2D" uid="uid://3fkvhtyce35b" path="res://deltamod/deltamod/assets/scenes/credits/resources/fap.png" id="13_7370n"]
+[ext_resource type="AudioStream" uid="uid://dqlf7fhgw0vi1" path="res://deltamod/deltamod/assets/scenes/credits/resources/sfx/snd_board_kill.wav" id="17_6d125"]
+[ext_resource type="AudioStream" uid="uid://qkt0mdagvf0c" path="res://deltamod/deltamod/assets/scenes/credits/resources/sfx/snd_board_ominous.wav" id="17_rqvf0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+font = ExtResource("1_yjr5n")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n7mck"]
+bg_color = Color(0.18039216, 0.16862746, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yxhbn"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rbogo"]
+atlas = ExtResource("3_8nqfh")
+region = Rect2(79.04, 47.388, 20, 20)
+
+[sub_resource type="LabelSettings" id="LabelSettings_yf5fn"]
+font = ExtResource("1_yjr5n")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_57qmd"]
+shader = ExtResource("3_n7mck")
+shader_parameter/abber_offset_x = 2.7
+shader_parameter/abber_offset_y = 0.0
+
+[sub_resource type="Animation" id="Animation_pghbj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Game/ColorRect2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(128, 175)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Game/ColorRect2:size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(384, 2)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Game/ColorRect2:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(18.892157, 18.892157, 0, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Game/Heart:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Game/ColorRect:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(128, 32)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Game/SubViewportContainer/SubViewport/CreditsMenu:process_mode")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Game/ColorRect:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Game/ColorRect2:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("kris black:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("black:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_jrwco"]
+resource_name = "consoleon"
+length = 8.333333
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AudioStreamPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("8_yxhbn")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Game/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.75),
+"transitions": PackedFloat32Array(2.75, 1),
+"update": 0,
+"values": [Vector2(128, 175), Vector2(128, 32)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Game/ColorRect2:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.75),
+"transitions": PackedFloat32Array(2.75, 1),
+"update": 0,
+"values": [Vector2(384, 2), Vector2(384, 288)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Game/ColorRect2:color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1, 1.75, 2.5, 3.2666667, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Color(18.681, 18.892, 0, 1), Color(0, 0, 18.892157, 1), Color(18.892157, 18.892157, 0, 1), Color(0, 0, 18.892, 1), Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Game/Heart:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 4, 6.733333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Game/ColorRect:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(4, 4.5, 5.0333333, 5.4, 5.694264, 5.9333334, 6.127778, 6.4666667, 6.733333, 7.029956),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(128, 32), Vector2(128, 64), Vector2(128, 96), Vector2(128, 128), Vector2(128, 160), Vector2(128, 192), Vector2(128, 224), Vector2(128, 256), Vector2(128, 288), Vector2(128, 320)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Game/SubViewportContainer/SubViewport/CreditsMenu:process_mode")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 7.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [4, 0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("kris black:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 4, 5.4, 6.733333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0.6666667), Color(0, 0, 0, 0.33333334), Color(0, 0, 0, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("black:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 4, 5.4, 6.733333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0.6666667), Color(0, 0, 0, 0.33333334), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5gm16"]
+_data = {
+&"RESET": SubResource("Animation_pghbj"),
+&"consoleon": SubResource("Animation_jrwco")
+}
+
+[node name="CreditsWrapper" type="Node2D" unique_id=1581058034]
+texture_filter = 1
+
+[node name="Game" type="Control" parent="." unique_id=2003002707]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TopDawg" type="ColorRect" parent="Game" unique_id=440891025 node_paths=PackedStringArray("gubby_kill_sound")]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 32.0
+offset_right = 512.0
+offset_bottom = 64.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_xvbdm")
+gubby_kill_sound = NodePath("../../kill gubby")
+
+[node name="HPLabel" type="Label" parent="Game/TopDawg" unique_id=1955161499]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 4.0
+offset_top = 9.0
+offset_right = 44.0
+offset_bottom = 32.0
+text = "HP"
+label_settings = SubResource("LabelSettings_g4v7s")
+vertical_alignment = 2
+
+[node name="HPBar" type="ProgressBar" parent="Game/TopDawg" unique_id=56200606]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 38.0
+offset_top = 16.0
+offset_right = 124.0
+offset_bottom = 30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_n7mck")
+theme_override_styles/fill = SubResource("StyleBoxFlat_yxhbn")
+value = 100.0
+show_percentage = false
+
+[node name="LVLabel" type="Label" parent="Game/TopDawg" unique_id=1219638109]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 150.0
+offset_top = 9.0
+offset_right = 198.0
+offset_bottom = 32.0
+text = "LV1"
+label_settings = SubResource("LabelSettings_g4v7s")
+vertical_alignment = 2
+
+[node name="LVBar" type="ProgressBar" parent="Game/TopDawg" unique_id=138927406]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 200.0
+offset_top = 16.0
+offset_right = 266.0
+offset_bottom = 30.0
+theme_override_styles/background = SubResource("StyleBoxFlat_n7mck")
+theme_override_styles/fill = SubResource("StyleBoxFlat_yxhbn")
+value = 17.97
+show_percentage = false
+
+[node name="SWORDS" type="HBoxContainer" parent="Game/TopDawg" unique_id=1795000827]
+layout_mode = 0
+offset_left = 285.0
+offset_top = 5.0
+offset_right = 394.0
+offset_bottom = 45.0
+theme_override_constants/separation = -20
+alignment = 2
+
+[node name="lvl" type="TextureRect" parent="Game/TopDawg/SWORDS" unique_id=1901588741]
+layout_mode = 2
+texture = SubResource("AtlasTexture_rbogo")
+expand_mode = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="Game" unique_id=537294907]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 64.0
+offset_right = 320.0
+offset_bottom = 192.0
+scale = Vector2(2, 2)
+
+[node name="SubViewport" type="SubViewport" parent="Game/SubViewportContainer" unique_id=1952062069]
+handle_input_locally = false
+size = Vector2i(192, 128)
+render_target_update_mode = 4
+
+[node name="CreditsMenu" parent="Game/SubViewportContainer/SubViewport" unique_id=398628088 node_paths=PackedStringArray("top_hud", "dialogue") instance=ExtResource("1_h6faa")]
+top_hud = NodePath("../../../TopDawg")
+dialogue = NodePath("../../../RetroDialogue")
+
+[node name="RetroDialogue" type="Node2D" parent="Game" unique_id=1218461541]
+position = Vector2(128, 64)
+script = ExtResource("3_jrwco")
+
+[node name="TextMain" type="AudioStreamPlayer" parent="Game/RetroDialogue" unique_id=397655973]
+stream = ExtResource("4_btg3h")
+volume_db = -1.895
+bus = &"SFX"
+
+[node name="TextMainEnd" type="AudioStreamPlayer" parent="Game/RetroDialogue" unique_id=1729717538]
+stream = ExtResource("5_xvbdm")
+bus = &"SFX"
+
+[node name="Background" type="ColorRect" parent="Game/RetroDialogue" unique_id=208528171]
+clip_children = 2
+offset_right = 384.0
+offset_bottom = 80.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="Game/RetroDialogue/Background" unique_id=867489229]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 336.0
+offset_bottom = 43.0
+text = "WELCOME TO THE BOARD
+GAME GAME BOARD!"
+label_settings = SubResource("LabelSettings_yf5fn")
+uppercase = true
+
+[node name="NextArrow" type="Sprite2D" parent="Game/RetroDialogue/Background" unique_id=2115189350]
+position = Vector2(364, 69)
+scale = Vector2(2, 2)
+texture = ExtResource("6_btg3h")
+
+[node name="ShaderRect" type="ColorRect" parent="Game" unique_id=1885246732]
+material = SubResource("ShaderMaterial_57qmd")
+layout_mode = 0
+offset_left = 128.0
+offset_top = 32.0
+offset_right = 512.0
+offset_bottom = 320.0
+
+[node name="ColorRect" type="ColorRect" parent="Game" unique_id=1391436405]
+clip_children = 2
+layout_mode = 0
+offset_left = 128.0
+offset_top = 32.0
+offset_right = 512.0
+offset_bottom = 320.0
+color = Color(0, 0, 0, 1)
+
+[node name="Heart" type="Sprite2D" parent="Game" unique_id=1576961972]
+position = Vector2(177, 273)
+texture = ExtResource("4_pghbj")
+
+[node name="ColorRect2" type="ColorRect" parent="Game" unique_id=116824312]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 175.0
+offset_right = 512.0
+offset_bottom = 177.0
+color = Color(18.892157, 18.892157, 0, 1)
+
+[node name="UI" type="Sprite2D" parent="." unique_id=1995509716]
+position = Vector2(320, 240)
+scale = Vector2(2, 2)
+texture = ExtResource("1_68xo4")
+
+[node name="Console" type="Sprite2D" parent="." unique_id=1645827493]
+modulate = Color(0.5370987, 0.5370987, 0.5370987, 1)
+position = Vector2(320, 339)
+scale = Vector2(2, 2)
+texture = ExtResource("2_h6faa")
+
+[node name="Fap" type="Sprite2D" parent="." unique_id=1201785613]
+modulate = Color(0.1, 0.069, 0.1, 0.3647059)
+position = Vector2(319, 350)
+scale = Vector2(2, 2)
+texture = ExtResource("13_7370n")
+
+[node name="black" type="Sprite2D" parent="." unique_id=1025754647]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(320, 240.00002)
+scale = Vector2(2, 2)
+texture = ExtResource("1_68xo4")
+
+[node name="Kris" type="Sprite2D" parent="." unique_id=1224970551]
+position = Vector2(319, 335)
+scale = Vector2(2, 2)
+texture = ExtResource("2_mxe07")
+
+[node name="Kris2" type="Sprite2D" parent="." unique_id=822894085]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(319, 410)
+scale = Vector2(2, 2)
+texture = ExtResource("2_mxe07")
+flip_v = true
+
+[node name="KrisShadow" type="Sprite2D" parent="." unique_id=235023226]
+modulate = Color(0.5370987, 0.5370987, 0.5370987, 1)
+position = Vector2(319, 337)
+scale = Vector2(2, 2)
+texture = ExtResource("2_mxe07")
+
+[node name="kris black" type="Sprite2D" parent="." unique_id=492610627]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(319, 335)
+scale = Vector2(2, 2)
+texture = ExtResource("2_mxe07")
+
+[node name="BLACK" type="Sprite2D" parent="kris black" unique_id=713723722]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, 1)
+texture = ExtResource("2_mxe07")
+
+[node name="Ref" type="Sprite2D" parent="." unique_id=1643139429]
+visible = false
+position = Vector2(320.00003, 240.00002)
+scale = Vector2(0.444, 0.444)
+texture = ExtResource("6_jxr24")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1449933866]
+libraries/ = SubResource("AnimationLibrary_5gm16")
+autoplay = &"consoleon"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=640315418]
+
+[node name="levelup" type="AudioStreamPlayer" parent="." unique_id=1289692664]
+stream = ExtResource("17_rqvf0")
+volume_db = -5.484
+
+[node name="kill gubby" type="AudioStreamPlayer" parent="." unique_id=78545666]
+stream = ExtResource("17_6d125")

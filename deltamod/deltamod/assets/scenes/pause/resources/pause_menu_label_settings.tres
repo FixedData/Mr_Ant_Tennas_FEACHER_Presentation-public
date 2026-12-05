@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://dawqokok7ja5r"]
+
+[ext_resource type="FontFile" uid="uid://ncf1vdim62x8" path="res://deltamod/deltamod/assets/fonts/Deltarune.ttf" id="1_pfalw"]
+
+[resource]
+font = ExtResource("1_pfalw")
+font_size = 21

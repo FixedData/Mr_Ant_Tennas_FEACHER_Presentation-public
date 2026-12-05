@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="berdly_weird.png">
+<SubTexture name="idle0000" x="120" y="0" width="50" height="40" frameX="0" frameY="-23" frameWidth="57" frameHeight="61" />
+<SubTexture name="idle0001" x="120" y="40" width="49" height="40" frameX="-1" frameY="-23" frameWidth="57" frameHeight="61" />
+<SubTexture name="idle0002" x="0" y="109" width="48" height="40" frameX="-2" frameY="-23" frameWidth="57" frameHeight="61" />
+<SubTexture name="idle0003" x="170" y="40" width="49" height="39" frameX="-1" frameY="-24" frameWidth="57" frameHeight="61" />
+<SubTexture name="idle0004" x="170" y="79" width="50" height="39" frameX="0" frameY="-24" frameWidth="57" frameHeight="61" />
+<SubTexture name="l0000" x="48" y="109" width="48" height="40" frameX="-8" frameY="-23" frameWidth="57" frameHeight="61" />
+<SubTexture name="l0001" x="0" y="149" width="49" height="36" frameX="-10" frameY="-27" frameWidth="57" frameHeight="61" />
+<SubTexture name="d0000" x="0" y="63" width="47" height="46" frameX="-6" frameY="-17" frameWidth="57" frameHeight="61" />
+<SubTexture name="d0001" x="47" y="63" width="49" height="45" frameX="-4" frameY="-18" frameWidth="57" frameHeight="61" />
+<SubTexture name="r0000" x="54" y="0" width="33" height="57" frameX="-23" frameY="-5" frameWidth="57" frameHeight="61" />
+<SubTexture name="r0001" x="87" y="0" width="33" height="57" frameX="-22" frameY="-5" frameWidth="57" frameHeight="61" />
+<SubTexture name="u0000" x="0" y="0" width="27" height="63" frameX="-23" frameY="0" frameWidth="57" frameHeight="61" />
+<SubTexture name="u0001" x="27" y="0" width="27" height="61" frameX="-23" frameY="-2" frameWidth="57" frameHeight="61" />
+<SubTexture name="huh0000" x="96" y="109" width="50" height="40" frameX="0" frameY="-23" frameWidth="57" frameHeight="61" />
+<SubTexture name="ohcrap0000" x="170" y="0" width="50" height="40" frameX="0" frameY="-23" frameWidth="57" frameHeight="61" />
+</TextureAtlas>

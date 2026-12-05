@@ -1,0 +1,382 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c682vhe18u0vp"]
+
+[ext_resource type="Texture2D" uid="uid://ba3impcg34lnl" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_0.png" id="1_cw8p4"]
+[ext_resource type="Texture2D" uid="uid://c3qqic3a3n6th" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_1.png" id="2_tfydi"]
+[ext_resource type="Texture2D" uid="uid://cvv006j0xvsq6" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_2.png" id="3_b36pl"]
+[ext_resource type="Texture2D" uid="uid://bus3t363p6dhl" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_3.png" id="4_ssq4v"]
+[ext_resource type="Texture2D" uid="uid://b4vqtg8l8apmq" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_4.png" id="5_ftefb"]
+[ext_resource type="Texture2D" uid="uid://5s1nluklfamo" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_5.png" id="6_65rne"]
+[ext_resource type="Texture2D" uid="uid://beduiyeewsihg" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_6.png" id="7_8q360"]
+[ext_resource type="Texture2D" uid="uid://chir44gsooi4x" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_7.png" id="8_hg6r5"]
+[ext_resource type="Texture2D" uid="uid://cbgv2dws2veqe" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_8.png" id="9_ldx74"]
+[ext_resource type="Texture2D" uid="uid://dj74y00t5r3dh" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_9.png" id="10_mcvge"]
+[ext_resource type="Texture2D" uid="uid://cv5e2q6an4i0o" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_10.png" id="11_toklm"]
+[ext_resource type="Texture2D" uid="uid://cam2l8f64pfx5" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_11.png" id="12_5pvgv"]
+[ext_resource type="Texture2D" uid="uid://sk0shciy4xmk" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_12.png" id="13_xcrbo"]
+[ext_resource type="Texture2D" uid="uid://bromcc5gm34kx" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_13.png" id="14_4c3dd"]
+[ext_resource type="Texture2D" uid="uid://dj0psb6c3dalf" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_14.png" id="15_cova4"]
+[ext_resource type="Texture2D" uid="uid://d0p8kuj5vpwp" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_15.png" id="16_f7ib1"]
+[ext_resource type="Texture2D" uid="uid://ce61pr3537qm" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_16.png" id="17_g0hnx"]
+[ext_resource type="Texture2D" uid="uid://c78022vgcswbt" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_17.png" id="18_yiuc2"]
+[ext_resource type="Texture2D" uid="uid://e8il4n86yb2t" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_18.png" id="19_4rsnf"]
+[ext_resource type="Texture2D" uid="uid://dt2cu5phgegvy" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_19.png" id="20_advu3"]
+[ext_resource type="Texture2D" uid="uid://cd80dsivwww2j" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_20.png" id="21_d4hed"]
+[ext_resource type="Texture2D" uid="uid://dewnr8hjfom2w" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_21.png" id="22_jn2bl"]
+[ext_resource type="Texture2D" uid="uid://diqrntne8pou3" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_22.png" id="23_jfq62"]
+[ext_resource type="Texture2D" uid="uid://mkdoqoeoneir" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_23.png" id="24_24ti4"]
+[ext_resource type="Texture2D" uid="uid://dqledvvmfky33" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_24.png" id="25_tv0du"]
+[ext_resource type="Texture2D" uid="uid://5vyt0mk1fdm" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_25.png" id="26_epjd8"]
+[ext_resource type="Texture2D" uid="uid://de6j0p47pftex" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_26.png" id="27_06lff"]
+[ext_resource type="Texture2D" uid="uid://bhvo3qtanigj8" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_27.png" id="28_v7ch4"]
+[ext_resource type="Texture2D" uid="uid://cf7wnh2mnduqp" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_28.png" id="29_g8dl0"]
+[ext_resource type="Texture2D" uid="uid://cpwegfer5707c" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_29.png" id="30_72vld"]
+[ext_resource type="Texture2D" uid="uid://d3y5qhnpjryq8" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_30.png" id="31_kiujn"]
+[ext_resource type="Texture2D" uid="uid://cqr8hq6wrqle0" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_31.png" id="32_p2jal"]
+[ext_resource type="Texture2D" uid="uid://jj6irtyrelpc" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_32.png" id="33_qwmbb"]
+[ext_resource type="Texture2D" uid="uid://dj1i4orr8lt0g" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_33.png" id="34_wgex1"]
+[ext_resource type="Texture2D" uid="uid://dyr845d0gag4a" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_34.png" id="35_oibha"]
+[ext_resource type="Texture2D" uid="uid://dh4sk55w58r0p" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_35.png" id="36_qo3qq"]
+[ext_resource type="Texture2D" uid="uid://73g8oejjdo2" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_36.png" id="37_ha2r3"]
+[ext_resource type="Texture2D" uid="uid://drnmkst8imyqt" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_37.png" id="38_3y5g5"]
+[ext_resource type="Texture2D" uid="uid://dv7rpte6jussx" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_38.png" id="39_6r7ye"]
+[ext_resource type="Texture2D" uid="uid://dwqft5pqy0bc1" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_39.png" id="40_7u3rb"]
+[ext_resource type="Texture2D" uid="uid://bmjb081xpv68l" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_40.png" id="41_jso5j"]
+[ext_resource type="Texture2D" uid="uid://dqaskj75q7x47" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_41.png" id="42_ii6hy"]
+[ext_resource type="Texture2D" uid="uid://dtvap6v2syj4o" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_42.png" id="43_v7qt2"]
+[ext_resource type="Texture2D" uid="uid://cqrk578ti8ays" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_43.png" id="44_2skm2"]
+[ext_resource type="Texture2D" uid="uid://cly6riqyv1a8p" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_44.png" id="45_cnmve"]
+[ext_resource type="Texture2D" uid="uid://bsvy7lhn0qq5g" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_45.png" id="46_tufo4"]
+[ext_resource type="Texture2D" uid="uid://lvthkjwlvvtl" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_46.png" id="47_b5fcs"]
+[ext_resource type="Texture2D" uid="uid://dtvn11plgalmq" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_47.png" id="48_pa1w5"]
+[ext_resource type="Texture2D" uid="uid://dwltbx42ob7ng" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_48.png" id="49_4ho8s"]
+[ext_resource type="Texture2D" uid="uid://ugaxwefum0a" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_49.png" id="50_1nrav"]
+[ext_resource type="Texture2D" uid="uid://bv6yoep61k0bd" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_50.png" id="51_cgs2q"]
+[ext_resource type="Texture2D" uid="uid://0jjw85cw4aqa" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_51.png" id="52_t03ql"]
+[ext_resource type="Texture2D" uid="uid://cgytdj7dpg4vt" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_52.png" id="53_22teq"]
+[ext_resource type="Texture2D" uid="uid://dhrx2ks0nbtqg" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_53.png" id="54_bknmp"]
+[ext_resource type="Texture2D" uid="uid://br1rtbtfnijfo" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_54.png" id="55_jrae5"]
+[ext_resource type="Texture2D" uid="uid://do7o6mvm7c2jb" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_55.png" id="56_bncyc"]
+[ext_resource type="Texture2D" uid="uid://ccjvoakrjdas1" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_56.png" id="57_m8v3o"]
+[ext_resource type="Texture2D" uid="uid://bv1falwlxr3bm" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_57.png" id="58_kbnvx"]
+[ext_resource type="Texture2D" uid="uid://cjj7dyhlrdyra" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_58.png" id="59_p7tsb"]
+[ext_resource type="Texture2D" uid="uid://cdecld0xmd7w0" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_59.png" id="60_lumn4"]
+[ext_resource type="Texture2D" uid="uid://cxfheksif3i0l" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_60.png" id="61_1jy6s"]
+[ext_resource type="Texture2D" uid="uid://dny7c40sto7ys" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_61.png" id="62_msm0m"]
+[ext_resource type="Texture2D" uid="uid://djbdiwl0u0dfj" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_62.png" id="63_dmogn"]
+[ext_resource type="Texture2D" uid="uid://cc3mb8noh8lp6" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_63.png" id="64_fg5qf"]
+[ext_resource type="Texture2D" uid="uid://h8cnmx7mu3ab" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_64.png" id="65_guxdj"]
+[ext_resource type="Texture2D" uid="uid://c8yr7av04b5cq" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_65.png" id="66_3fv6d"]
+[ext_resource type="Texture2D" uid="uid://ccfhp4y11otep" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_66.png" id="67_6d5rh"]
+[ext_resource type="Texture2D" uid="uid://330040c1u5fy" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_67.png" id="68_qs703"]
+[ext_resource type="Texture2D" uid="uid://kgcvrpxpjews" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_68.png" id="69_rqgti"]
+[ext_resource type="Texture2D" uid="uid://dfi3gka8n3rxv" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_69.png" id="70_rp0ac"]
+[ext_resource type="Texture2D" uid="uid://bre74y060oqo1" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_70.png" id="71_p5x2d"]
+[ext_resource type="Texture2D" uid="uid://bk6b1me138et1" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_71.png" id="72_es8bj"]
+[ext_resource type="Texture2D" uid="uid://dt6f57dyrnspx" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_72.png" id="73_31naw"]
+[ext_resource type="Texture2D" uid="uid://gd007yhmg3s0" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_73.png" id="74_oa32r"]
+[ext_resource type="Texture2D" uid="uid://yepnamywhb14" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_74.png" id="75_5ykj2"]
+[ext_resource type="Texture2D" uid="uid://fx0roht0yioh" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_75.png" id="76_iaie1"]
+[ext_resource type="Texture2D" uid="uid://bgel7fm8hmfkq" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_76.png" id="77_14wub"]
+[ext_resource type="Texture2D" uid="uid://c1frpfteopty4" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_77.png" id="78_4rx6x"]
+[ext_resource type="Texture2D" uid="uid://drxejpr4jddk6" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_78.png" id="79_qt014"]
+[ext_resource type="Texture2D" uid="uid://ca83ncbqokgmu" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_79.png" id="80_1n3xx"]
+[ext_resource type="Texture2D" uid="uid://gfcblx1l6ngy" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_80.png" id="81_l26yp"]
+[ext_resource type="Texture2D" uid="uid://pspbrag2owx8" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_81.png" id="82_dkady"]
+[ext_resource type="Texture2D" uid="uid://cvtrj66vbjl7m" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_82.png" id="83_61hic"]
+[ext_resource type="Texture2D" uid="uid://bim3h6vk0x643" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_83.png" id="84_p4fro"]
+[ext_resource type="Texture2D" uid="uid://cwtodd3csnenp" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_84.png" id="85_qu1nn"]
+[ext_resource type="Texture2D" uid="uid://718rfag0ks1n" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_85.png" id="86_hq4fe"]
+[ext_resource type="Texture2D" uid="uid://bs70c4iqggcke" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_86.png" id="87_g75tt"]
+[ext_resource type="Texture2D" uid="uid://gsvrlxvvjoey" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_87.png" id="88_6ts81"]
+[ext_resource type="Texture2D" uid="uid://chrymoai8rt4k" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_88.png" id="89_67bnj"]
+[ext_resource type="Texture2D" uid="uid://bukimal2ekvev" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_89.png" id="90_rr53x"]
+[ext_resource type="Texture2D" uid="uid://dypiq3gigams6" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_90.png" id="91_3yp78"]
+[ext_resource type="Texture2D" uid="uid://cak3rspb5cwtm" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_91.png" id="92_m4td0"]
+[ext_resource type="Texture2D" uid="uid://csxq8ahn3qvo" path="res://deltamod/deltamod/assets/game/tenna/events/chef/tenna_anim/spr_tenna_dance_cabbage_small_hat_92.png" id="93_odpww"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cw8p4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tfydi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_b36pl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ssq4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ftefb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_65rne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8q360")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hg6r5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ldx74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mcvge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_toklm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_5pvgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xcrbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4c3dd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_cova4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_f7ib1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_g0hnx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_yiuc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_4rsnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_advu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_d4hed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_jn2bl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_jfq62")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_24ti4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_tv0du")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_epjd8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_06lff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_v7ch4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_g8dl0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_72vld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_kiujn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_p2jal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_qwmbb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_wgex1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_oibha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_qo3qq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_ha2r3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_3y5g5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6r7ye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_7u3rb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_jso5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_ii6hy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_v7qt2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_2skm2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_cnmve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_tufo4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_b5fcs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_pa1w5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_4ho8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_1nrav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_cgs2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_t03ql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_22teq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_bknmp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_jrae5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_bncyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_m8v3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_kbnvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_p7tsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_lumn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_1jy6s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_msm0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_dmogn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_fg5qf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_guxdj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_3fv6d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_6d5rh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_qs703")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_rqgti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_rp0ac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_p5x2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_es8bj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_31naw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_oa32r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_5ykj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_iaie1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_14wub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_4rx6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_qt014")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_1n3xx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_l26yp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_dkady")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_61hic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_p4fro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_qu1nn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_hq4fe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_g75tt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_6ts81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_67bnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_rr53x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_3yp78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_m4td0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_odpww")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 30.0
+}]

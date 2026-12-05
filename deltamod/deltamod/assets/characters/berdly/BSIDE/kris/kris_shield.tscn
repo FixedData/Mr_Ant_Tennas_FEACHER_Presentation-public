@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bihq3hv4rpsdy"]
+
+[ext_resource type="Script" uid="uid://duokio6plmp6b" path="res://deltamod/_override/deltarune_character.gd" id="1_dl3n0"]
+[ext_resource type="SpriteFrames" uid="uid://c0lmqca8prid2" path="res://deltamod/deltamod/assets/characters/berdly/BSIDE/kris/krisshield.res" id="2_bdmpy"]
+
+[node name="kris_shield" type="Node2D" unique_id=55619014 node_paths=PackedStringArray("animation_player")]
+texture_filter = 1
+script = ExtResource("1_dl3n0")
+animation_player = NodePath("AnimatedSprite2D")
+animation_names = Dictionary[StringName, StringName]({
+&"down": &"d",
+&"downed": &"downed",
+&"idle": &"i",
+&"left": &"l",
+&"right": &"r",
+&"up": &"u"
+})
+offsets = Dictionary[StringName, Vector2]({
+&"downed": Vector2(0, -0.5)
+})
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1414692290]
+position = Vector2(0, -0.5)
+sprite_frames = ExtResource("2_bdmpy")
+animation = &"i"
+frame_progress = 0.533574
+offset = Vector2(0.5, 0)

@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://de2rfakv6ig6c"]
+
+[ext_resource type="Script" uid="uid://n32t24yn7vxt" path="res://noah/transitions/transition.gd" id="1_h4qrr"]
+[ext_resource type="Script" uid="uid://mf5xpw6u0703" path="res://deltamod/modules/animation_player_custom_fps.gd" id="2_j5ux1"]
+
+[sub_resource type="Animation" id="Animation_n3ewg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xemos"]
+resource_name = "transition"
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.55),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"pause"
+}]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 0.99999994), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dbcxy"]
+_data = {
+&"RESET": SubResource("Animation_n3ewg"),
+&"transition": SubResource("Animation_xemos")
+}
+
+[node name="DeltaruneTransition" type="Node2D" unique_id=1426038754]
+script = ExtResource("1_h4qrr")
+metadata/_custom_type_script = "uid://n32t24yn7vxt"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=245785028]
+libraries/ = SubResource("AnimationLibrary_dbcxy")
+autoplay = &"transition"
+script = ExtResource("2_j5ux1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1743404254]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 640.0
+offset_bottom = 480.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)

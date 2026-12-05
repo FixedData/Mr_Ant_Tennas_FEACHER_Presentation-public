@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="krischey.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="walk0000" x="51" y="45" width="25" height="45" frameX="-2" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="walk0001" x="118" y="0" width="25" height="45" frameX="-1" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="throw0000" x="0" y="0" width="33" height="45" frameX="2" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="throw0001" x="33" y="0" width="33" height="44" frameX="-1" frameY="1" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="throw0002" x="0" y="90" width="29" height="36" frameX="0" frameY="-7" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="throw0003" x="29" y="90" width="29" height="36" frameX="0" frameY="-7" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="jump0000" x="93" y="45" width="25" height="45" frameX="0" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="jump0001" x="26" y="45" width="25" height="45" frameX="0" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="jump0002" x="0" y="45" width="26" height="45" frameX="-4" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="jump0003" x="93" y="0" width="25" height="45" frameX="-5" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="jump0004" x="66" y="0" width="27" height="45" frameX="-5" frameY="2" frameWidth="32" frameHeight="41"/>
+	<SubTexture name="prejump0000" x="118" y="45" width="23" height="44" frameX="-3" frameY="1" frameWidth="32" frameHeight="41"/>
+</TextureAtlas>

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://mgoabc4dmoof"
+path="res://.godot/imported/default_italic.fnt-af069c063a76cf69b9357b2711bf6a95.fontdata"
+
+[deps]
+
+source_file="res://deltamod/deltamod/assets/fonts/default_italic.fnt"
+dest_files=["res://.godot/imported/default_italic.fnt-af069c063a76cf69b9357b2711bf6a95.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://0yxonlx6x4bs"
+path="res://.godot/imported/pixeloppsc-bold_bmp.fnt-a605b4bd6dc74e4ffa4aef6a1ab12e92.fontdata"
+
+[deps]
+
+source_file="res://deltamod/deltamod/assets/fonts/pixeloppsc-bold_bmp.fnt"
+dest_files=["res://.godot/imported/pixeloppsc-bold_bmp.fnt-a605b4bd6dc74e4ffa4aef6a1ab12e92.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2
